@@ -25597,7 +25597,7 @@
    ],
    "cert": true,
    "cost": "paid",
-   "when": "10 hét / weeks",
+   "when": "USD 2,650 · 10 hét / weeks",
    "url": "https://executive-ed.xpro.mit.edu/robotics-essentials",
    "country": "us",
    "desc": "Tíz hetes online program a robotrendszerek alapjairól, az ember–robot együttműködésről és a bevezetés kihívásairól – nem mérnököknek is.",
@@ -25657,6 +25657,593 @@
      "desc": "两个月在线高管课程：如何组织与管理AI项目，并与技术团队有效沟通。"
     }
    }
+  },
+  {
+   "id": "nv_ousd",
+   "provider": "NVIDIA",
+   "title": "NVIDIA-Certified Professional: OpenUSD Development (NCP-OUSD)",
+   "cat": "gyarto",
+   "fmt": "online",
+   "aud": [
+    "mernok"
+   ],
+   "cert": true,
+   "cost": "paid",
+   "when": "USD 200 · 120 min · 60–70 q",
+   "url": "https://www.nvidia.com/en-us/learn/certification/openusd-development-professional/",
+   "country": "us",
+   "desc": "Középhaladó szakmai vizsga, távfelügyelettel online; a tanúsítvány két évig érvényes. Az OpenUSD a robotikai digitális ikrek és az Isaac Sim alapja.",
+   "tr": {
+    "en": {
+     "desc": "Intermediate professional exam, remotely proctored; valid for two years. OpenUSD underpins robotics digital twins and Isaac Sim."
+    },
+    "es": {
+     "desc": "Examen profesional intermedio, en línea con supervisión remota; válido dos años. OpenUSD es la base de los gemelos digitales e Isaac Sim."
+    },
+    "de": {
+     "desc": "Prüfung auf mittlerem Niveau, online mit Fernaufsicht; zwei Jahre gültig. OpenUSD ist die Basis für digitale Zwillinge und Isaac Sim."
+    },
+    "fr": {
+     "desc": "Examen professionnel intermédiaire, en ligne surveillé à distance ; valable deux ans. OpenUSD sous-tend les jumeaux numériques et Isaac Sim."
+    },
+    "pt": {
+     "desc": "Exame profissional intermediário, online com supervisão remota; válido por dois anos. OpenUSD é a base dos gêmeos digitais e do Isaac Sim."
+    },
+    "zh": {
+     "desc": "中级专业认证考试，远程监考；有效期两年。OpenUSD是机器人数字孪生与Isaac Sim的基础。"
+    }
+   }
+  },
+  {
+   "id": "unitree_edu",
+   "provider": "Unitree Robotics",
+   "title": "Embodied Intelligence Education Solutions",
+   "cat": "gyarto",
+   "fmt": "hybrid",
+   "aud": [
+    "mernok",
+    "technikus"
+   ],
+   "cert": true,
+   "cost": "paid",
+   "when": "16 kurzus / courses",
+   "url": "https://www.unitree.com/mobile/industry/education",
+   "country": "cn",
+   "desc": "A gyártó 16 kurzusos, háromszintű tanterve intézményeknek, oktatóképzéssel és kompetenciamérésen alapuló tanúsítással; ajánlatkérés a gyártónál.",
+   "tr": {
+    "en": {
+     "desc": "The maker’s 16-course, three-tier curriculum for institutions, with instructor training and competency-based certification; quote on request."
+    },
+    "es": {
+     "desc": "Plan de estudios del fabricante de 16 cursos en tres niveles para instituciones, con formación docente y certificación por competencias; cotización a solicitud."
+    },
+    "de": {
+     "desc": "16 Kurse in drei Stufen für Bildungseinrichtungen, mit Dozentenschulung und kompetenzbasierter Zertifizierung; Angebot auf Anfrage."
+    },
+    "fr": {
+     "desc": "Cursus du fabricant en 16 cours sur trois niveaux pour établissements, avec formation des enseignants et certification par compétences ; sur devis."
+    },
+    "pt": {
+     "desc": "Currículo do fabricante com 16 cursos em três níveis para instituições, com formação de docentes e certificação por competências; sob consulta."
+    },
+    "zh": {
+     "desc": "厂商面向院校的三级16门课程体系，含师资培训与基于能力评估的认证；需询价。"
+    }
+   }
+  },
+  {
+   "id": "robotio",
+   "provider": "ROBOTio Academy",
+   "title": "Unitree G1 developer course & company workshops",
+   "cat": "gyarto",
+   "fmt": "onsite",
+   "aud": [
+    "mernok",
+    "uzleti"
+   ],
+   "cert": true,
+   "cost": "paid",
+   "when": "2 nap / 2 days",
+   "url": "https://robotio.cz/#academy",
+   "country": "cz",
+   "desc": "Prágai Unitree-bérbeadó saját képzése: kétnapos fejlesztői kurzus valódi G1-en saját (nem akkreditált) tanúsítvánnyal, valamint 3–6 órás céges programok.",
+   "tr": {
+    "en": {
+     "desc": "Training by a Prague-based Unitree rental firm: a two-day developer course on a real G1 with its own (non-accredited) certificate, plus 3–6-hour company programmes."
+    },
+    "es": {
+     "desc": "Formación de una empresa de renta de Unitree en Praga: curso de desarrollo de dos días con un G1 real y certificado propio (no acreditado), más programas de 3–6 h para empresas."
+    },
+    "de": {
+     "desc": "Schulung eines Prager Unitree-Vermieters: zweitägiger Entwicklerkurs am echten G1 mit eigenem (nicht akkreditiertem) Zertifikat, dazu 3–6-stündige Firmenprogramme."
+    },
+    "fr": {
+     "desc": "Formation d’un loueur Unitree à Prague : cours développeur de deux jours sur un vrai G1 avec certificat maison (non accrédité), et programmes entreprise de 3 à 6 h."
+    },
+    "pt": {
+     "desc": "Treinamento de uma locadora de Unitree em Praga: curso de dois dias para desenvolvedores em um G1 real, com certificado próprio (não acreditado), e programas de 3–6 h para empresas."
+    },
+    "zh": {
+     "desc": "布拉格Unitree租赁公司自办培训：在真实G1上的两天开发者课程（自颁、非认证证书），另有3–6小时企业项目。"
+    }
+   }
+  },
+  {
+   "id": "edge_pai",
+   "provider": "EDGE AI FOUNDATION",
+   "title": "Physical AI: Embodied Intelligence at the Edge Certification",
+   "cat": "online",
+   "fmt": "online",
+   "aud": [
+    "mernok",
+    "uzleti"
+   ],
+   "cert": true,
+   "cost": "paid",
+   "when": "USD 99 · ~2.5 h · 57",
+   "url": "https://cert.edgeaifoundation.org/courses/physical-ai",
+   "country": "us",
+   "desc": "Rövid online minősítés: VLA-modellek, rétegzett mozgásvezérlés, fedélzeti hardver, biztonsági rendszerek és az EU AI Act. Műszaki döntéshozóknak is.",
+   "tr": {
+    "en": {
+     "desc": "Short online certification: VLA models, layered motion control, onboard hardware, safety systems and the EU AI Act. Also for technical decision-makers."
+    },
+    "es": {
+     "desc": "Certificación breve en línea: modelos VLA, control de movimiento por capas, hardware a bordo, seguridad y la Ley de IA de la UE. También para tomadores de decisión técnicos."
+    },
+    "de": {
+     "desc": "Kurze Online-Zertifizierung: VLA-Modelle, geschichtete Bewegungsregelung, Bord-Hardware, Sicherheit und EU AI Act. Auch für technische Entscheider."
+    },
+    "fr": {
+     "desc": "Certification en ligne courte : modèles VLA, contrôle de mouvement hiérarchisé, matériel embarqué, sécurité et AI Act européen. Aussi pour décideurs techniques."
+    },
+    "pt": {
+     "desc": "Certificação online curta: modelos VLA, controle de movimento em camadas, hardware embarcado, segurança e o AI Act da UE. Também para decisores técnicos."
+    },
+    "zh": {
+     "desc": "简短在线认证：VLA模型、分层运动控制、机载硬件、安全系统与欧盟AI法案。也适合技术决策者。"
+    }
+   }
+  },
+  {
+   "id": "uda_rse",
+   "provider": "Udacity",
+   "title": "Robotics Software Engineer Nanodegree",
+   "cat": "online",
+   "fmt": "online",
+   "aud": [
+    "mernok"
+   ],
+   "cert": true,
+   "cost": "paid",
+   "when": "81 h · 5 projekt / projects",
+   "url": "https://www.udacity.com/course/robotics-software-engineer--nd209",
+   "country": "us",
+   "desc": "Haladó, projektalapú program: ROS, Gazebo-szimuláció, C++, lokalizáció, SLAM és útvonaltervezés.",
+   "tr": {
+    "en": {
+     "desc": "Advanced project-based program: ROS, Gazebo simulation, C++, localisation, SLAM and path planning."
+    },
+    "es": {
+     "desc": "Programa avanzado basado en proyectos: ROS, simulación Gazebo, C++, localización, SLAM y planeación de rutas."
+    },
+    "de": {
+     "desc": "Fortgeschrittenes Projektprogramm: ROS, Gazebo-Simulation, C++, Lokalisierung, SLAM und Pfadplanung."
+    },
+    "fr": {
+     "desc": "Programme avancé par projets : ROS, simulation Gazebo, C++, localisation, SLAM et planification de trajectoire."
+    },
+    "pt": {
+     "desc": "Programa avançado baseado em projetos: ROS, simulação Gazebo, C++, localização, SLAM e planejamento de rotas."
+    },
+    "zh": {
+     "desc": "高级项目制课程：ROS、Gazebo仿真、C++、定位、SLAM与路径规划。"
+    }
+   }
+  },
+  {
+   "id": "uda_aipm",
+   "provider": "Udacity",
+   "title": "AI Product Manager Nanodegree",
+   "cat": "uzleti",
+   "fmt": "online",
+   "aud": [
+    "uzleti"
+   ],
+   "cert": true,
+   "cost": "paid",
+   "when": "~18 h",
+   "url": "https://www.udacity.com/course/ai-product-manager-nanodegree--nd088",
+   "country": "us",
+   "desc": "Programozás nélküli program termékmenedzsereknek: hogyan vigyél egy AI-terméket ötlettől piaci bevezetésig.",
+   "tr": {
+    "en": {
+     "desc": "Non-coding program for product managers: taking an AI product from concept to launch."
+    },
+    "es": {
+     "desc": "Programa sin programación para gerentes de producto: llevar un producto de IA del concepto al lanzamiento."
+    },
+    "de": {
+     "desc": "Programm ohne Programmieren für Produktmanager: ein KI-Produkt von der Idee bis zum Launch."
+    },
+    "fr": {
+     "desc": "Programme sans code pour chefs de produit : mener un produit d’IA du concept au lancement."
+    },
+    "pt": {
+     "desc": "Programa sem programação para gerentes de produto: levar um produto de IA do conceito ao lançamento."
+    },
+    "zh": {
+     "desc": "无需编程的产品经理课程：将AI产品从概念推向上市。"
+    }
+   }
+  },
+  {
+   "id": "nw_mr",
+   "provider": "Northwestern University (Coursera)",
+   "title": "Modern Robotics: Mechanics, Planning, and Control",
+   "cat": "egyetem",
+   "fmt": "online",
+   "aud": [
+    "mernok"
+   ],
+   "cert": true,
+   "cost": "paid",
+   "when": "6 kurzus / courses · ~4 hó / months",
+   "url": "https://www.coursera.org/specializations/modernrobotics",
+   "country": "us",
+   "desc": "Hat kurzusos egyetemi specializáció a robotmechanikáról, -tervezésről és -vezérlésről, megosztható tanúsítvánnyal.",
+   "tr": {
+    "en": {
+     "desc": "Six-course university specialization in robot mechanics, planning and control, with a shareable certificate."
+    },
+    "es": {
+     "desc": "Especialización universitaria de seis cursos en mecánica, planeación y control de robots, con certificado."
+    },
+    "de": {
+     "desc": "Universitäre Spezialisierung mit sechs Kursen zu Robotermechanik, Planung und Regelung, mit Zertifikat."
+    },
+    "fr": {
+     "desc": "Spécialisation universitaire de six cours : mécanique, planification et contrôle des robots, avec certificat."
+    },
+    "pt": {
+     "desc": "Especialização universitária de seis cursos em mecânica, planejamento e controle de robôs, com certificado."
+    },
+    "zh": {
+     "desc": "六门课程的大学专项：机器人力学、规划与控制，颁发可分享证书。"
+    }
+   }
+  },
+  {
+   "id": "hf_lerobot",
+   "provider": "Hugging Face",
+   "title": "LeRobot – Robot Learning Tutorial",
+   "cat": "online",
+   "fmt": "online",
+   "aud": [
+    "mernok"
+   ],
+   "cert": false,
+   "cost": "free",
+   "when": "",
+   "url": "https://huggingface.co/spaces/lerobot/robot-learning-tutorial",
+   "country": "fr",
+   "desc": "Ingyenes, nyílt forráskódú bevezető a robottanításba: imitációs tanulás, közösségi adatkészletek, szimuláció.",
+   "tr": {
+    "en": {
+     "desc": "Free open-source introduction to robot learning: imitation learning, community datasets, simulation."
+    },
+    "es": {
+     "desc": "Introducción gratuita y de código abierto al aprendizaje robótico: imitación, datasets comunitarios, simulación."
+    },
+    "de": {
+     "desc": "Kostenlose Open-Source-Einführung ins Robot Learning: Imitationslernen, Community-Datensätze, Simulation."
+    },
+    "fr": {
+     "desc": "Introduction gratuite et open source à l’apprentissage robotique : imitation, jeux de données communautaires, simulation."
+    },
+    "pt": {
+     "desc": "Introdução gratuita e open source ao aprendizado de robôs: imitação, datasets da comunidade, simulação."
+    },
+    "zh": {
+     "desc": "免费开源的机器人学习入门：模仿学习、社区数据集与仿真。"
+    }
+   }
+  },
+  {
+   "id": "edx_hri",
+   "provider": "University of Canterbury (edX)",
+   "title": "Human-Robot Interaction – Professional Certificate",
+   "cat": "uzleti",
+   "fmt": "online",
+   "aud": [
+    "uzleti",
+    "mernok"
+   ],
+   "cert": true,
+   "cost": "paid",
+   "when": "2 kurzus / courses",
+   "url": "https://www.edx.org/learn/human-robot-interaction",
+   "country": "nz",
+   "desc": "Kétkurzusos program az ember–robot interakcióról: hogyan kommunikál és működik együtt ember és robot. UX-eseknek, termékfejlesztőknek is.",
+   "tr": {
+    "en": {
+     "desc": "Two-course program on human–robot interaction: how people and robots communicate and work together. Also for UX and product people."
+    },
+    "es": {
+     "desc": "Programa de dos cursos sobre interacción humano-robot: cómo se comunican y colaboran personas y robots. También para UX y producto."
+    },
+    "de": {
+     "desc": "Zweiteiliges Programm zur Mensch-Roboter-Interaktion: wie Mensch und Roboter kommunizieren und zusammenarbeiten. Auch für UX und Produkt."
+    },
+    "fr": {
+     "desc": "Programme de deux cours sur l’interaction humain-robot : communication et collaboration. Aussi pour UX et produit."
+    },
+    "pt": {
+     "desc": "Programa de dois cursos sobre interação humano-robô: como pessoas e robôs se comunicam e colaboram. Também para UX e produto."
+    },
+    "zh": {
+     "desc": "两门课程的人机交互项目：人与机器人如何沟通协作。也适合UX与产品人员。"
+    }
+   }
+  },
+  {
+   "id": "elte_edih",
+   "provider": "ELTE AI EDIH",
+   "title": "AI-képzések vállalkozásoknak (MI-projekttervezés, jog és etika)",
+   "cat": "uzleti",
+   "fmt": "",
+   "aud": [
+    "uzleti"
+   ],
+   "cert": false,
+   "cost": "free",
+   "when": "1 nap / 1 day",
+   "url": "https://www.inf.elte.hu/aiedihhungary",
+   "country": "hu",
+   "desc": "Ingyenes egynapos AI-képzések kkv-knak, startupoknak és a közszférának: MI-projekttervezés, jogi és etikai alapok. Nem robotikai, de jó üzleti alap.",
+   "tr": {
+    "en": {
+     "desc": "Free one-day AI trainings for SMEs, startups and the public sector: AI project planning, legal and ethical basics. Not robotics-specific, but a solid business base."
+    },
+    "es": {
+     "desc": "Capacitaciones gratuitas de un día sobre IA para pymes, startups y sector público: planeación de proyectos, bases legales y éticas. No es de robótica, pero da una buena base de negocio."
+    },
+    "de": {
+     "desc": "Kostenlose eintägige KI-Schulungen für KMU, Startups und den öffentlichen Sektor: KI-Projektplanung, Recht und Ethik. Nicht robotikspezifisch, aber eine gute Business-Basis."
+    },
+    "fr": {
+     "desc": "Formations IA gratuites d’une journée pour PME, startups et secteur public : planification de projets, bases juridiques et éthiques. Pas spécifique à la robotique."
+    },
+    "pt": {
+     "desc": "Treinamentos gratuitos de um dia em IA para PMEs, startups e setor público: planejamento de projetos, bases legais e éticas. Não é específico de robótica."
+    },
+    "zh": {
+     "desc": "面向中小企业、初创公司与公共部门的免费一日AI培训：AI项目规划、法律与伦理基础。非机器人专项，但是良好的商业基础。"
+    }
+   }
+  },
+  {
+   "id": "eth_rsc",
+   "provider": "ETH Zürich",
+   "title": "MSc Robotics, Systems and Control",
+   "cat": "egyetem",
+   "fmt": "onsite",
+   "aud": [
+    "mernok"
+   ],
+   "cert": false,
+   "cost": "paid",
+   "when": "1,5 év / years · 90 ECTS · EN",
+   "url": "https://master-robotics.ethz.ch/",
+   "country": "ch",
+   "desc": "Európa egyik legerősebb robotikai mesterképzése, angol nyelven.",
+   "tr": {
+    "en": {
+     "desc": "One of Europe’s strongest robotics master’s programs, taught in English."
+    },
+    "es": {
+     "desc": "Una de las maestrías en robótica más sólidas de Europa, en inglés."
+    },
+    "de": {
+     "desc": "Einer der stärksten Robotik-Master Europas, auf Englisch."
+    },
+    "fr": {
+     "desc": "L’un des meilleurs masters de robotique d’Europe, en anglais."
+    },
+    "pt": {
+     "desc": "Um dos mestrados em robótica mais fortes da Europa, em inglês."
+    },
+    "zh": {
+     "desc": "欧洲顶尖的机器人硕士项目之一，英语授课。"
+    }
+   },
+   "deg": "MSc"
+  },
+  {
+   "id": "epfl_rob",
+   "provider": "EPFL",
+   "title": "Master in Robotics",
+   "cat": "egyetem",
+   "fmt": "onsite",
+   "aud": [
+    "mernok"
+   ],
+   "cert": false,
+   "cost": "paid",
+   "when": "120 ECTS · EN",
+   "url": "https://www.epfl.ch/education/master/programs/robotics/",
+   "country": "ch",
+   "desc": "Angol nyelvű robotikai mesterképzés Lausanne-ban, néhány választható francia tárggyal.",
+   "tr": {
+    "en": {
+     "desc": "English-taught robotics master’s in Lausanne, with a few optional courses in French."
+    },
+    "es": {
+     "desc": "Maestría en robótica en inglés en Lausana, con algunas materias optativas en francés."
+    },
+    "de": {
+     "desc": "Englischsprachiger Robotik-Master in Lausanne, einige Wahlfächer auf Französisch."
+    },
+    "fr": {
+     "desc": "Master de robotique en anglais à Lausanne, quelques cours optionnels en français."
+    },
+    "pt": {
+     "desc": "Mestrado em robótica em inglês em Lausanne, com algumas disciplinas optativas em francês."
+    },
+    "zh": {
+     "desc": "洛桑英语授课机器人硕士，少量法语选修课。"
+    }
+   },
+   "deg": "MSc"
+  },
+  {
+   "id": "tum_rci",
+   "provider": "TU München",
+   "title": "MSc Robotics, Cognition, Intelligence",
+   "cat": "egyetem",
+   "fmt": "onsite",
+   "aud": [
+    "mernok"
+   ],
+   "cert": false,
+   "cost": "paid",
+   "when": "4 félév / semesters",
+   "url": "https://www.tum.de/en/studies/degree-programs/detail/robotics-cognition-intelligence-master-of-science-msc",
+   "country": "de",
+   "desc": "Interdiszciplináris mesterképzés a robotika, a kogníció és a gépi intelligencia határán.",
+   "tr": {
+    "en": {
+     "desc": "Interdisciplinary master’s at the intersection of robotics, cognition and machine intelligence."
+    },
+    "es": {
+     "desc": "Maestría interdisciplinaria entre robótica, cognición e inteligencia artificial."
+    },
+    "de": {
+     "desc": "Interdisziplinärer Master an der Schnittstelle von Robotik, Kognition und Maschinenintelligenz."
+    },
+    "fr": {
+     "desc": "Master interdisciplinaire à la croisée de la robotique, de la cognition et de l’intelligence artificielle."
+    },
+    "pt": {
+     "desc": "Mestrado interdisciplinar entre robótica, cognição e inteligência de máquina."
+    },
+    "zh": {
+     "desc": "机器人、认知与机器智能交叉的跨学科硕士。"
+    }
+   },
+   "deg": "MSc"
+  },
+  {
+   "id": "cmu_mrsd",
+   "provider": "Carnegie Mellon University",
+   "title": "MS in Robotic Systems Development (MRSD)",
+   "cat": "egyetem",
+   "fmt": "onsite",
+   "aud": [
+    "mernok",
+    "uzleti"
+   ],
+   "cert": false,
+   "cost": "paid",
+   "when": "",
+   "url": "https://mrsd.ri.cmu.edu/",
+   "country": "us",
+   "desc": "Ipari karrierre szabott mesterképzés, amely a műszaki mellett üzleti készségeket is tanít: tervezés, csapatvezetés, marketing.",
+   "tr": {
+    "en": {
+     "desc": "Industry-oriented master’s that teaches business skills alongside engineering: planning, team leadership, marketing."
+    },
+    "es": {
+     "desc": "Maestría orientada a la industria que enseña habilidades de negocio además de ingeniería: planeación, liderazgo, marketing."
+    },
+    "de": {
+     "desc": "Industrieorientierter Master mit Business-Kompetenzen neben Technik: Planung, Teamführung, Marketing."
+    },
+    "fr": {
+     "desc": "Master orienté industrie, qui enseigne aussi le business : planification, leadership d’équipe, marketing."
+    },
+    "pt": {
+     "desc": "Mestrado voltado à indústria que ensina habilidades de negócio além da engenharia: planejamento, liderança, marketing."
+    },
+    "zh": {
+     "desc": "面向产业的硕士项目，除工程外还教授规划、团队领导与市场营销等商业技能。"
+    }
+   },
+   "deg": "MS"
+  },
+  {
+   "id": "bris_msc",
+   "provider": "University of Bristol & UWE (Bristol Robotics Lab)",
+   "title": "MSc Robotics",
+   "cat": "egyetem",
+   "fmt": "onsite",
+   "aud": [
+    "mernok"
+   ],
+   "cert": false,
+   "cost": "paid",
+   "when": "12 hó / months",
+   "url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-robotics/",
+   "country": "gb",
+   "desc": "Két egyetem közös mesterképzése a Bristol Robotics Labban, az Egyesült Királyság legnagyobb robotikai kutatóközpontjában.",
+   "tr": {
+    "en": {
+     "desc": "Joint master’s of two universities at the Bristol Robotics Laboratory, the UK’s largest robotics research centre."
+    },
+    "es": {
+     "desc": "Maestría conjunta de dos universidades en el Bristol Robotics Laboratory, el mayor centro de robótica del Reino Unido."
+    },
+    "de": {
+     "desc": "Gemeinsamer Master zweier Universitäten am Bristol Robotics Laboratory, dem größten Robotikzentrum Großbritanniens."
+    },
+    "fr": {
+     "desc": "Master conjoint de deux universités au Bristol Robotics Laboratory, le plus grand centre de robotique du Royaume-Uni."
+    },
+    "pt": {
+     "desc": "Mestrado conjunto de duas universidades no Bristol Robotics Laboratory, o maior centro de robótica do Reino Unido."
+    },
+    "zh": {
+     "desc": "两所大学在英国最大机器人研究中心Bristol Robotics Lab联合开设的硕士。"
+    }
+   },
+   "deg": "MSc"
+  },
+  {
+   "id": "tec_irs",
+   "provider": "Tecnológico de Monterrey",
+   "title": "Ingeniería en Robótica y Sistemas Digitales (IRS)",
+   "cat": "egyetem",
+   "fmt": "onsite",
+   "aud": [
+    "mernok"
+   ],
+   "cert": false,
+   "cost": "paid",
+   "when": "4 év / years",
+   "url": "https://tec.mx/en/Engineering-and-Sciences/bs-in-robotics-and-digital-systems-engineering",
+   "country": "mx",
+   "desc": "Robotikai mérnök alapképzés több mexikói kampuszon, köztük Guadalajarában is.",
+   "tr": {
+    "en": {
+     "desc": "Robotics engineering bachelor’s at several Mexican campuses, including Guadalajara."
+    },
+    "es": {
+     "desc": "Licenciatura en ingeniería robótica en varios campus de México, incluido Guadalajara."
+    },
+    "de": {
+     "desc": "Robotik-Bachelor an mehreren mexikanischen Standorten, auch in Guadalajara."
+    },
+    "fr": {
+     "desc": "Licence d’ingénierie robotique sur plusieurs campus mexicains, dont Guadalajara."
+    },
+    "pt": {
+     "desc": "Graduação em engenharia robótica em vários campi do México, incluindo Guadalajara."
+    },
+    "zh": {
+     "desc": "在墨西哥多个校区（含瓜达拉哈拉）开设的机器人工程本科。"
+    }
+   },
+   "deg": "BSc"
   }
  ]
 }

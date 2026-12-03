@@ -24304,5 +24304,410 @@
     }
    }
   }
+ ],
+ "calendar": [
+  {
+   "id": "ces27",
+   "name": "CES 2027",
+   "start": "2027-01-06",
+   "end": "2027-01-09",
+   "city": "Las Vegas",
+   "country": "us",
+   "kind": "expo",
+   "url": "https://www.ces.tech/",
+   "desc": "A legnagyobb fogyasztói technológiai vásár; évről évre több humanoid és otthoni robot debütál itt.",
+   "tr": {
+    "en": {
+     "desc": "The largest consumer tech show; more humanoid and home robots debut here every year."
+    },
+    "es": {
+     "desc": "La mayor feria de tecnología de consumo; cada año debutan aquí más humanoides y robots domésticos."
+    },
+    "de": {
+     "desc": "Die größte Consumer-Tech-Messe; jedes Jahr debütieren hier mehr Humanoide und Haushaltsroboter."
+    },
+    "fr": {
+     "desc": "Le plus grand salon tech grand public ; chaque année, davantage d’humanoïdes et de robots domestiques y sont dévoilés."
+    },
+    "pt": {
+     "desc": "A maior feira de tecnologia de consumo; a cada ano mais humanoides e robôs domésticos estreiam aqui."
+    },
+    "zh": {
+     "desc": "全球最大的消费科技展；每年都有更多人形机器人和家用机器人在此亮相。"
+    }
+   }
+  },
+  {
+   "id": "eirobot27",
+   "name": "China Embodied Intelligent Robot Industry Conference & Exhibition",
+   "start": "2027-02-25",
+   "end": "2027-02-27",
+   "city": "Hangzhou",
+   "country": "cn",
+   "kind": "expo",
+   "url": "https://cntoolbox.com/expos/4751-2027-sixth-china-embodied-intelligent-robot-industry-conference-and-exhibition-hangzhou",
+   "desc": "Megtestesült intelligencia és humanoid ellátási lánc: gyártók, alkatrész- és szenzorbeszállítók.",
+   "tr": {
+    "en": {
+     "desc": "Embodied intelligence and the humanoid supply chain: makers, component and sensor suppliers."
+    },
+    "es": {
+     "desc": "Inteligencia corporizada y cadena de suministro humanoide: fabricantes, componentes y sensores."
+    },
+    "de": {
+     "desc": "Embodied Intelligence und Humanoiden-Lieferkette: Hersteller, Komponenten- und Sensorlieferanten."
+    },
+    "fr": {
+     "desc": "Intelligence incarnée et chaîne d’approvisionnement humanoïde : fabricants, composants et capteurs."
+    },
+    "pt": {
+     "desc": "Inteligência incorporada e cadeia de suprimentos humanoide: fabricantes, componentes e sensores."
+    },
+    "zh": {
+     "desc": "具身智能与人形机器人产业链：整机、零部件与传感器企业。"
+    }
+   }
+  },
+  {
+   "id": "autsh27",
+   "name": "automatica Shanghai",
+   "start": "2027-03-08",
+   "end": "2027-03-10",
+   "city": "Shanghai",
+   "country": "cn",
+   "kind": "expo",
+   "url": "https://automatica-munich.com/en/",
+   "desc": "Az automatica kínai kiadása: ipari és szolgáltató robotika.",
+   "tr": {
+    "en": {
+     "desc": "The Chinese edition of automatica: industrial and service robotics."
+    },
+    "es": {
+     "desc": "La edición china de automatica: robótica industrial y de servicio."
+    },
+    "de": {
+     "desc": "Die chinesische Ausgabe der automatica: Industrie- und Servicerobotik."
+    },
+    "fr": {
+     "desc": "L’édition chinoise d’automatica : robotique industrielle et de service."
+    },
+    "pt": {
+     "desc": "A edição chinesa da automatica: robótica industrial e de serviço."
+    },
+    "zh": {
+     "desc": "automatica中国展：工业与服务机器人。"
+    }
+   }
+  },
+  {
+   "id": "hm27",
+   "name": "Hannover Messe 2027",
+   "start": "2027-04-05",
+   "end": "2027-04-08",
+   "city": "Hannover",
+   "country": "de",
+   "kind": "expo",
+   "url": "https://www.hannovermesse.de/en/",
+   "desc": "A világ legnagyobb ipari vására; humanoidok gyári bevetése, automatizálás, ipari AI.",
+   "tr": {
+    "en": {
+     "desc": "The world’s largest industrial fair; humanoids in factories, automation, industrial AI."
+    },
+    "es": {
+     "desc": "La mayor feria industrial del mundo; humanoides en fábricas, automatización, IA industrial."
+    },
+    "de": {
+     "desc": "Die weltgrößte Industriemesse; Humanoide in der Fabrik, Automatisierung, Industrie-KI."
+    },
+    "fr": {
+     "desc": "Le plus grand salon industriel au monde : humanoïdes en usine, automatisation, IA industrielle."
+    },
+    "pt": {
+     "desc": "A maior feira industrial do mundo; humanoides em fábricas, automação, IA industrial."
+    },
+    "zh": {
+     "desc": "全球最大的工业博览会：工厂中的人形机器人、自动化与工业AI。"
+    }
+   }
+  },
+  {
+   "id": "emea27",
+   "name": "EMEA Humanoid Robot Summit",
+   "start": "2027-04-13",
+   "end": "2027-04-14",
+   "city": "München",
+   "country": "de",
+   "kind": "konf",
+   "url": "https://www.massrobotics.org/?p=10628",
+   "desc": "Kétnapos humanoid csúcs: kulcstechnológiák, gyártási ökoszisztéma, biztonság, valós alkalmazások.",
+   "tr": {
+    "en": {
+     "desc": "Two-day humanoid summit: core technologies, manufacturing ecosystem, safety, real-world use."
+    },
+    "es": {
+     "desc": "Cumbre humanoide de dos días: tecnologías clave, ecosistema de manufactura, seguridad, usos reales."
+    },
+    "de": {
+     "desc": "Zweitägiger Humanoiden-Gipfel: Kerntechnologien, Fertigungsökosystem, Sicherheit, Praxis."
+    },
+    "fr": {
+     "desc": "Sommet humanoïde de deux jours : technologies clés, écosystème industriel, sécurité, usages réels."
+    },
+    "pt": {
+     "desc": "Cúpula humanoide de dois dias: tecnologias centrais, ecossistema de fabricação, segurança, usos reais."
+    },
+    "zh": {
+     "desc": "为期两天的人形机器人峰会：核心技术、制造生态、安全与实际应用。"
+    }
+   }
+  },
+  {
+   "id": "hrc27",
+   "name": "Humanoid Robot Conference 2027",
+   "start": "2027-04-28",
+   "end": "2027-04-30",
+   "city": "Los Angeles",
+   "country": "us",
+   "kind": "konf",
+   "url": "https://www.eventbrite.com/e/tickets-1989158561805",
+   "desc": "Háromnapos, mérnököknek és alapítóknak szóló humanoid konferencia.",
+   "tr": {
+    "en": {
+     "desc": "Three-day humanoid conference for engineers and founders."
+    },
+    "es": {
+     "desc": "Conferencia humanoide de tres días para ingenieros y fundadores."
+    },
+    "de": {
+     "desc": "Dreitägige Humanoiden-Konferenz für Ingenieure und Gründer."
+    },
+    "fr": {
+     "desc": "Conférence humanoïde de trois jours pour ingénieurs et fondateurs."
+    },
+    "pt": {
+     "desc": "Conferência humanoide de três dias para engenheiros e fundadores."
+    },
+    "zh": {
+     "desc": "面向工程师和创业者的三天人形机器人会议。"
+    }
+   }
+  },
+  {
+   "id": "icra27",
+   "name": "ICRA 2027",
+   "start": "2027-05-24",
+   "end": "2027-05-28",
+   "city": "Seoul",
+   "country": "kr",
+   "kind": "kutatas",
+   "url": "https://2027.ieee-icra.org/",
+   "desc": "A robotika legnagyobb kutatási konferenciája kiállítással és robotversenyekkel.",
+   "tr": {
+    "en": {
+     "desc": "Robotics’ largest research conference, with an expo and robot competitions."
+    },
+    "es": {
+     "desc": "La mayor conferencia de investigación en robótica, con expo y competencias."
+    },
+    "de": {
+     "desc": "Die größte Robotik-Forschungskonferenz mit Ausstellung und Wettbewerben."
+    },
+    "fr": {
+     "desc": "La plus grande conférence de recherche en robotique, avec exposition et compétitions."
+    },
+    "pt": {
+     "desc": "A maior conferência de pesquisa em robótica, com exposição e competições."
+    },
+    "zh": {
+     "desc": "全球最大的机器人学术会议，设展览与机器人竞赛。"
+    }
+   }
+  },
+  {
+   "id": "hrte27",
+   "name": "Hangzhou International Humanoid Robot & Robotics Technology Expo",
+   "start": "2027-05-27",
+   "end": "2027-05-29",
+   "city": "Hangzhou",
+   "country": "cn",
+   "kind": "expo",
+   "url": "https://expolume.com/?p=32777",
+   "desc": "Kifejezetten humanoid robotokra és ellátási láncukra épülő vásár konferenciával és versennyel.",
+   "tr": {
+    "en": {
+     "desc": "An expo dedicated to humanoids and their supply chain, with a conference and competition."
+    },
+    "es": {
+     "desc": "Feria dedicada a humanoides y su cadena de suministro, con conferencia y competencia."
+    },
+    "de": {
+     "desc": "Messe speziell für Humanoide und ihre Lieferkette, mit Konferenz und Wettbewerb."
+    },
+    "fr": {
+     "desc": "Salon dédié aux humanoïdes et à leur chaîne d’approvisionnement, avec conférence et compétition."
+    },
+    "pt": {
+     "desc": "Feira dedicada a humanoides e sua cadeia de suprimentos, com conferência e competição."
+    },
+    "zh": {
+     "desc": "专注人形机器人及其产业链的展会，设会议与竞赛。"
+    }
+   }
+  },
+  {
+   "id": "rse27",
+   "name": "Robotics Summit & Expo",
+   "start": "2027-06-02",
+   "end": "2027-06-03",
+   "city": "Boston",
+   "country": "us",
+   "kind": "konf",
+   "url": "https://www.roboticssummit.com/",
+   "desc": "Kereskedelmi robotok fejlesztése: mérnöki gyakorlat, alkatrészek, humanoid szekciók.",
+   "tr": {
+    "en": {
+     "desc": "Building commercial robots: engineering practice, components, humanoid sessions."
+    },
+    "es": {
+     "desc": "Desarrollo de robots comerciales: ingeniería, componentes, sesiones de humanoides."
+    },
+    "de": {
+     "desc": "Entwicklung kommerzieller Roboter: Engineering, Komponenten, Humanoiden-Sessions."
+    },
+    "fr": {
+     "desc": "Développement de robots commerciaux : ingénierie, composants, sessions humanoïdes."
+    },
+    "pt": {
+     "desc": "Desenvolvimento de robôs comerciais: engenharia, componentes, sessões de humanoides."
+    },
+    "zh": {
+     "desc": "商用机器人开发：工程实践、零部件与人形机器人专场。"
+    }
+   }
+  },
+  {
+   "id": "aut27",
+   "name": "automatica 2027",
+   "start": "2027-06-22",
+   "end": "2027-06-25",
+   "city": "München",
+   "country": "de",
+   "kind": "expo",
+   "url": "https://automatica-munich.com/en/",
+   "desc": "Európa vezető automatizálási és robotikai vására, szolgáltató robotika szekcióval.",
+   "tr": {
+    "en": {
+     "desc": "Europe’s leading automation and robotics fair, with a service robotics area."
+    },
+    "es": {
+     "desc": "La principal feria de automatización y robótica de Europa, con área de robótica de servicio."
+    },
+    "de": {
+     "desc": "Europas Leitmesse für Automation und Robotik, mit Servicerobotik-Bereich."
+    },
+    "fr": {
+     "desc": "Le salon phare européen de l’automatisation et de la robotique, avec un espace robotique de service."
+    },
+    "pt": {
+     "desc": "A principal feira de automação e robótica da Europa, com área de robótica de serviço."
+    },
+    "zh": {
+     "desc": "欧洲领先的自动化与机器人展，设服务机器人专区。"
+    }
+   }
+  },
+  {
+   "id": "wrc27",
+   "name": "World Robot Conference 2027",
+   "start": "2027-08-18",
+   "end": "2027-08-22",
+   "city": "Beijing",
+   "country": "cn",
+   "kind": "expo",
+   "url": "https://eu.36kr.com/en/p/3952887367646337",
+   "desc": "A legnagyobb kínai robotos esemény, a humanoidgyártók fő bemutatkozási helye.",
+   "tr": {
+    "en": {
+     "desc": "China’s largest robotics event and the main stage for humanoid makers."
+    },
+    "es": {
+     "desc": "El mayor evento de robótica de China y el gran escaparate de los fabricantes de humanoides."
+    },
+    "de": {
+     "desc": "Chinas größtes Robotik-Event und Hauptbühne der Humanoiden-Hersteller."
+    },
+    "fr": {
+     "desc": "Le plus grand événement robotique de Chine, vitrine principale des fabricants d’humanoïdes."
+    },
+    "pt": {
+     "desc": "O maior evento de robótica da China e principal vitrine dos fabricantes de humanoides."
+    },
+    "zh": {
+     "desc": "中国最大的机器人盛会，人形机器人厂商的主要展示舞台。"
+    }
+   }
+  },
+  {
+   "id": "iros27",
+   "name": "IROS 2027",
+   "start": "2027-09-26",
+   "end": "2027-10-01",
+   "city": "Firenze",
+   "country": "it",
+   "kind": "kutatas",
+   "url": "https://www.beri.net/events/iros-2027",
+   "desc": "Nagy nemzetközi robotikai kutatási konferencia workshopokkal és kiállítással.",
+   "tr": {
+    "en": {
+     "desc": "Major international robotics research conference with workshops and an exhibition."
+    },
+    "es": {
+     "desc": "Gran conferencia internacional de investigación en robótica con talleres y exposición."
+    },
+    "de": {
+     "desc": "Große internationale Robotik-Forschungskonferenz mit Workshops und Ausstellung."
+    },
+    "fr": {
+     "desc": "Grande conférence internationale de recherche en robotique, avec ateliers et exposition."
+    },
+    "pt": {
+     "desc": "Grande conferência internacional de pesquisa em robótica com workshops e exposição."
+    },
+    "zh": {
+     "desc": "大型国际机器人学术会议，设研讨会与展览。"
+    }
+   }
+  },
+  {
+   "id": "icra28",
+   "name": "ICRA 2028 – Guadalajara",
+   "start": "2028-05-15",
+   "end": "2028-05-19",
+   "city": "Guadalajara",
+   "country": "mx",
+   "kind": "kutatas",
+   "url": "https://www.prweb.com/releases/guadalajara-convention-and-visitors-bureau-announces-selection-as-host-city-for-the-2028-international-conference-on-robotics-and-automation-icra-302316118.html",
+   "desc": "Először Mexikóban: a robotika legnagyobb konferenciája az Expo Guadalajarában, 8000+ résztvevővel.",
+   "tr": {
+    "en": {
+     "desc": "First time in Mexico: robotics’ largest conference at Expo Guadalajara, 8,000+ attendees."
+    },
+    "es": {
+     "desc": "Por primera vez en México: la mayor conferencia de robótica en Expo Guadalajara, con más de 8,000 asistentes."
+    },
+    "de": {
+     "desc": "Erstmals in Mexiko: die größte Robotik-Konferenz in der Expo Guadalajara, 8.000+ Teilnehmende."
+    },
+    "fr": {
+     "desc": "Pour la première fois au Mexique : la plus grande conférence de robotique à l’Expo Guadalajara, plus de 8 000 participants."
+    },
+    "pt": {
+     "desc": "Pela primeira vez no México: a maior conferência de robótica na Expo Guadalajara, mais de 8.000 participantes."
+    },
+    "zh": {
+     "desc": "首次在墨西哥举办：全球最大机器人会议落地瓜达拉哈拉博览中心，预计8000多人参会。"
+    }
+   }
+  }
  ]
 }

@@ -6,7 +6,7 @@ function withTr(k,docs){if(!SEED||!Array.isArray(SEED[k]))return docs;const ix=O
   return docs.map(d=>{const s=ix[d.id];if(s){if(!d.web&&s.web)d={...d,web:s.web};if(!d.learn&&s.learn)d={...d,learn:s.learn}}if(d.tr)return d;if(!s||!s.tr)return d;const tr={};
     for(const L in s.tr){tr[L]={};for(const f in s.tr[L]){if(f==='avail'||f==='service'){const o={};for(const lo in s.tr[L][f]){if((d[f]||{})[lo]===(s[f]||{})[lo])o[lo]=s.tr[L][f][lo]}tr[L][f]=o}else if(d[f]===s[f])tr[L][f]=s.tr[L][f]}}
     return{...d,tr}})}
-const S={actors:[],links:[],metrics:[],events:[],glossary:[],sources:[],products:[],fin:[],csemege:[],careers:[],funding:[],anatomy:[],meta:null};if(window.BOR_SEED)Object.assign(S,window.BOR_SEED);const ERR=[];const PAGE=window.BOR_PAGE||new URLSearchParams(location.search).get('page')||'';document.body.classList.add('page-'+(PAGE||'home'));const pageHref=p=>window.BOR_WIX?'/'+p+'.html':'?page='+p;var ANP='kez',FUC='',GF={cat:'',q:''},JF={country:'',work:new Set(),kind:new Set()};
+const S={actors:[],links:[],metrics:[],events:[],glossary:[],sources:[],products:[],fin:[],csemege:[],careers:[],funding:[],anatomy:[],calendar:[],suppliers:[],supsubs:[],meta:null};if(window.BOR_SEED)Object.assign(S,window.BOR_SEED);const ERR=[];const PAGE=window.BOR_PAGE||new URLSearchParams(location.search).get('page')||'';document.body.classList.add('page-'+(PAGE||'home'));const pageHref=p=>window.BOR_WIX?'/'+p+'.html':'?page='+p;var CALC='',CALK='',ANP='kez',FUC='',GF={cat:'',q:''},JF={country:'',work:new Set(),kind:new Set()};
 const on=new Set(Object.keys(COLORS));let sel=null,q='',globe=null,land=null,dbState='';
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -306,7 +306,7 @@ function limitAll(){
   document.querySelectorAll('#rolesecs section').forEach(s=>L(s.querySelector('tbody'),'tr',5,s.id));
   L($('news').querySelector('ul'),'li',5,'news');L($('srcs').querySelector('tbody'),'tr',5,'srcs');L($('gloss'),'details',6,'gloss');L($('tgrid'),'.tc',6,'tgrid');L($('jgrid'),'.tc',6,'jgrid');
 }
-function renderAll(){renderJA();renderFin();renderAnat();renderFunding();renderCs();renderJobs();renderTiles();renderDetail();renderKpis();renderSecs();renderRest();renderCmp();renderRobots();drawGlobe();applyColl();limitAll()}
+function renderAll(){renderCal();renderJA();renderFin();renderAnat();renderFunding();renderCs();renderJobs();renderTiles();renderDetail();renderKpis();renderSecs();renderRest();renderCmp();renderRobots();drawGlobe();applyColl();limitAll()}
 
 rInit();$('kalOpen').addEventListener('click',()=>{COLL.delete('kalibral');applyColl()});applyStatic();renderQuiz();renderAll();initGlobe();
 (async()=>{
@@ -366,6 +366,7 @@ function renderTiles(){const box=$('tilegrid');if(!box)return;const N=t('nav');c
    ['anatomia',t('anNav'),t('tAnat'),'','hot'],
    ['befektetes',t('fuNav'),t('tFund').replace('{n}',(S.funding||[]).length).replace('{s}',(()=>{const b=(S.funding||[]).reduce((x,f)=>x+(f.usdM||0),0)/1000;return LANG==='zh'?(b*10).toFixed(0):b.toFixed(1)})()),'',''],
    ['penzugy',t('finNav'),t('tFin'),'',''],
+   ['naptar',t('calNav'),(()=>{const n=calUp()[0];return n?calDate(n):''})(),(()=>{const n=calUp()[0];return n?n.name+' · '+n.city:''})(),'hot'],
    ['hirek',N.hirek,ev?ev.date:'',ev?tx(ev,'title'):'',''],
    ['szoszedet',N.szoszedet,t('tGloss').replace('{n}',S.glossary.length),'','']];
   box.innerHTML=T2.map(([id,ti,a1,a2,h])=>`<button type="button" class="tile${h?' hot':''}" data-tile="${id}"><span class="tt">${esc(ti)}</span><span class="t1">${esc(a1)}</span>${a2?`<span class="t2">${esc(a2)}</span>`:''}<span class="ta">→</span></button>`).join('')}
@@ -416,5 +417,15 @@ document.addEventListener('submit',async e=>{if(e.target.id!=='jalert')return;e.
   if(typeof window.borSubscribe!=='function'){msg.textContent=t('jaOnlyLive');return}
   const pick=id=>[...document.querySelectorAll('#'+id+' [aria-pressed=true]')].map(b=>b.dataset.v);
   try{await window.borSubscribe({email,country:$('jaCountry').value,workplace:pick('jaWork'),kinds:pick('jaKind'),lang:LANG,consent:true,consentText:t('jaConsent')});msg.textContent=t('jaOk');e.target.reset();renderJA()}catch(x){msg.textContent=t('jaErr')}});
+
+function calUp(){const d=new Date().toISOString().slice(0,10);return [...(S.calendar||[])].filter(e=>(e.end||e.start)>=d).sort((x,y)=>x.start.localeCompare(y.start))}
+function calDate(e){const f=s=>new Date(s+'T12:00:00Z').toLocaleDateString(LANG==='zh'?'zh-CN':LANG==='es'?'es-MX':LANG==='pt'?'pt-BR':LANG,{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});return e.end&&e.end!==e.start?f(e.start)+' – '+f(e.end):f(e.start)}
+function renderCal(){const box=$('calgrid');if(!box)return;const U=calUp(),CN=t('jbCountries'),K=['expo','konf','kutatas','verseny'];
+  const cs=[...new Set(U.map(e=>e.country))];$('calc').innerHTML=`<option value="">${esc(t('jbGlobal'))}</option>`+cs.map(c=>`<option value="${c}"${CALC===c?' selected':''}>${esc(CN[c]||c.toUpperCase())}</option>`).join('');
+  $('calk').innerHTML=['',...K.filter(k=>U.some(e=>e.kind===k))].map(k=>`<button type="button" class="cap" aria-pressed="${CALK===k}" data-calk="${k}">${esc(k?t('ck_'+k):t('vAll'))}</button>`).join('');
+  const L=U.filter(e=>(!CALC||e.country===CALC)&&(!CALK||e.kind===CALK));
+  box.innerHTML=L.map(e=>`<article class="tc${e.country==='mx'?' calhot':''}"><div class="tch"><span class="vd vd-igaz">${esc(t('ck_'+e.kind))}</span><span class="td">${esc(calDate(e))}</span></div><h3>${esc(e.name)}</h3><p class="tpl">${flag(e.country)} ${esc(e.city)}, ${esc(CN[e.country]||e.country.toUpperCase())}</p><p>${esc(tx(e,'desc'))}</p>${safe(e.url)?`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(t('calSite'))} ↗</a>`:''}</article>`).join('')||`<p class="meta">—</p>`}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-calk]');if(!b)return;CALK=b.dataset.calk;renderCal();limitAll()});
+document.addEventListener('change',e=>{if(e.target.id!=='calc')return;CALC=e.target.value;renderCal();limitAll()});
 
 }

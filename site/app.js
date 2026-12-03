@@ -8,7 +8,7 @@ function withTr(k,docs){if(!SEED||!Array.isArray(SEED[k]))return docs;const ix=O
   return docs.map(d=>{const s=ix[d.id];if(s){if(!d.web&&s.web)d={...d,web:s.web};if(!d.learn&&s.learn)d={...d,learn:s.learn}}if(d.tr)return d;if(!s||!s.tr)return d;const tr={};
     for(const L in s.tr){tr[L]={};for(const f in s.tr[L]){if(f==='avail'||f==='service'){const o={};for(const lo in s.tr[L][f]){if((d[f]||{})[lo]===(s[f]||{})[lo])o[lo]=s.tr[L][f][lo]}tr[L][f]=o}else if(d[f]===s[f])tr[L][f]=s.tr[L][f]}}
     return{...d,tr}})}
-const S={actors:[],links:[],metrics:[],events:[],glossary:[],sources:[],products:[],fin:[],csemege:[],careers:[],funding:[],meta:null};if(window.BOR_SEED)Object.assign(S,window.BOR_SEED);const ERR=[];var FUC='',GF={cat:'',q:''},JF={country:'',work:new Set(),kind:new Set()};
+const S={actors:[],links:[],metrics:[],events:[],glossary:[],sources:[],products:[],fin:[],csemege:[],careers:[],funding:[],anatomy:[],meta:null};if(window.BOR_SEED)Object.assign(S,window.BOR_SEED);const ERR=[];var ANP='kez',FUC='',GF={cat:'',q:''},JF={country:'',work:new Set(),kind:new Set()};
 const on=new Set(Object.keys(COLORS));let sel=null,q='',globe=null,land=null,dbState='';
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -33,7 +33,7 @@ function applyStatic(){
   document.querySelectorAll('[data-ip]').forEach(e=>e.setAttribute('placeholder',t(e.dataset.ip)));
   document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===LANG));
   const N=t('nav');
-  $('secnav').innerHTML=[['karrier',t('jbNav')],['kalibral',N.kalibral],['robotok',N.robotok],['penzugy',t('finNav')],['befektetes',t('fuNav')],['csemege',t('csNav')],['szamok',N.szamok],...SECS.map(s=>[s[0],t('secs')[s[0]][0]]),['hirek',N.hirek],['szoszedet',N.szoszedet],['forrasok',N.forrasok]].map(([h,x])=>`<a href="#${h}">${esc(x)}</a>`).join('');
+  $('secnav').innerHTML=[['karrier',t('jbNav')],['kalibral',N.kalibral],['robotok',N.robotok],['anatomia',t('anNav')],['penzugy',t('finNav')],['befektetes',t('fuNav')],['csemege',t('csNav')],['szamok',N.szamok],...SECS.map(s=>[s[0],t('secs')[s[0]][0]]),['hirek',N.hirek],['szoszedet',N.szoszedet],['forrasok',N.forrasok]].map(([h,x])=>`<a href="#${h}">${esc(x)}</a>`).join('');
   $('roles').innerHTML=Object.entries(COLORS).map(([k,c])=>`<button class="chip" aria-pressed="${on.has(k)}" data-r="${k}"><span class="dot" style="background:${c}"></span>${esc(roleName(k))}</button>`).join('');
   if(globe)$('gnote').textContent=t('gReady');
 }
@@ -308,7 +308,7 @@ function limitAll(){
   document.querySelectorAll('#rolesecs section').forEach(s=>L(s.querySelector('tbody'),'tr',5,s.id));
   L($('news').querySelector('ul'),'li',5,'news');L($('srcs').querySelector('tbody'),'tr',5,'srcs');L($('gloss'),'details',6,'gloss');L($('tgrid'),'.tc',6,'tgrid');L($('jgrid'),'.tc',6,'jgrid');
 }
-function renderAll(){renderFin();renderFunding();renderCs();renderJobs();renderTiles();renderDetail();renderKpis();renderSecs();renderRest();renderCmp();renderRobots();drawGlobe();applyColl();limitAll()}
+function renderAll(){renderFin();renderAnat();renderFunding();renderCs();renderJobs();renderTiles();renderDetail();renderKpis();renderSecs();renderRest();renderCmp();renderRobots();drawGlobe();applyColl();limitAll()}
 
 rInit();$('kalOpen').addEventListener('click',()=>{COLL.delete('kalibral');applyColl()});applyStatic();renderQuiz();renderAll();initGlobe();
 (async()=>{
@@ -319,7 +319,7 @@ rInit();$('kalOpen').addEventListener('click',()=>{COLL.delete('kalibral');apply
   let got=false;const tm=setTimeout(()=>{if(!got){dbState='dbSlow';renderRest()}},10000);
   let pend=0;const sched=()=>{if(pend)return;pend=requestAnimationFrame(()=>{pend=0;renderAll()})};
   for(const k of ['actors','links','metrics','events','glossary','sources','products','fin','csemege','careers','funding']){
-    db.collection(k).onSnapshot(s=>{got=true;clearTimeout(tm);dbState='';if(s.size>0){const dbd=s.docs.map(d=>({id:d.id,...d.data()}));const ids=new Set(dbd.map(d=>d.id));const extra=(SEED&&Array.isArray(SEED[k]))?SEED[k].filter(d=>!ids.has(d.id)):[];S[k]=withTr(k,[...dbd,...extra])}sched()},e=>{clearTimeout(tm);ERR.push(k+': '+(e&&e.code||'error'));sched()});
+    db.collection(k).onSnapshot(s=>{got=true;clearTimeout(tm);dbState='';if(s.size>0){const dbd=s.docs.map(d=>({id:d.id,...d.data()}));const ids=new Set(dbd.map(d=>d.id));const nm=d=>String(d.term||d.name||'').toLowerCase();const names=new Set(dbd.map(nm).filter(Boolean));const extra=(SEED&&Array.isArray(SEED[k]))?SEED[k].filter(d=>!ids.has(d.id)&&!(nm(d)&&names.has(nm(d)))):[];S[k]=withTr(k,[...dbd,...extra])}sched()},e=>{clearTimeout(tm);ERR.push(k+': '+(e&&e.code||'error'));sched()});
   }
   db.doc('meta/info').onSnapshot(s=>{if(s.exists){const d=s.data();S.meta=(!d.tr&&SEED&&SEED.meta&&SEED.meta.note===d.note)?{...d,tr:SEED.meta.tr}:d};sched()},e=>{ERR.push('meta: '+(e&&e.code||'error'));sched()});
 })();
@@ -365,6 +365,7 @@ function renderTiles(){const box=$('tilegrid');if(!box)return;const N=t('nav');c
    ['robotok',N.robotok,t('tRobots').replace('{n}',P.length).replace('{k}',P.filter(p=>(p.status||'kaphato')==='kaphato').length),'',''],
    ['csemege',t('csNav'),cs?t('v'+cap1(cs.verdict))+':':'',cs?tx(cs,'title'):'','hot'],
    ['oktatas',t('secs').oktatas[0],t('tLearn').replace('{n}',S.actors.filter(a=>!a.internal&&(a.roles||[]).includes('oktatas')).length),'','hot'],
+   ['anatomia',t('anNav'),t('tAnat'),'','hot'],
    ['befektetes',t('fuNav'),t('tFund').replace('{n}',(S.funding||[]).length).replace('{s}',(()=>{const b=(S.funding||[]).reduce((x,f)=>x+(f.usdM||0),0)/1000;return LANG==='zh'?(b*10).toFixed(0):b.toFixed(1)})()),'',''],
    ['penzugy',t('finNav'),t('tFin'),'',''],
    ['hirek',N.hirek,ev?ev.date:'',ev?tx(ev,'title'):'',''],
@@ -385,5 +386,20 @@ function renderFunding(){const box=$('fuT');if(!box)return;const m=byId();const 
   box.innerHTML=`<thead><tr>${th.map(x=>`<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${L.map(f=>{const a=m[f.actor];return `<tr><td data-l="${esc(th[0])}">${esc(f.date)}</td><td data-l="${esc(th[1])}">${a?`<button type="button" class="linkbtn" data-prof="${esc(a.id)}"><b>${esc(f.company)}</b></button>`:`<b>${esc(f.company)}</b>`}</td><td data-l="${esc(th[2])}">${esc(f.round||'–')}</td><td data-l="${esc(th[3])}">${esc(amt(f))}${f.cur!=='USD'?` <span class="meta">(≈ ${fmt(f.usdM*1e6,'USD')})</span>`:''}</td><td data-l="${esc(th[4])}">${f.valuation?fmt(f.valuation*1e6,'USD'):'–'}</td><td data-l="${esc(th[5])}">${(f.lead||[]).map(x=>`<b>${esc(x)}</b> (${esc(t('fuLeadMark'))})`).concat((f.investors||[]).map(esc)).join(', ')||'–'}</td><td data-l="${esc(th[6])}">${safe(f.url)?`<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(t('source'))} ↗</a>`:''}</td></tr>`}).join('')}</tbody>`;
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-fuc]');if(b){FUC=b.dataset.fuc;renderFunding()}});
+
+function renderAnat(){const box=$('anpanel');if(!box)return;const A=S.anatomy||[];if(!A.length)return;
+  if(!A.find(p=>p.id===ANP))ANP=A[0].id;
+  $('anparts').innerHTML=A.map(p=>`<button type="button" class="cap" aria-pressed="${p.id===ANP}" data-anp="${p.id}">${esc(tx(p,'title'))}</button>`).join('');
+  document.querySelectorAll('#ansvg .ap').forEach(g=>g.classList.toggle('on',g.dataset.part===ANP));
+  const p=A.find(x=>x.id===ANP);const G=S.glossary||[];
+  const gl=G.filter(g=>(p.gloss||[]).includes(g.id)||(p.glossEn||[]).some(n=>{const e=(g.en||(g.tr&&g.tr.en&&g.tr.en.term)||'').toLowerCase();return e.startsWith(n.toLowerCase())}));
+  const P=(S.products||[]).filter(r=>p.robots==='kez'?(r.caps||[]).includes('kez'):p.robots==='lab'?((r.caps||[]).includes('jar')||(r.caps||[]).includes('kerek')):false).filter(r=>['kaphato','elorendel','berel'].includes(r.status||'kaphato')).slice(0,8);
+  box.innerHTML=`<h3>${esc(tx(p,'title'))}</h3><p class="anq">${esc(t('anWhat'))}</p><p>${esc(tx(p,'what'))}</p><p class="anq">${esc(t('anSpecs'))}</p><p>${esc(tx(p,'specs'))}</p><p class="anq">${esc(t('anFails'))}</p><p>${esc(tx(p,'fails'))}</p>
+  <p class="anq">${esc(t('anLinks'))}</p><div class="caps">${(p.links||[]).map(id=>{const q=A.find(x=>x.id===id);return q?`<button type="button" class="cap" data-anp="${id}">${esc(tx(q,'title'))} →</button>`:''}).join('')}</div>
+  ${gl.length?`<p class="anq">${esc(t('anGloss'))}</p><div class="caps">${gl.map(g=>`<button type="button" class="cap" data-gterm="${esc(g.id)}">${esc(tx(g,'term'))}</button>`).join('')}</div>`:''}
+  ${P.length?`<p class="anq">${esc(t('anRobots'))}</p><div class="caps">${P.map(r=>`<span class="cap" style="cursor:default">${esc(r.name)}</span>`).join('')}</div>`:''}`;}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-anp]');if(b){ANP=b.dataset.anp;renderAnat();return}
+  const g=e.target.closest('#ansvg .ap');if(g){ANP=g.dataset.part;renderAnat();return}
+  const gt=e.target.closest('[data-gterm]');if(gt){const G=(S.glossary||[]).find(x=>x.id===gt.dataset.gterm);if(!G)return;GF.cat='';GF.q=String(tx(G,'term')).toLowerCase();const q=$('gq');if(q)q.value=tx(G,'term');COLL.delete('szoszedet');applyColl();renderRest();limitAll();$('szoszedet').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});setTimeout(()=>{const d=document.querySelector('#gloss details');if(d)d.open=true},300)}});
 
 }

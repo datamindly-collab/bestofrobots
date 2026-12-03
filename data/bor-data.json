@@ -9548,7 +9548,10 @@
     "ipar"
    ],
    "weightKg": 230,
-   "year": 2024
+   "year": 2024,
+   "img": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/proA2WOne-img.png",
+   "imgPage": "https://agibot.com/products/A2_W",
+   "imgCredit": "© AgiBot"
   },
   {
    "id": "agibot_a3",
@@ -10860,7 +10863,10 @@
     "oktatas"
    ],
    "weightKg": 42,
-   "year": 2026
+   "year": 2026,
+   "img": "https://fe-cdn.booster.tech/booster-official-website/release-0.1.27/_astro/robot-t2.DZUi1Dbz.webp",
+   "imgPage": "https://www.booster.tech/booster-t2/",
+   "imgCredit": "© Booster Robotics"
   },
   {
    "id": "byd_xiaodi",
@@ -11404,7 +11410,10 @@
     "haztartas"
    ],
    "weightKg": 135,
-   "year": 2025
+   "year": 2025,
+   "img": "https://cdn.sanity.io/images/b8xzly2c/production/f2f64eabd6bd2386832bb9b6f650607a81e84cec-1920x1080.png?fm=jpg&q=95",
+   "imgPage": "https://www.dexmate.com/product/vega-1-pro",
+   "imgCredit": "© Dexmate"
   },
   {
    "id": "dobot_atommax",
@@ -11652,7 +11661,10 @@
     "recepcio",
     "kutatas"
    ],
-   "year": 2022
+   "year": 2022,
+   "img": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_40jqdrnd3v8v183r6r55fsabms/10ebde36b784e1246763bf883563a74d_1796234897886.png",
+   "imgPage": "https://engineeredarts.com/robot/ameca/",
+   "imgCredit": "© Engineered Arts"
   },
   {
    "id": "enchanted_mirokai",
@@ -11760,7 +11772,10 @@
     "tars",
     "kutatas"
    ],
-   "year": 2024
+   "year": 2024,
+   "img": "https://images.prismic.io/enchanted-tools/aiqtCKlQnVZVENl1_A7408986.png?auto=compress&rect=0%2C496%2C7008%2C3679&w=1200&h=630&fm=jpg",
+   "imgPage": "https://enchanted.tools/buy-mirokai",
+   "imgCredit": "© Enchanted Tools"
   },
   {
    "id": "engineai_pm01",
@@ -11877,7 +11892,10 @@
     "ipar"
    ],
    "weightKg": 40,
-   "year": 2024
+   "year": 2024,
+   "img": "https://en-engineai-sv-1304599088.cos.na-siliconvalley.myqcloud.com/uploads/upload/images/20251201/514fba4aa34753f7c0b87ecb81fe6044.PNG",
+   "imgPage": "https://en.engineai.com.cn/product-pm01.html",
+   "imgCredit": "© EngineAI"
   },
   {
    "id": "engineai_sa02",
@@ -12039,7 +12057,10 @@
     "kutatas"
    ],
    "weightKg": 75,
-   "year": 2025
+   "year": 2025,
+   "img": "https://en-engineai-sv-1304599088.cos.na-siliconvalley.myqcloud.com/uploads/upload/images/20251112/3c558d73c8699d1dad7e616e33b6388b.jpg",
+   "imgPage": "https://en.engineai.com.cn/product-t800.html",
+   "imgCredit": "© EngineAI"
   },
   {
    "id": "figure_03",
@@ -14108,7 +14129,10 @@
     "oktatas"
    ],
    "weightKg": 70,
-   "year": 2026
+   "year": 2026,
+   "img": "https://www.magiclab.top/imgs/x1/x1-v2.png",
+   "imgPage": "https://www.magiclab.top/en/x1",
+   "imgCredit": "© MagicLab"
   },
   {
    "id": "magiclab_z1",
@@ -14225,7 +14249,10 @@
     "tars"
    ],
    "weightKg": 40,
-   "year": 2025
+   "year": 2025,
+   "img": "https://www.magiclab.top/imgs/z1/z1-banner.jpg",
+   "imgPage": "https://www.magiclab.top/en/z1",
+   "imgCredit": "© MagicLab"
   },
   {
    "id": "mentee_menteebot",
@@ -14433,7 +14460,10 @@
     "ipar",
     "kutatas"
    ],
-   "year": 2026
+   "year": 2026,
+   "img": "https://neura-robotics.com/wp-content/uploads/2025/07/4NE1_Gen3_NEURA_Robotics_Header_Image-Mirrored-1024x576.png",
+   "imgPage": "https://neura-robotics.com/products/4ne1/",
+   "imgCredit": "© NEURA Robotics"
   },
   {
    "id": "noetix_bumi",
@@ -15137,7 +15167,10 @@
     "kutatas",
     "oktatas"
    ],
-   "year": 2021
+   "year": 2021,
+   "img": "https://pal-robotics.com/wp-content/uploads/2025/10/KOO-7DoF-1-644x1024.png",
+   "imgPage": "https://pal-robotics.com/robot/kangaroo/",
+   "imgCredit": "© PAL Robotics"
   },
   {
    "id": "pal_talos",
@@ -15241,7 +15274,10 @@
     "kutatas"
    ],
    "weightKg": 95,
-   "year": 2017
+   "year": 2017,
+   "img": "https://pal-robotics.com/wp-content/uploads/2024/04/TALOS-Robot-918x1024.webp",
+   "imgPage": "https://pal-robotics.com/robot/talos/",
+   "imgCredit": "© PAL Robotics"
   },
   {
    "id": "pal_tiagopro",
@@ -15334,7 +15370,10 @@
     "kutatas",
     "ipar"
    ],
-   "year": 2023
+   "year": 2023,
+   "img": "https://pal-robotics.com/wp-content/uploads/2025/01/TIAGoPro_Sided1_Mobile-Manipulator_PAL-Robotics-921x1024.webp",
+   "imgPage": "https://pal-robotics.com/robot/tiago-pro/",
+   "imgCredit": "© PAL Robotics"
   },
   {
    "id": "pndbotics_adamsp",
@@ -15592,7 +15631,10 @@
     "recepcio"
    ],
    "weightKg": 65,
-   "year": 2024
+   "year": 2024,
+   "img": "https://cdn.pudutech.com/official-website/d9/d9.webp",
+   "imgPage": "https://pudurobotics.com/products/d9",
+   "imgCredit": "© Pudu Robotics"
   },
   {
    "id": "pudu_flashbotarm",
@@ -15747,7 +15789,10 @@
     "ipar"
    ],
    "weightKg": 131,
-   "year": 2024
+   "year": 2024,
+   "img": "https://rainbow-robotics.com/wp-content/uploads/rainbow-media-kit/2026-08/rby-rb-y1-front-1024x1024.png",
+   "imgPage": "https://rainbow-robotics.com/en/products/mobile-humanoid/rb-y-series/rb-y1/",
+   "imgCredit": "© Rainbow Robotics"
   },
   {
    "id": "realbotix_fseries",
@@ -15945,7 +15990,10 @@
     "kutatas"
    ],
    "weightKg": 125,
-   "year": 2025
+   "year": 2025,
+   "img": "https://www.realman-robotics.com/prop/products-images/%E8%BD%AE%E5%BC%8F%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA/RealBOT/%E8%BD%AE%E5%BC%8F%E4%BA%BA%E5%BD%A203-2.png",
+   "imgPage": "https://www.realman-robotics.com/en/products/realbot-humanoid.html",
+   "imgCredit": "© RealMan Robotics"
   },
   {
    "id": "realman_realbotl2",
@@ -17000,7 +17048,10 @@
    "uses": [
     "haztartas"
    ],
-   "year": 2026
+   "year": 2026,
+   "img": "https://www.switch-bot.com/cdn/shop/files/H1_1x_1_1200x1200.png?v=1767594228",
+   "imgPage": "https://www.switch-bot.com/products/onero-h1",
+   "imgCredit": "© SwitchBot"
   },
   {
    "id": "tesla_optimus",
@@ -17168,7 +17219,10 @@
    "uses": [
     "ipar"
    ],
-   "year": 2025
+   "year": 2025,
+   "img": "https://owebsite-cdn.ubtrobot.com/resources/image/2025/08/20/710748198469701.jpg",
+   "imgPage": "https://www.ubtrobot.com/en/humanoid/products/cruzr-s2",
+   "imgCredit": "© UBTech Robotics"
   },
   {
    "id": "ubtech_cruzry1",
@@ -17556,7 +17610,10 @@
     "recepcio"
    ],
    "weightKg": 43,
-   "year": 2025
+   "year": 2025,
+   "img": "https://owebsite-cdn.ubtrobot.com/resources/image/2025/04/25/669353050329157.png",
+   "imgPage": "https://www.ubtrobot.com/en/humanoid/products/walker-c",
+   "imgCredit": "© UBTech Robotics"
   },
   {
    "id": "ubtech_walkerc1",
@@ -17967,7 +18024,10 @@
     "rendezveny"
    ],
    "weightKg": 35,
-   "year": 2026
+   "year": 2026,
+   "img": "https://www.unitree.com/images/0e5960107c1648a490cf11f869941269_2000x1346.png",
+   "imgPage": "https://www.unitree.com/G1plus",
+   "imgCredit": "© Unitree Robotics"
   },
   {
    "id": "unitree_h1",
@@ -18041,7 +18101,10 @@
     "kutatas"
    ],
    "weightKg": 47,
-   "year": 2023
+   "year": 2023,
+   "img": "https://www.unitree.com/images/d01aae29f6ed4165b0b2e01c811fb3b8_1419x852.png",
+   "imgPage": "https://www.unitree.com/h1",
+   "imgCredit": "© Unitree Robotics"
   },
   {
    "id": "unitree_h2",
@@ -18261,7 +18324,10 @@
     "ipar",
     "kutatas"
    ],
-   "weightKg": 120
+   "weightKg": 120,
+   "img": "https://www.unitree.com/images/1e0c93ccf9db4ff4ae8e48581ef3ea54_1354x722.png",
+   "imgPage": "https://www.unitree.com/H2-D/",
+   "imgCredit": "© Unitree Robotics"
   },
   {
    "id": "unitree_h2plus",
@@ -18334,7 +18400,10 @@
     "kutatas"
    ],
    "weightKg": 70,
-   "year": 2026
+   "year": 2026,
+   "img": "https://www.unitree.com/images/0b9a2b0f727b48b2a5030689cc0f8f0a_3840x3760.jpg",
+   "imgPage": "https://www.unitree.com/H2plus",
+   "imgCredit": "© Unitree Robotics"
   },
   {
    "id": "unitree_h2x",
@@ -18632,7 +18701,10 @@
     "kutatas"
    ],
    "weightKg": 30,
-   "year": 2026
+   "year": 2026,
+   "img": "https://www.unitree.com/images/acb8ab749ddc45c9a35a6696144a3b19_3840x2411.png",
+   "imgPage": "https://www.unitree.com/R1-D",
+   "imgCredit": "© Unitree Robotics"
   },
   {
    "id": "weave_isaac1",
@@ -19126,7 +19198,10 @@
     "ipar",
     "recepcio"
    ],
-   "year": 2025
+   "year": 2025,
+   "img": "https://www.x-humanoid.com/img/ty5.png",
+   "imgPage": "https://www.x-humanoid.com/detail/tianyi.html",
+   "imgCredit": "© X-Humanoid"
   },
   {
    "id": "xiaomi_cyberone",

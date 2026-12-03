@@ -27,7 +27,7 @@
     window.BOR_WIX=1;window.BOR_LAND=fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json').then(r=>r.json()).then(async t=>{const tj=await import('https://cdn.jsdelivr.net/npm/topojson-client@3/+esm');return tj.feature(t,t.objects.countries)});
     addJs(i18);addJs(app);
     const d=JSON.parse(data);
-    for(const k of ['actors','links','metrics','events','glossary','sources','products','fin','csemege','careers'])window.borApply(k,d[k]||[]);
+    for(const k in d)if(Array.isArray(d[k]))window.borApply(k,d[k]);
     window.borApply('meta',d.meta?[d.meta]:[]);
   }catch(e){const b=document.getElementById('boot');if(b)b.textContent='Loading failed: '+e.message}
 })();

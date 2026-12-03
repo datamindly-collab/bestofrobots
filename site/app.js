@@ -8,7 +8,7 @@ function withTr(k,docs){if(!SEED||!Array.isArray(SEED[k]))return docs;const ix=O
   return docs.map(d=>{const s=ix[d.id];if(s){if(!d.web&&s.web)d={...d,web:s.web};if(!d.learn&&s.learn)d={...d,learn:s.learn}}if(d.tr)return d;if(!s||!s.tr)return d;const tr={};
     for(const L in s.tr){tr[L]={};for(const f in s.tr[L]){if(f==='avail'||f==='service'){const o={};for(const lo in s.tr[L][f]){if((d[f]||{})[lo]===(s[f]||{})[lo])o[lo]=s.tr[L][f][lo]}tr[L][f]=o}else if(d[f]===s[f])tr[L][f]=s.tr[L][f]}}
     return{...d,tr}})}
-const S={actors:[],links:[],metrics:[],events:[],glossary:[],sources:[],products:[],fin:[],csemege:[],careers:[],meta:null};if(window.BOR_SEED)Object.assign(S,window.BOR_SEED);const ERR=[];var GF={cat:'',q:''},JF={country:'',work:new Set(),kind:new Set()};
+const S={actors:[],links:[],metrics:[],events:[],glossary:[],sources:[],products:[],fin:[],csemege:[],careers:[],funding:[],meta:null};if(window.BOR_SEED)Object.assign(S,window.BOR_SEED);const ERR=[];var FUC='',GF={cat:'',q:''},JF={country:'',work:new Set(),kind:new Set()};
 const on=new Set(Object.keys(COLORS));let sel=null,q='',globe=null,land=null,dbState='';
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -33,7 +33,7 @@ function applyStatic(){
   document.querySelectorAll('[data-ip]').forEach(e=>e.setAttribute('placeholder',t(e.dataset.ip)));
   document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===LANG));
   const N=t('nav');
-  $('secnav').innerHTML=[['karrier',t('jbNav')],['kalibral',N.kalibral],['robotok',N.robotok],['penzugy',t('finNav')],['csemege',t('csNav')],['szamok',N.szamok],...SECS.map(s=>[s[0],t('secs')[s[0]][0]]),['hirek',N.hirek],['szoszedet',N.szoszedet],['forrasok',N.forrasok]].map(([h,x])=>`<a href="#${h}">${esc(x)}</a>`).join('');
+  $('secnav').innerHTML=[['karrier',t('jbNav')],['kalibral',N.kalibral],['robotok',N.robotok],['penzugy',t('finNav')],['befektetes',t('fuNav')],['csemege',t('csNav')],['szamok',N.szamok],...SECS.map(s=>[s[0],t('secs')[s[0]][0]]),['hirek',N.hirek],['szoszedet',N.szoszedet],['forrasok',N.forrasok]].map(([h,x])=>`<a href="#${h}">${esc(x)}</a>`).join('');
   $('roles').innerHTML=Object.entries(COLORS).map(([k,c])=>`<button class="chip" aria-pressed="${on.has(k)}" data-r="${k}"><span class="dot" style="background:${c}"></span>${esc(roleName(k))}</button>`).join('');
   if(globe)$('gnote').textContent=t('gReady');
 }
@@ -308,7 +308,7 @@ function limitAll(){
   document.querySelectorAll('#rolesecs section').forEach(s=>L(s.querySelector('tbody'),'tr',5,s.id));
   L($('news').querySelector('ul'),'li',5,'news');L($('srcs').querySelector('tbody'),'tr',5,'srcs');L($('gloss'),'details',6,'gloss');L($('tgrid'),'.tc',6,'tgrid');L($('jgrid'),'.tc',6,'jgrid');
 }
-function renderAll(){renderFin();renderCs();renderJobs();renderTiles();renderDetail();renderKpis();renderSecs();renderRest();renderCmp();renderRobots();drawGlobe();applyColl();limitAll()}
+function renderAll(){renderFin();renderFunding();renderCs();renderJobs();renderTiles();renderDetail();renderKpis();renderSecs();renderRest();renderCmp();renderRobots();drawGlobe();applyColl();limitAll()}
 
 rInit();$('kalOpen').addEventListener('click',()=>{COLL.delete('kalibral');applyColl()});applyStatic();renderQuiz();renderAll();initGlobe();
 (async()=>{
@@ -318,7 +318,7 @@ rInit();$('kalOpen').addEventListener('click',()=>{COLL.delete('kalibral');apply
   if(!db){dbState='dbNo';renderRest();return}
   let got=false;const tm=setTimeout(()=>{if(!got){dbState='dbSlow';renderRest()}},10000);
   let pend=0;const sched=()=>{if(pend)return;pend=requestAnimationFrame(()=>{pend=0;renderAll()})};
-  for(const k of ['actors','links','metrics','events','glossary','sources','products','fin','csemege','careers']){
+  for(const k of ['actors','links','metrics','events','glossary','sources','products','fin','csemege','careers','funding']){
     db.collection(k).onSnapshot(s=>{got=true;clearTimeout(tm);dbState='';if(s.size>0){const dbd=s.docs.map(d=>({id:d.id,...d.data()}));const ids=new Set(dbd.map(d=>d.id));const extra=(SEED&&Array.isArray(SEED[k]))?SEED[k].filter(d=>!ids.has(d.id)):[];S[k]=withTr(k,[...dbd,...extra])}sched()},e=>{clearTimeout(tm);ERR.push(k+': '+(e&&e.code||'error'));sched()});
   }
   db.doc('meta/info').onSnapshot(s=>{if(s.exists){const d=s.data();S.meta=(!d.tr&&SEED&&SEED.meta&&SEED.meta.note===d.note)?{...d,tr:SEED.meta.tr}:d};sched()},e=>{ERR.push('meta: '+(e&&e.code||'error'));sched()});
@@ -365,9 +365,25 @@ function renderTiles(){const box=$('tilegrid');if(!box)return;const N=t('nav');c
    ['robotok',N.robotok,t('tRobots').replace('{n}',P.length).replace('{k}',P.filter(p=>(p.status||'kaphato')==='kaphato').length),'',''],
    ['csemege',t('csNav'),cs?t('v'+cap1(cs.verdict))+':':'',cs?tx(cs,'title'):'','hot'],
    ['oktatas',t('secs').oktatas[0],t('tLearn').replace('{n}',S.actors.filter(a=>!a.internal&&(a.roles||[]).includes('oktatas')).length),'','hot'],
+   ['befektetes',t('fuNav'),t('tFund').replace('{n}',(S.funding||[]).length).replace('{s}',(()=>{const b=(S.funding||[]).reduce((x,f)=>x+(f.usdM||0),0)/1000;return LANG==='zh'?(b*10).toFixed(0):b.toFixed(1)})()),'',''],
    ['penzugy',t('finNav'),t('tFin'),'',''],
    ['hirek',N.hirek,ev?ev.date:'',ev?tx(ev,'title'):'',''],
    ['szoszedet',N.szoszedet,t('tGloss').replace('{n}',S.glossary.length),'','']];
   box.innerHTML=T2.map(([id,ti,a1,a2,h])=>`<button type="button" class="tile${h?' hot':''}" data-tile="${id}"><span class="tt">${esc(ti)}</span><span class="t1">${esc(a1)}</span>${a2?`<span class="t2">${esc(a2)}</span>`:''}<span class="ta">→</span></button>`).join('')}
+
+function renderFunding(){const box=$('fuT');if(!box)return;const m=byId();const F=S.funding||[];
+  const v=LANG==='zh'?'11':'11';$('fuLead').textContent=t('fuLeadT').replace('{v}',v);
+  const CN=t('jbCountries');const cs=[...new Set(F.map(f=>f.country))];
+  $('fuc').innerHTML=[['',t('vAll')],...cs.map(c=>[c,CN[c]||c])].map(([c,l])=>`<button type="button" class="cap" aria-pressed="${FUC===c}" data-fuc="${c}">${esc(l)}</button>`).join('');
+  const L=F.filter(f=>!FUC||f.country===FUC).sort((x,y)=>String(y.date).localeCompare(String(x.date)));
+  const amt=f=>(f.flag==='gt'?t('fuGt')+' ':f.flag==='upto'?t('fuUpto')+' ':'')+fmt(f.amount*1e6,f.cur);
+  const co={};L.forEach(f=>{co[f.company]=(co[f.company]||0)+(f.usdM||0)});const top=Object.entries(co).sort((a,b)=>b[1]-a[1]).slice(0,8);const mx=top.length?top[0][1]:1;
+  $('fuCo').innerHTML=`<h3>${esc(t('fuCo'))}</h3>`+top.map(([c,u])=>`<div class="row"><span>${esc(c)}</span><span class="track"><span class="fill" style="display:block;width:${Math.max(2,u/mx*100).toFixed(1)}%"></span></span><span class="num">${fmt(u*1e6,'USD')}</span></div>`).join('');
+  const inv={};L.forEach(f=>[...(f.lead||[]),...(f.investors||[])].forEach(n=>{inv[n]=(inv[n]||0)+1}));const ti=Object.entries(inv).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,16);
+  $('fuInv').innerHTML=`<h3>${esc(t('fuInv'))}</h3><div class="caps" style="margin-top:8px">`+ti.map(([n,c])=>`<span class="cap" style="cursor:default">${esc(n)} <span class="n">${c}</span></span>`).join('')+'</div>';
+  const th=t('fuTh');
+  box.innerHTML=`<thead><tr>${th.map(x=>`<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${L.map(f=>{const a=m[f.actor];return `<tr><td data-l="${esc(th[0])}">${esc(f.date)}</td><td data-l="${esc(th[1])}">${a?`<button type="button" class="linkbtn" data-prof="${esc(a.id)}"><b>${esc(f.company)}</b></button>`:`<b>${esc(f.company)}</b>`}</td><td data-l="${esc(th[2])}">${esc(f.round||'–')}</td><td data-l="${esc(th[3])}">${esc(amt(f))}${f.cur!=='USD'?` <span class="meta">(≈ ${fmt(f.usdM*1e6,'USD')})</span>`:''}</td><td data-l="${esc(th[4])}">${f.valuation?fmt(f.valuation*1e6,'USD'):'–'}</td><td data-l="${esc(th[5])}">${(f.lead||[]).map(x=>`<b>${esc(x)}</b> (${esc(t('fuLeadMark'))})`).concat((f.investors||[]).map(esc)).join(', ')||'–'}</td><td data-l="${esc(th[6])}">${safe(f.url)?`<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(t('source'))} ↗</a>`:''}</td></tr>`}).join('')}</tbody>`;
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-fuc]');if(b){FUC=b.dataset.fuc;renderFunding()}});
 
 }

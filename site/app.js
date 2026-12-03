@@ -6,7 +6,7 @@ function withTr(k,docs){if(!SEED||!Array.isArray(SEED[k]))return docs;const ix=O
   return docs.map(d=>{const s=ix[d.id];if(s){if(!d.web&&s.web)d={...d,web:s.web};if(!d.learn&&s.learn)d={...d,learn:s.learn}}if(d.tr)return d;if(!s||!s.tr)return d;const tr={};
     for(const L in s.tr){tr[L]={};for(const f in s.tr[L]){if(f==='avail'||f==='service'){const o={};for(const lo in s.tr[L][f]){if((d[f]||{})[lo]===(s[f]||{})[lo])o[lo]=s.tr[L][f][lo]}tr[L][f]=o}else if(d[f]===s[f])tr[L][f]=s.tr[L][f]}}
     return{...d,tr}})}
-const S={actors:[],links:[],metrics:[],events:[],glossary:[],sources:[],products:[],fin:[],csemege:[],careers:[],funding:[],anatomy:[],calendar:[],suppliers:[],supsubs:[],meta:null};if(window.BOR_SEED)Object.assign(S,window.BOR_SEED);const ERR=[];const PAGE=window.BOR_PAGE||new URLSearchParams(location.search).get('page')||'';document.body.classList.add('page-'+(PAGE||'home'));const pageHref=p=>window.BOR_WIX?'/'+p+'.html':'?page='+p;var CALC='',CALK='',ANP='kez',FUC='',GF={cat:'',q:''},JF={country:'',work:new Set(),kind:new Set()};
+const S={actors:[],links:[],metrics:[],events:[],glossary:[],sources:[],products:[],fin:[],csemege:[],careers:[],funding:[],anatomy:[],calendar:[],courses:[],suppliers:[],supsubs:[],meta:null};if(window.BOR_SEED)Object.assign(S,window.BOR_SEED);const ERR=[];const PAGE=window.BOR_PAGE||new URLSearchParams(location.search).get('page')||'';document.body.classList.add('page-'+(PAGE||'home'));const pageHref=p=>window.BOR_WIX?'/'+p+'.html':'?page='+p;var COA='',COF='',CALC='',CALK='',ANP='kez',FUC='',GF={cat:'',q:''},JF={country:'',work:new Set(),kind:new Set()};
 const on=new Set(Object.keys(COLORS));let sel=null,q='',globe=null,land=null,dbState='';
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -306,7 +306,7 @@ function limitAll(){
   document.querySelectorAll('#rolesecs section').forEach(s=>L(s.querySelector('tbody'),'tr',5,s.id));
   L($('news').querySelector('ul'),'li',5,'news');L($('srcs').querySelector('tbody'),'tr',5,'srcs');L($('gloss'),'details',6,'gloss');L($('tgrid'),'.tc',6,'tgrid');L($('jgrid'),'.tc',6,'jgrid');
 }
-function renderAll(){renderCal();renderJA();renderFin();renderAnat();renderFunding();renderCs();renderJobs();renderTiles();renderDetail();renderKpis();renderSecs();renderRest();renderCmp();renderRobots();drawGlobe();applyColl();limitAll()}
+function renderAll(){renderCo();renderCal();renderJA();renderFin();renderAnat();renderFunding();renderCs();renderJobs();renderTiles();renderDetail();renderKpis();renderSecs();renderRest();renderCmp();renderRobots();drawGlobe();applyColl();limitAll()}
 
 rInit();$('kalOpen').addEventListener('click',()=>{COLL.delete('kalibral');applyColl()});applyStatic();renderQuiz();renderAll();initGlobe();
 (async()=>{
@@ -340,7 +340,7 @@ function renderJobs(){const box=$('jgrid');if(!box)return;const m=byId();
   const J=all.filter(j=>(!JF.country||j.country===JF.country)&&(!JF.work.size||JF.work.has(j.workplace||'onsite'))&&(!JF.kind.size||JF.kind.has(j.kind||'technikus'))).sort((x,y)=>String(y.seen).localeCompare(String(x.seen)));
   box.innerHTML=J.map(j=>{const a=m[j.actor];const k=j.kind||'technikus';return `<article class="tc"><div class="tch"><span class="vd vd-igaz">${esc(t('k'+k[0].toUpperCase()+k.slice(1)))}</span><span class="tk">${esc(tx(j,'place'))} · ${esc(t('jw_'+(j.workplace||'onsite')))}</span>${j.pay?`<span class="td">${esc(j.pay)}</span>`:''}</div><h3>${esc(tx(j,'title'))}</h3><p class="tpl">${a?`<button type="button" class="linkbtn" data-prof="${esc(a.id)}">${esc(a.name)}</button>`:esc(j.company)}</p><p>${esc(tx(j,'summary'))}</p>${safe(j.url)?`<a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(t('jbApply'))} ↗</a>`:''}</article>`}).join('');
   const Lr=S.actors.filter(a=>!a.internal&&(a.roles||[]).includes('oktatas')&&safe(a.learn));
-  $('jlearn').innerHTML=Lr.map(a=>`<a class="cap" href="${esc(a.learn)}" target="_blank" rel="noopener">${esc(a.name)} ↗</a>`).join('')+`<a class="cap" href="#oktatas">${esc(t('secs').oktatas[0])} ↓</a>`;
+  $('jlearn').innerHTML=Lr.map(a=>`<a class="cap" href="${esc(a.learn)}" target="_blank" rel="noopener">${esc(a.name)} ↗</a>`).join('')+`<a class="cap" href="#kepzesek" style="border-color:var(--acc)">${esc(t('coNav'))} (${(S.courses||[]).length}) ↓</a><a class="cap" href="#oktatas">${esc(t('secs').oktatas[0])} ↓</a>`;
 }
 async function borExport(){const out={exportedAt:new Date().toISOString()};for(const k of ['actors','links','metrics','events','glossary','sources','products','fin','csemege','careers'])out[k]=S[k]||[];out.meta=S.meta;
   const txt=JSON.stringify(out);const ta=$('expOut');ta.hidden=false;ta.value=txt;$('expBtn').textContent=t('expDone');
@@ -366,6 +366,7 @@ function renderTiles(){const box=$('tilegrid');if(!box)return;const N=t('nav');c
    ['anatomia',t('anNav'),t('tAnat'),'','hot'],
    ['befektetes',t('fuNav'),t('tFund').replace('{n}',(S.funding||[]).length).replace('{s}',(()=>{const b=(S.funding||[]).reduce((x,f)=>x+(f.usdM||0),0)/1000;return LANG==='zh'?(b*10).toFixed(0):b.toFixed(1)})()),'',''],
    ['penzugy',t('finNav'),t('tFin'),'',''],
+   ['kepzesek',t('coNav'),t('tCo').replace('{n}',(S.courses||[]).length).replace('{f}',(S.courses||[]).filter(c=>c.cost==='free').length),'','hot'],
    ['naptar',t('calNav'),(()=>{const n=calUp()[0];return n?calDate(n):''})(),(()=>{const n=calUp()[0];return n?n.name+' · '+n.city:''})(),'hot'],
    ['hirek',N.hirek,ev?ev.date:'',ev?tx(ev,'title'):'',''],
    ['szoszedet',N.szoszedet,t('tGloss').replace('{n}',S.glossary.length),'','']];
@@ -427,5 +428,12 @@ function renderCal(){const box=$('calgrid');if(!box)return;const U=calUp(),CN=t(
   box.innerHTML=L.map(e=>`<article class="tc${e.country==='mx'?' calhot':''}"><div class="tch"><span class="vd vd-igaz">${esc(t('ck_'+e.kind))}</span><span class="td">${esc(calDate(e))}</span></div><h3>${esc(e.name)}</h3><p class="tpl">${flag(e.country)} ${esc(e.city)}, ${esc(CN[e.country]||e.country.toUpperCase())}</p><p>${esc(tx(e,'desc'))}</p>${safe(e.url)?`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(t('calSite'))} ↗</a>`:''}</article>`).join('')||`<p class="meta">—</p>`}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-calk]');if(!b)return;CALK=b.dataset.calk;renderCal();limitAll()});
 document.addEventListener('change',e=>{if(e.target.id!=='calc')return;CALC=e.target.value;renderCal();limitAll()});
+
+function renderCo(){const box=$('cogrid');if(!box)return;const C=S.courses||[];
+  $('coaud').innerHTML=[['',t('vAll')],['uzleti',t('coA_uzleti')],['technikus',t('coA_technikus')],['mernok',t('coA_mernok')]].map(([k,l])=>`<button type="button" class="cap" aria-pressed="${COA===k}" data-coa="${k}">${esc(l)}</button>`).join('');
+  $('cofmt').innerHTML=[['',t('vAll')],['online','Online'],['onsite',t('coF_onsite')],['free',t('coFree')]].map(([k,l])=>`<button type="button" class="cap" aria-pressed="${COF===k}" data-cof="${k}">${esc(l)}</button>`).join('');
+  const L=C.filter(c=>(!COA||(c.aud||[]).includes(COA))&&(!COF||(COF==='free'?c.cost==='free':COF==='online'?c.fmt==='online':c.fmt!=='online')));
+  box.innerHTML=L.map(c=>`<article class="tc"><div class="tch"><span class="vd vd-igaz">${esc(c.fmt==='online'?'Online':c.fmt==='onsite'?t('coF_onsite'):t('coF_hybrid'))}</span>${c.cert?`<span class="vd vd-reszben">${esc(t('coCert'))}</span>`:''}<span class="td">${esc(c.cost==='free'?t('coFree'):t('coPaid'))}</span></div><p class="tpl">${flag(c.country)} ${esc(c.provider)}</p><h3>${esc(c.title)}</h3><p>${esc(tx(c,'desc'))}</p>${c.when?`<p class="meta">${esc(c.when)}</p>`:''}<p class="meta">${esc((c.aud||[]).map(x=>t('coA_'+x)).join(' · '))}</p>${safe(c.url)?`<a class="go cogo" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(t('coGo'))} ↗</a>`:''}</article>`).join('')||`<p class="meta">—</p>`}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-coa]'),f=e.target.closest('[data-cof]');if(a){COA=a.dataset.coa;renderCo();limitAll()}if(f){COF=f.dataset.cof;renderCo();limitAll()}});
 
 }

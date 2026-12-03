@@ -25256,5 +25256,407 @@
     }
    }
   }
+ ],
+ "courses": [
+  {
+   "id": "nv_groot",
+   "provider": "NVIDIA",
+   "title": "Humanoid robots end-to-end with Isaac GR00T and Unitree G1",
+   "cat": "gyarto",
+   "fmt": "online",
+   "aud": [
+    "mernok"
+   ],
+   "cert": false,
+   "cost": "free",
+   "when": "4–12 h",
+   "url": "https://docs.nvidia.com/learning/physical-ai/gr00t-e2e-workflow/latest/index.html",
+   "country": "us",
+   "desc": "Ingyenes, saját tempójú kurzus: szimulációtól a valódi Unitree G1-ig, adatgyűjtés, finomhangolás, telepítés Jetson Thorra.",
+   "tr": {
+    "en": {
+     "desc": "Free, self-paced: from simulation to a real Unitree G1 – data collection, fine-tuning, deployment on Jetson Thor."
+    },
+    "es": {
+     "desc": "Gratis y a tu ritmo: de la simulación a un Unitree G1 real – datos, ajuste fino y despliegue en Jetson Thor."
+    },
+    "de": {
+     "desc": "Kostenlos, im eigenen Tempo: von der Simulation zum echten Unitree G1 – Daten, Fine-Tuning, Deployment auf Jetson Thor."
+    },
+    "fr": {
+     "desc": "Gratuit, à votre rythme : de la simulation à un vrai Unitree G1 – données, ajustement, déploiement sur Jetson Thor."
+    },
+    "pt": {
+     "desc": "Gratuito e no seu ritmo: da simulação a um Unitree G1 real – dados, ajuste fino e implantação no Jetson Thor."
+    },
+    "zh": {
+     "desc": "免费自学：从仿真到真实Unitree G1——数据采集、微调与在Jetson Thor上部署。"
+    }
+   }
+  },
+  {
+   "id": "nv_pai",
+   "provider": "NVIDIA",
+   "title": "Physical AI Learning – course catalogue",
+   "cat": "gyarto",
+   "fmt": "online",
+   "aud": [
+    "mernok"
+   ],
+   "cert": false,
+   "cost": "free",
+   "when": "",
+   "url": "https://docs.nvidia.com/learning/physical-ai/",
+   "country": "us",
+   "desc": "Ingyenes kurzusgyűjtemény: Isaac Sim, Isaac Lab, OpenUSD digitális iker, sim-to-real robotika.",
+   "tr": {
+    "en": {
+     "desc": "Free course collection: Isaac Sim, Isaac Lab, OpenUSD digital twins, sim-to-real robotics."
+    },
+    "es": {
+     "desc": "Colección gratuita: Isaac Sim, Isaac Lab, gemelos digitales OpenUSD, robótica sim-to-real."
+    },
+    "de": {
+     "desc": "Kostenlose Kurssammlung: Isaac Sim, Isaac Lab, OpenUSD-Zwillinge, Sim-to-Real-Robotik."
+    },
+    "fr": {
+     "desc": "Catalogue gratuit : Isaac Sim, Isaac Lab, jumeaux numériques OpenUSD, robotique sim-to-real."
+    },
+    "pt": {
+     "desc": "Coleção gratuita: Isaac Sim, Isaac Lab, gêmeos digitais OpenUSD, robótica sim-to-real."
+    },
+    "zh": {
+     "desc": "免费课程合集：Isaac Sim、Isaac Lab、OpenUSD数字孪生与仿真到现实。"
+    }
+   }
+  },
+  {
+   "id": "tc_boot",
+   "provider": "The Construct",
+   "title": "Humanoid Robot Reinforcement Learning Bootcamp (Unitree G1)",
+   "cat": "gyarto",
+   "fmt": "onsite",
+   "aud": [
+    "mernok",
+    "technikus"
+   ],
+   "cert": true,
+   "cost": "paid",
+   "when": "3 nap / 3 days · Barcelona",
+   "url": "https://www.theconstruct.ai/unitree-g1-humanoid-robotics-certificate-training/",
+   "country": "es",
+   "desc": "Háromnapos jelenléti képzés valódi Unitree G1 robotokon (járásvezérlés, egésztest-vezérlés, VLA), tanúsítvánnyal; rendszeres turnusok Barcelonában.",
+   "tr": {
+    "en": {
+     "desc": "Three-day on-site training on real Unitree G1 robots (locomotion, whole-body control, VLA), with a certificate; regular cohorts in Barcelona."
+    },
+    "es": {
+     "desc": "Capacitación presencial de tres días con robots Unitree G1 reales (locomoción, control de cuerpo completo, VLA), con certificado; grupos regulares en Barcelona."
+    },
+    "de": {
+     "desc": "Dreitägiges Präsenztraining an echten Unitree-G1-Robotern (Fortbewegung, Ganzkörperregelung, VLA) mit Zertifikat; regelmäßige Kohorten in Barcelona."
+    },
+    "fr": {
+     "desc": "Formation présentielle de trois jours sur de vrais Unitree G1 (locomotion, contrôle corps entier, VLA), avec certificat ; sessions régulières à Barcelone."
+    },
+    "pt": {
+     "desc": "Treinamento presencial de três dias com robôs Unitree G1 reais (locomoção, controle de corpo inteiro, VLA), com certificado; turmas regulares em Barcelona."
+    },
+    "zh": {
+     "desc": "在真实Unitree G1上进行的三天线下培训（步态、全身控制、VLA），颁发证书；巴塞罗那定期开班。"
+    }
+   }
+  },
+  {
+   "id": "tc_hum",
+   "provider": "The Construct",
+   "title": "Humanoid Robotics Masterclass 2027",
+   "cat": "online",
+   "fmt": "online",
+   "aud": [
+    "mernok"
+   ],
+   "cert": true,
+   "cost": "paid",
+   "when": "2027-04-05 · 6 hó / 6 months",
+   "url": "https://www.theconstruct.ai/humanoid-robotics-masterclass/",
+   "country": "es",
+   "desc": "Hat hónapos online program mentorral: saját humanoid robotkészletet építesz, és távolról egy valódi Unitree G1-en is gyakorolhatsz.",
+   "tr": {
+    "en": {
+     "desc": "Six-month mentored online program: you build your own humanoid kit and practise remotely on a real Unitree G1."
+    },
+    "es": {
+     "desc": "Programa en línea de seis meses con mentor: armas tu propio kit humanoide y practicas a distancia con un Unitree G1 real."
+    },
+    "de": {
+     "desc": "Sechsmonatiges Online-Programm mit Mentor: Du baust dein eigenes Humanoiden-Kit und übst remote an einem echten Unitree G1."
+    },
+    "fr": {
+     "desc": "Programme en ligne de six mois avec mentor : vous construisez votre propre kit humanoïde et pratiquez à distance sur un vrai Unitree G1."
+    },
+    "pt": {
+     "desc": "Programa online de seis meses com mentor: você monta seu próprio kit humanoide e pratica remotamente em um Unitree G1 real."
+    },
+    "zh": {
+     "desc": "为期六个月的导师制在线项目：亲手组装人形机器人套件，并可远程操作真实Unitree G1。"
+    }
+   }
+  },
+  {
+   "id": "tc_pai",
+   "provider": "The Construct",
+   "title": "Physical AI Robotics Masterclass",
+   "cat": "online",
+   "fmt": "online",
+   "aud": [
+    "mernok"
+   ],
+   "cert": true,
+   "cost": "paid",
+   "when": "320 h",
+   "url": "https://www.theconstruct.ai/physical-ai-for-robotics-masterclass/",
+   "country": "es",
+   "desc": "Teljesen online program arról, hogyan érzékel, gondolkodik és cselekszik egy AI-vezérelt robot a fizikai világban.",
+   "tr": {
+    "en": {
+     "desc": "Fully online program on how AI-driven robots perceive, reason and act in the physical world."
+    },
+    "es": {
+     "desc": "Programa 100 % en línea sobre cómo los robots con IA perciben, razonan y actúan en el mundo físico."
+    },
+    "de": {
+     "desc": "Vollständig online: wie KI-gesteuerte Roboter in der physischen Welt wahrnehmen, schlussfolgern und handeln."
+    },
+    "fr": {
+     "desc": "Programme entièrement en ligne : comment les robots pilotés par l’IA perçoivent, raisonnent et agissent."
+    },
+    "pt": {
+     "desc": "Programa 100% online sobre como robôs com IA percebem, raciocinam e agem no mundo físico."
+    },
+    "zh": {
+     "desc": "全程在线：AI机器人如何在物理世界中感知、推理与行动。"
+    }
+   }
+  },
+  {
+   "id": "robouni",
+   "provider": "RoboUniversity (RoboStore)",
+   "title": "Unitree G1 developer courses",
+   "cat": "gyarto",
+   "fmt": "online",
+   "aud": [
+    "mernok",
+    "technikus"
+   ],
+   "cert": true,
+   "cost": "paid",
+   "when": "",
+   "url": "https://robouniversity.teachable.com/",
+   "country": "us",
+   "desc": "Unitree G1-re épülő online kurzusok: első lépések, ROS 2, sim-to-real, VLA, egésztest-vezérlés; egyes kurzusok tanúsítvánnyal.",
+   "tr": {
+    "en": {
+     "desc": "Online courses built on the Unitree G1: getting started, ROS 2, sim-to-real, VLA, whole-body control; some with a certificate."
+    },
+    "es": {
+     "desc": "Cursos en línea sobre el Unitree G1: primeros pasos, ROS 2, sim-to-real, VLA, control de cuerpo completo; algunos con certificado."
+    },
+    "de": {
+     "desc": "Online-Kurse rund um den Unitree G1: Einstieg, ROS 2, Sim-to-Real, VLA, Ganzkörperregelung; teils mit Zertifikat."
+    },
+    "fr": {
+     "desc": "Cours en ligne autour du Unitree G1 : prise en main, ROS 2, sim-to-real, VLA, contrôle corps entier ; certains certifiants."
+    },
+    "pt": {
+     "desc": "Cursos online sobre o Unitree G1: primeiros passos, ROS 2, sim-to-real, VLA, controle de corpo inteiro; alguns com certificado."
+    },
+    "zh": {
+     "desc": "基于Unitree G1的在线课程：入门、ROS 2、仿真到现实、VLA、全身控制；部分颁发证书。"
+    }
+   }
+  },
+  {
+   "id": "bdu",
+   "provider": "Boston Dynamics",
+   "title": "Boston Dynamics University",
+   "cat": "gyarto",
+   "fmt": "hybrid",
+   "aud": [
+    "technikus",
+    "mernok"
+   ],
+   "cert": true,
+   "cost": "paid",
+   "when": "",
+   "url": "https://bostondynamics.com/?p=9755",
+   "country": "us",
+   "desc": "A gyártó online és jelenléti képzési és minősítési rendszere ügyfeleknek és partnereknek (értékesítés, integráció, szerviz), a Spottal kezdve.",
+   "tr": {
+    "en": {
+     "desc": "The maker’s online and in-person training and certification for customers and partners (sales, integration, service), starting with Spot."
+    },
+    "es": {
+     "desc": "Capacitación y certificación en línea y presencial del fabricante para clientes y socios (venta, integración, servicio), comenzando con Spot."
+    },
+    "de": {
+     "desc": "Online- und Präsenzschulung mit Zertifizierung für Kunden und Partner (Vertrieb, Integration, Service), beginnend mit Spot."
+    },
+    "fr": {
+     "desc": "Formation et certification en ligne et en présentiel pour clients et partenaires (vente, intégration, service), en commençant par Spot."
+    },
+    "pt": {
+     "desc": "Treinamento e certificação online e presencial para clientes e parceiros (vendas, integração, serviço), começando pelo Spot."
+    },
+    "zh": {
+     "desc": "厂商面向客户与合作伙伴的线上线下培训与认证（销售、集成、服务），从Spot开始。"
+    }
+   }
+  },
+  {
+   "id": "ura",
+   "provider": "Universal Robots",
+   "title": "UR Academy",
+   "cat": "gyarto",
+   "fmt": "hybrid",
+   "aud": [
+    "technikus"
+   ],
+   "cert": true,
+   "cost": "free",
+   "when": "",
+   "url": "https://www.universal-robots.com/products/academy/",
+   "country": "dk",
+   "desc": "Ingyenes e-learning modulok és tanúsított oktatók 120+ képzőközpontban (Magyarországon is); minden elvégzett kurzusról tanúsítvány. Kobotokra, de az alapok humanoidnál is kellenek.",
+   "tr": {
+    "en": {
+     "desc": "Free e-learning plus certified trainers at 120+ training centres; a certificate for every course. Built for cobots, but the basics carry over to humanoids."
+    },
+    "es": {
+     "desc": "E-learning gratuito y formadores certificados en más de 120 centros; certificado por cada curso. Para cobots, pero la base sirve para humanoides."
+    },
+    "de": {
+     "desc": "Kostenloses E-Learning und zertifizierte Trainer in über 120 Zentren; Zertifikat für jeden Kurs. Für Cobots, die Grundlagen gelten auch für Humanoide."
+    },
+    "fr": {
+     "desc": "E-learning gratuit et formateurs certifiés dans plus de 120 centres ; un certificat par cours. Pour les cobots, mais les bases valent pour les humanoïdes."
+    },
+    "pt": {
+     "desc": "E-learning gratuito e instrutores certificados em mais de 120 centros; certificado por curso. Para cobots, mas a base vale para humanoides."
+    },
+    "zh": {
+     "desc": "免费在线课程，全球120多个培训中心提供认证讲师；每门课程颁发证书。面向协作机器人，但基础同样适用于人形机器人。"
+    }
+   }
+  },
+  {
+   "id": "penn_mm",
+   "provider": "University of Pennsylvania (edX)",
+   "title": "Robotics MicroMasters",
+   "cat": "egyetem",
+   "fmt": "online",
+   "aud": [
+    "mernok"
+   ],
+   "cert": true,
+   "cost": "paid",
+   "when": "4 × 12 hét / weeks",
+   "url": "https://www.edx.org/micromasters/pennx-robotics",
+   "country": "us",
+   "desc": "Négy egyetemi szintű online kurzus (kinematika, gépi látás, dinamika és vezérlés, mozgás); mérnöki előképzettség kell.",
+   "tr": {
+    "en": {
+     "desc": "Four university-level online courses (kinematics, vision, dynamics and control, locomotion); engineering background needed."
+    },
+    "es": {
+     "desc": "Cuatro cursos universitarios en línea (cinemática, visión, dinámica y control, locomoción); requiere base de ingeniería."
+    },
+    "de": {
+     "desc": "Vier Online-Kurse auf Uni-Niveau (Kinematik, Bildverarbeitung, Dynamik und Regelung, Fortbewegung); Ingenieurwissen nötig."
+    },
+    "fr": {
+     "desc": "Quatre cours en ligne de niveau universitaire (cinématique, vision, dynamique et contrôle, locomotion) ; bagage d’ingénieur requis."
+    },
+    "pt": {
+     "desc": "Quatro cursos online de nível universitário (cinemática, visão, dinâmica e controle, locomoção); exige base em engenharia."
+    },
+    "zh": {
+     "desc": "四门大学水平在线课程（运动学、视觉、动力学与控制、运动）；需工科基础。"
+    }
+   }
+  },
+  {
+   "id": "mit_re",
+   "provider": "MIT xPRO",
+   "title": "Robotics Essentials",
+   "cat": "uzleti",
+   "fmt": "online",
+   "aud": [
+    "uzleti",
+    "mernok"
+   ],
+   "cert": true,
+   "cost": "paid",
+   "when": "10 hét / weeks",
+   "url": "https://executive-ed.xpro.mit.edu/robotics-essentials",
+   "country": "us",
+   "desc": "Tíz hetes online program a robotrendszerek alapjairól, az ember–robot együttműködésről és a bevezetés kihívásairól – nem mérnököknek is.",
+   "tr": {
+    "en": {
+     "desc": "Ten-week online program on robotic subsystems, human–robot interaction and implementation challenges – also for non-engineers."
+    },
+    "es": {
+     "desc": "Programa en línea de diez semanas sobre subsistemas robóticos, interacción humano-robot y retos de implementación, también para no ingenieros."
+    },
+    "de": {
+     "desc": "Zehnwöchiges Online-Programm zu Robotersubsystemen, Mensch-Roboter-Interaktion und Einführungshürden – auch für Nicht-Ingenieure."
+    },
+    "fr": {
+     "desc": "Programme en ligne de dix semaines : sous-systèmes robotiques, interaction humain-robot, défis de déploiement – aussi pour non-ingénieurs."
+    },
+    "pt": {
+     "desc": "Programa online de dez semanas sobre subsistemas robóticos, interação humano-robô e desafios de implantação – também para não engenheiros."
+    },
+    "zh": {
+     "desc": "十周在线课程：机器人子系统、人机交互与落地挑战——非工程师也适用。"
+    }
+   }
+  },
+  {
+   "id": "ucb_ai",
+   "provider": "UC Berkeley Executive Education",
+   "title": "AI: Business Strategies and Applications",
+   "cat": "uzleti",
+   "fmt": "online",
+   "aud": [
+    "uzleti"
+   ],
+   "cert": true,
+   "cost": "paid",
+   "when": "2 hó / months",
+   "url": "https://em-executive.berkeley.edu/artificial-intelligence-business-strategies",
+   "country": "us",
+   "desc": "Kéthónapos online vezetői program: hogyan szervezz és irányíts AI-projekteket, és hogyan beszélj a műszaki csapattal.",
+   "tr": {
+    "en": {
+     "desc": "Two-month online executive program: how to organise and lead AI projects and talk effectively with technical teams."
+    },
+    "es": {
+     "desc": "Programa ejecutivo en línea de dos meses: cómo organizar y dirigir proyectos de IA y comunicarte con equipos técnicos."
+    },
+    "de": {
+     "desc": "Zweimonatiges Online-Führungsprogramm: KI-Projekte organisieren, leiten und mit Technikteams sprechen."
+    },
+    "fr": {
+     "desc": "Programme exécutif en ligne de deux mois : organiser et piloter des projets d’IA, dialoguer avec les équipes techniques."
+    },
+    "pt": {
+     "desc": "Programa executivo online de dois meses: organizar e liderar projetos de IA e se comunicar com equipes técnicas."
+    },
+    "zh": {
+     "desc": "两个月在线高管课程：如何组织与管理AI项目，并与技术团队有效沟通。"
+    }
+   }
+  }
  ]
 }

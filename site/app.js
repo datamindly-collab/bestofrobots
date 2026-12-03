@@ -1,6 +1,4 @@
-
 {
-
 const COLORS={gyarto:'#d8bd7a',beszallito:'#c98a5a',forgalmazo:'#62b6b0',szerviz:'#ec8f4e',oktatas:'#a891e6',befekteto:'#6fa0ea',intezmeny:'#a3aab0',ugyfel:'#8cc98f',terbeli:'#e07aa8',bestofrobots:'#ffffff'};
 const SECS=[['gyartok','gyarto'],['beszallitok','beszallito'],['terbeli','terbeli'],['forgalmazok','forgalmazo'],['szerviz','szerviz'],['oktatas','oktatas'],['befektetok','befekteto'],['intezmenyek','intezmeny'],['ugyfelek','ugyfel']];
 const SEED=window.BOR_SEED||null;
@@ -397,7 +395,11 @@ function renderAnat(){const box=$('anpanel');if(!box)return;const A=S.anatomy||[
   box.innerHTML=`<h3>${esc(tx(p,'title'))}</h3><p class="anq">${esc(t('anWhat'))}</p><p>${esc(tx(p,'what'))}</p><p class="anq">${esc(t('anSpecs'))}</p><p>${esc(tx(p,'specs'))}</p><p class="anq">${esc(t('anFails'))}</p><p>${esc(tx(p,'fails'))}</p>
   <p class="anq">${esc(t('anLinks'))}</p><div class="caps">${(p.links||[]).map(id=>{const q=A.find(x=>x.id===id);return q?`<button type="button" class="cap" data-anp="${id}">${esc(tx(q,'title'))} →</button>`:''}).join('')}</div>
   ${gl.length?`<p class="anq">${esc(t('anGloss'))}</p><div class="caps">${gl.map(g=>`<button type="button" class="cap" data-gterm="${esc(g.id)}">${esc(tx(g,'term'))}</button>`).join('')}</div>`:''}
-  ${P.length?`<p class="anq">${esc(t('anRobots'))}</p><div class="caps">${P.map(r=>`<span class="cap" style="cursor:default">${esc(r.name)}</span>`).join('')}</div>`:''}`;}
+  ${P.length?`<p class="anq">${esc(t('anRobots'))}</p><div class="caps">${P.map(r=>`<span class="cap" style="cursor:default">${esc(r.name)}</span>`).join('')}</div>`:''}
+  ${supHtml(p.id)}`;}
+function flag(c){return c&&c.length===2?String.fromCodePoint(...[...c.toUpperCase()].map(x=>127397+x.charCodeAt(0))):''}
+function supHtml(part){const L=(S.suppliers||[]).filter(s=>s.part===part);if(!L.length)return'';const m=byId(),SB=S.supsubs||[];const subs=[...new Set(L.map(s=>s.sub))];
+  return `<p class="anq">${esc(t('anSup'))}</p><div class="sup">${subs.map(k=>{const sb=SB.find(x=>x.id===k);return `<div class="supg"><h4>${esc(sb?tx(sb,'label'):k)}</h4><ul>${L.filter(s=>s.sub===k).map(s=>{const a=s.actor&&m[s.actor];return `<li><span class="sfl">${flag(s.country)}</span> ${a?`<button type="button" class="linkbtn" data-prof="${esc(a.id)}">${esc(s.company)}</button>`:`<b>${esc(s.company)}</b>`} – ${esc(tx(s,'text'))}</li>`}).join('')}</ul></div>`}).join('')}</div><p class="anote">${esc(t('anSupNote'))}</p>`}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-anp]');if(b){ANP=b.dataset.anp;renderAnat();return}
   const g=e.target.closest('#ansvg .ap');if(g){ANP=g.dataset.part;renderAnat();return}
   const gt=e.target.closest('[data-gterm]');if(gt){const G=(S.glossary||[]).find(x=>x.id===gt.dataset.gterm);if(!G)return;GF.cat='';GF.q=String(tx(G,'term')).toLowerCase();const q=$('gq');if(q)q.value=tx(G,'term');COLL.delete('szoszedet');applyColl();renderRest();limitAll();$('szoszedet').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});setTimeout(()=>{const d=document.querySelector('#gloss details');if(d)d.open=true},300)}});

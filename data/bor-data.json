@@ -20106,12 +20106,12 @@
  "careers": [
   {
    "id": "j_1x_service",
-   "actor": "1x",
+   "actor": "onex",
    "company": "1X Technologies",
    "kind": "technikus",
    "pay": "25–43 USD/h",
    "place": "San Carlos, CA, USA",
-   "seen": "2026-12-02",
+   "seen": "2026-12-03",
    "summary": "A NEO háztartási humanoidok karbantartása és javítása a szervizközpontban; repülőgép-karbantartói vagy elektromechanikai háttér is jó belépő.",
    "title": "Robotszerviz-technikus (minden szinten)",
    "tr": {
@@ -20438,7 +20438,7 @@
    "kind": "technikus",
    "pay": "30 000–40 000 MXN",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4702551006",
-   "seen": "2026-12-02",
+   "seen": "2026-12-03",
    "tr": {
     "en": {
      "title": "Technical Coordinator, data collection hub",
@@ -20484,7 +20484,7 @@
    "kind": "operator",
    "pay": "30 000–40 000 MXN",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4702544006",
-   "seen": "2026-12-02",
+   "seen": "2026-12-03",
    "tr": {
     "en": {
      "title": "Shift lead, data collection (Project Lead)",
@@ -20530,7 +20530,7 @@
    "kind": "technikus",
    "pay": "11 000–18 000 BRL/mo",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4701748006",
-   "seen": "2026-12-02",
+   "seen": "2026-12-03",
    "tr": {
     "en": {
      "title": "Technical Coordinator, data collection hub",
@@ -20576,7 +20576,7 @@
    "kind": "operator",
    "pay": "8 000–13 000 BRL/mo",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4701747006",
-   "seen": "2026-12-02",
+   "seen": "2026-12-03",
    "tr": {
     "en": {
      "title": "Shift Coordinator, data collection",
@@ -20622,7 +20622,7 @@
    "kind": "technikus",
    "pay": "35–50 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4683847006",
-   "seen": "2026-12-02",
+   "seen": "2026-12-03",
    "tr": {
     "en": {
      "title": "Field Service Technician",
@@ -20668,7 +20668,7 @@
    "kind": "technikus",
    "pay": "30–55 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4722786006",
-   "seen": "2026-12-02",
+   "seen": "2026-12-03",
    "tr": {
     "en": {
      "title": "Mobile Service Technician",
@@ -20714,7 +20714,7 @@
    "kind": "technikus",
    "pay": "40–65 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4553552006",
-   "seen": "2026-12-02",
+   "seen": "2026-12-03",
    "tr": {
     "en": {
      "title": "Manufacturing Equipment Technician",
@@ -20760,7 +20760,7 @@
    "kind": "technikus",
    "pay": "40–65 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4719958006",
-   "seen": "2026-12-02",
+   "seen": "2026-12-03",
    "tr": {
     "en": {
      "title": "Commercial Technician (Night Shift)",
@@ -20806,7 +20806,7 @@
    "kind": "operator",
    "pay": "32 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4369739006",
-   "seen": "2026-12-02",
+   "seen": "2026-12-03",
    "tr": {
     "en": {
      "title": "Humanoid Robot Pilot",
@@ -20852,7 +20852,7 @@
    "kind": "operator",
    "pay": "26–30 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4698238006",
-   "seen": "2026-12-02",
+   "seen": "2026-12-03",
    "tr": {
     "en": {
      "title": "Robot Operator, customer site",
@@ -20898,7 +20898,7 @@
    "kind": "operator",
    "pay": "26–30 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4674402006",
-   "seen": "2026-12-02",
+   "seen": "2026-12-03",
    "tr": {
     "en": {
      "title": "Robot Operator, customer site",
@@ -20944,7 +20944,7 @@
    "kind": "operator",
    "pay": "30 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4665205006",
-   "seen": "2026-12-02",
+   "seen": "2026-12-03",
    "tr": {
     "en": {
      "title": "Robot Operator, Commercial Launch Team",
@@ -21174,7 +21174,7 @@
    "kind": "mernok",
    "pay": "",
    "url": "https://job-boards.greenhouse.io/apptronik/jobs/5740667004",
-   "seen": "2026-12-02",
+   "seen": "2026-12-03",
    "tr": {
     "en": {
      "title": "Field Service Engineer",
@@ -21344,6 +21344,553 @@
      "title": "RoboGym维护技术员",
      "summary": "装配和调试4NE1人形机器人样机；需完成机械或机电职业培训，无需大学学历。",
      "place": "德国弗赖辛"
+    }
+   }
+  },
+  {
+   "id": "j_figure_service_night",
+   "actor": "figure",
+   "company": "Figure AI",
+   "title": "Robotszerviz-technikus (éjszakai műszak)",
+   "summary": "A humanoid flotta karbantartása és javítása; legalább 3 év komplex rendszerekkel, elektromos diagnosztika és mechanikai szerelés szükséges.",
+   "place": "San Jose, CA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4655837006",
+   "seen": "2026-12-03",
+   "pay": "35–65 USD/h",
+   "tr": {
+    "en": {
+     "title": "Robot Service Technician (night shift)",
+     "summary": "Maintain and repair the humanoid fleet; needs 3+ years with complex systems, electrical diagnostics and mechanical assembly.",
+     "place": "San Jose, CA, USA"
+    },
+    "es": {
+     "title": "Técnico de servicio de robots (turno nocturno)",
+     "summary": "Mantener y reparar la flota de humanoides; se piden 3 años o más con sistemas complejos, diagnóstico eléctrico y ensamble mecánico.",
+     "place": "San José, CA, EE. UU."
+    },
+    "de": {
+     "title": "Roboter-Servicetechniker (Nachtschicht)",
+     "summary": "Wartung und Reparatur der Humanoidenflotte; 3+ Jahre mit komplexen Systemen, Elektrodiagnose und mechanischer Montage erforderlich.",
+     "place": "San Jose, CA, USA"
+    },
+    "fr": {
+     "title": "Technicien de maintenance robot (équipe de nuit)",
+     "summary": "Entretenir et réparer la flotte d’humanoïdes ; 3 ans d’expérience sur systèmes complexes, diagnostic électrique et assemblage mécanique requis.",
+     "place": "San Jose, CA, États-Unis"
+    },
+    "pt": {
+     "title": "Técnico de serviço de robôs (turno da noite)",
+     "summary": "Manter e reparar a frota de humanoides; exige 3+ anos com sistemas complexos, diagnóstico elétrico e montagem mecânica.",
+     "place": "San Jose, CA, EUA"
+    },
+    "zh": {
+     "title": "机器人维修技术员（夜班）",
+     "summary": "维护和修理人形机器人机队；需3年以上复杂系统经验，掌握电气诊断和机械装配。",
+     "place": "美国加州圣何塞"
+    }
+   }
+  },
+  {
+   "id": "j_figure_service_pm",
+   "actor": "figure",
+   "company": "Figure AI",
+   "title": "Robotszerviz-technikus (délutáni műszak)",
+   "summary": "A humanoid flotta karbantartása és javítása; legalább 3 év komplex rendszerekkel, elektromos diagnosztika és mechanikai szerelés szükséges.",
+   "place": "Santa Clara, CA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4726034006",
+   "seen": "2026-12-03",
+   "pay": "35–65 USD/h",
+   "tr": {
+    "en": {
+     "title": "Robot Service Technician (afternoon shift)",
+     "summary": "Maintain and repair the humanoid fleet; needs 3+ years with complex systems, electrical diagnostics and mechanical assembly.",
+     "place": "Santa Clara, CA, USA"
+    },
+    "es": {
+     "title": "Técnico de servicio de robots (turno vespertino)",
+     "summary": "Mantener y reparar la flota de humanoides; se piden 3 años o más con sistemas complejos, diagnóstico eléctrico y ensamble mecánico.",
+     "place": "Santa Clara, CA, EE. UU."
+    },
+    "de": {
+     "title": "Roboter-Servicetechniker (Spätschicht)",
+     "summary": "Wartung und Reparatur der Humanoidenflotte; 3+ Jahre mit komplexen Systemen, Elektrodiagnose und mechanischer Montage erforderlich.",
+     "place": "Santa Clara, CA, USA"
+    },
+    "fr": {
+     "title": "Technicien de maintenance robot (équipe d’après-midi)",
+     "summary": "Entretenir et réparer la flotte d’humanoïdes ; 3 ans d’expérience sur systèmes complexes, diagnostic électrique et assemblage mécanique requis.",
+     "place": "Santa Clara, CA, États-Unis"
+    },
+    "pt": {
+     "title": "Técnico de serviço de robôs (turno da tarde)",
+     "summary": "Manter e reparar a frota de humanoides; exige 3+ anos com sistemas complexos, diagnóstico elétrico e montagem mecânica.",
+     "place": "Santa Clara, CA, EUA"
+    },
+    "zh": {
+     "title": "机器人维修技术员（下午班）",
+     "summary": "维护和修理人形机器人机队；需3年以上复杂系统经验，掌握电气诊断和机械装配。",
+     "place": "美国加州圣克拉拉"
+    }
+   }
+  },
+  {
+   "id": "j_neura_robot_operator",
+   "actor": "neura",
+   "company": "Neura Robotics",
+   "title": "Robotkezelő (teleoperáció)",
+   "summary": "Robotok, köztük a 4NE1 humanoid távirányítása és adatgyűjtés mozgáskövető ruhában; szakmunkás háttér és angol kell, robotikai tapasztalat nem kötelező.",
+   "place": "Freising, Németország",
+   "country": "de",
+   "workplace": "onsite",
+   "kind": "operator",
+   "url": "https://jobs.neura-robotics.com/offer/robot-operator-human/e3c61495-ef97-4141-8799-319541a7a59c",
+   "seen": "2026-12-03",
+   "tr": {
+    "en": {
+     "title": "Robot Operator (teleoperation)",
+     "summary": "Teleoperate robots including the 4NE1 humanoid and collect motion-capture data; needs a skilled-trade background and English, robotics experience optional.",
+     "place": "Freising, Germany"
+    },
+    "es": {
+     "title": "Operador de robots (teleoperación)",
+     "summary": "Teleoperar robots, incluido el humanoide 4NE1, y recopilar datos con captura de movimiento; se pide oficio técnico e inglés; la robótica es opcional.",
+     "place": "Freising, Alemania"
+    },
+    "de": {
+     "title": "Roboter-Operator (Teleoperation)",
+     "summary": "Teleoperation von Robotern inklusive des Humanoiden 4NE1 und Datenerfassung per Motion Capture; handwerklicher Hintergrund und Englisch nötig, Robotikerfahrung optional.",
+     "place": "Freising, Deutschland"
+    },
+    "fr": {
+     "title": "Opérateur robot (téléopération)",
+     "summary": "Téléopérer des robots, dont l’humanoïde 4NE1, et collecter des données par capture de mouvement ; métier technique et anglais requis, robotique facultative.",
+     "place": "Freising, Allemagne"
+    },
+    "pt": {
+     "title": "Operador de robôs (teleoperação)",
+     "summary": "Teleoperar robôs, incluindo o humanoide 4NE1, e coletar dados com captura de movimento; exige formação técnica prática e inglês; robótica é opcional.",
+     "place": "Freising, Alemanha"
+    },
+    "zh": {
+     "title": "机器人操作员（遥操作）",
+     "summary": "遥操作包括4NE1人形机器人在内的机器人，穿戴动捕设备采集数据；需技工背景和英语，机器人经验非必需。",
+     "place": "德国弗赖辛"
+    }
+   }
+  },
+  {
+   "id": "j_neura_data_operator",
+   "actor": "neura",
+   "company": "Neura Robotics",
+   "title": "Adatgyűjtő operátor",
+   "summary": "Teleoperációs és mozgáskövetéses adatgyűjtés a 4NE1 humanoid AI-jának betanításához; szakmunkás háttér és angol kell, diplomát nem kérnek.",
+   "place": "Riederich, Németország",
+   "country": "de",
+   "workplace": "onsite",
+   "kind": "operator",
+   "url": "https://jobs.neura-robotics.com/offer/data-operator-human/284fde6a-1767-460b-b95a-8c13dbccc908",
+   "seen": "2026-12-03",
+   "tr": {
+    "en": {
+     "title": "Data Operator",
+     "summary": "Collect teleoperation and motion-capture data to train AI for the 4NE1 humanoid; needs a skilled-trade background and English, no degree asked.",
+     "place": "Riederich, Germany"
+    },
+    "es": {
+     "title": "Operador de datos",
+     "summary": "Recopilar datos por teleoperación y captura de movimiento para entrenar la IA del humanoide 4NE1; se pide oficio técnico e inglés, sin título universitario.",
+     "place": "Riederich, Alemania"
+    },
+    "de": {
+     "title": "Data Operator",
+     "summary": "Datenerfassung per Teleoperation und Motion Capture für das KI-Training des Humanoiden 4NE1; handwerklicher Hintergrund und Englisch, kein Studium verlangt.",
+     "place": "Riederich, Deutschland"
+    },
+    "fr": {
+     "title": "Opérateur de données",
+     "summary": "Collecter des données par téléopération et capture de mouvement pour entraîner l’IA de l’humanoïde 4NE1 ; métier technique et anglais, aucun diplôme exigé.",
+     "place": "Riederich, Allemagne"
+    },
+    "pt": {
+     "title": "Operador de dados",
+     "summary": "Coletar dados por teleoperação e captura de movimento para treinar a IA do humanoide 4NE1; exige formação técnica prática e inglês, sem diploma superior.",
+     "place": "Riederich, Alemanha"
+    },
+    "zh": {
+     "title": "数据采集操作员",
+     "summary": "通过遥操作和动作捕捉采集数据，训练4NE1人形机器人的AI；需技工背景和英语，不要求学历。",
+     "place": "德国里德里希"
+    }
+   }
+  },
+  {
+   "id": "j_neura_commissioning",
+   "actor": "neura",
+   "company": "Neura Robotics",
+   "title": "Üzembe helyező és szervizmérnök",
+   "summary": "A 4NE1 humanoid hajtásainak és szenzorainak üzembe helyezése és hibakeresése; többéves mechatronikai tapasztalat, Linux/ROS2 és angol kell.",
+   "place": "Freising, Németország",
+   "country": "de",
+   "workplace": "onsite",
+   "kind": "mernok",
+   "url": "https://jobs.neura-robotics.com/offer/senior-robotics-commissioning-servi/0deb45fe-45bb-4ea6-aa91-02806f434326",
+   "seen": "2026-12-03",
+   "tr": {
+    "en": {
+     "title": "Robotics Commissioning & Service Engineer",
+     "summary": "Commission and troubleshoot drives and sensors on the 4NE1 humanoid; needs several years in mechatronics, Linux/ROS2 and English.",
+     "place": "Freising, Germany"
+    },
+    "es": {
+     "title": "Ingeniero de puesta en marcha y servicio",
+     "summary": "Poner en marcha y diagnosticar accionamientos y sensores del humanoide 4NE1; se piden años en mecatrónica, Linux/ROS2 e inglés.",
+     "place": "Freising, Alemania"
+    },
+    "de": {
+     "title": "Inbetriebnahme- und Serviceingenieur Robotik",
+     "summary": "Inbetriebnahme und Fehlersuche an Antrieben und Sensoren des Humanoiden 4NE1; mehrjährige Mechatronikerfahrung, Linux/ROS2 und Englisch.",
+     "place": "Freising, Deutschland"
+    },
+    "fr": {
+     "title": "Ingénieur mise en service et maintenance",
+     "summary": "Mettre en service et dépanner les actionneurs et capteurs de l’humanoïde 4NE1 ; plusieurs années en mécatronique, Linux/ROS2 et anglais.",
+     "place": "Freising, Allemagne"
+    },
+    "pt": {
+     "title": "Engenheiro de comissionamento e serviço",
+     "summary": "Comissionar e diagnosticar acionamentos e sensores do humanoide 4NE1; exige vários anos em mecatrônica, Linux/ROS2 e inglês.",
+     "place": "Freising, Alemanha"
+    },
+    "zh": {
+     "title": "机器人调试与服务工程师",
+     "summary": "负责4NE1人形机器人驱动与传感器的调试和故障排查；需多年机电经验、Linux/ROS2和英语。",
+     "place": "德国弗赖辛"
+    }
+   }
+  },
+  {
+   "id": "j_humanoid_robotics_tech",
+   "actor": "humanoid",
+   "company": "Humanoid",
+   "title": "Robotikai technikus",
+   "summary": "Elektromechanikus egységek és kábelkötegek építése, tesztelése és javítása; legalább 3 év szerelési vagy prototípus-tapasztalat és forrasztási gyakorlat kell.",
+   "place": "London, Egyesült Királyság",
+   "country": "gb",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "url": "https://www.physicalai.jobs/humanoid/robotics-engineering-technician",
+   "seen": "2026-12-03",
+   "posted": "2026-11-09",
+   "tr": {
+    "en": {
+     "title": "Robotics Engineering Technician",
+     "summary": "Build, test and repair electromechanical assemblies and harnesses; needs 3+ years of assembly or prototyping and soldering skills.",
+     "place": "London, UK"
+    },
+    "es": {
+     "title": "Técnico de ingeniería robótica",
+     "summary": "Construir, probar y reparar ensambles electromecánicos y arneses; se piden 3 años o más en ensamble o prototipos y saber soldar.",
+     "place": "Londres, Reino Unido"
+    },
+    "de": {
+     "title": "Robotik-Techniker",
+     "summary": "Elektromechanische Baugruppen und Kabelbäume bauen, testen und reparieren; 3+ Jahre Montage oder Prototypenbau und Lötkenntnisse.",
+     "place": "London, Großbritannien"
+    },
+    "fr": {
+     "title": "Technicien en robotique",
+     "summary": "Fabriquer, tester et réparer des ensembles électromécaniques et des faisceaux ; 3 ans en assemblage ou prototypage et soudure requis.",
+     "place": "Londres, Royaume-Uni"
+    },
+    "pt": {
+     "title": "Técnico de engenharia robótica",
+     "summary": "Montar, testar e reparar conjuntos eletromecânicos e chicotes; exige 3+ anos em montagem ou protótipos e solda.",
+     "place": "Londres, Reino Unido"
+    },
+    "zh": {
+     "title": "机器人工程技术员",
+     "summary": "制作、测试和修理机电组件与线束；需3年以上装配或样机经验并会焊接。",
+     "place": "英国伦敦"
+    }
+   }
+  },
+  {
+   "id": "j_humanoid_repair_tech",
+   "actor": "humanoid",
+   "company": "Humanoid",
+   "title": "Vezető házon belüli javítótechnikus",
+   "summary": "A cég humanoid robotjainak házon belüli javítása Londonban; tapasztalt (senior) szintű javítótechnikust keresnek.",
+   "place": "London, Egyesült Királyság",
+   "country": "gb",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "url": "https://jobs.ashbyhq.com/humanoid/01385350-d4ef-404f-94c1-a2b593f67b97",
+   "seen": "2026-12-03",
+   "tr": {
+    "en": {
+     "title": "Senior In-House Repair Technician",
+     "summary": "In-house repair of the company’s humanoid robots in London; a senior-level repair technician role.",
+     "place": "London, UK"
+    },
+    "es": {
+     "title": "Técnico sénior de reparación interna",
+     "summary": "Reparación interna de los robots humanoides de la empresa en Londres; puesto de nivel sénior.",
+     "place": "Londres, Reino Unido"
+    },
+    "de": {
+     "title": "Senior-Reparaturtechniker (inhouse)",
+     "summary": "Inhouse-Reparatur der humanoiden Roboter des Unternehmens in London; Stelle auf Senior-Niveau.",
+     "place": "London, Großbritannien"
+    },
+    "fr": {
+     "title": "Technicien réparation senior (interne)",
+     "summary": "Réparation en interne des robots humanoïdes de l’entreprise à Londres ; poste de niveau senior.",
+     "place": "Londres, Royaume-Uni"
+    },
+    "pt": {
+     "title": "Técnico sênior de reparo interno",
+     "summary": "Reparo interno dos robôs humanoides da empresa em Londres; vaga de nível sênior.",
+     "place": "Londres, Reino Unido"
+    },
+    "zh": {
+     "title": "高级内部维修技师",
+     "summary": "在伦敦对公司的人形机器人进行内部维修；资深级岗位。",
+     "place": "英国伦敦"
+    }
+   }
+  },
+  {
+   "id": "j_humanoid_de_shiftlead",
+   "actor": "humanoid",
+   "company": "Humanoid",
+   "title": "Műszakvezető terepi szerviztechnikus",
+   "summary": "Terepi csapat vezetése, humanoidok hibakeresése és karbantartása ügyfélnél; mérnöki vagy egyenértékű háttér, 2–5 év tapasztalat és EU-s munkavállalási jog kell.",
+   "place": "Németország (ügyféltelephely)",
+   "country": "de",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "url": "https://www.physicalai.jobs/humanoid/field-operations-team-lead-shift-supervisor",
+   "seen": "2026-12-03",
+   "posted": "2026-09-22",
+   "tr": {
+    "en": {
+     "title": "Shift Supervisor / Field Service Technician",
+     "summary": "Lead an on-site team and troubleshoot and maintain humanoids at customers; engineering degree or equivalent, 2–5 years and EU work rights.",
+     "place": "Germany (customer site)"
+    },
+    "es": {
+     "title": "Jefe de turno / técnico de servicio en campo",
+     "summary": "Dirigir un equipo y diagnosticar y mantener humanoides en el cliente; título o equivalente técnico, 2–5 años y permiso de trabajo en la UE.",
+     "place": "Alemania (instalaciones del cliente)"
+    },
+    "de": {
+     "title": "Schichtleiter / Servicetechniker im Feld",
+     "summary": "Team beim Kunden führen, Humanoide warten und Fehler beheben; Studium oder gleichwertig, 2–5 Jahre Erfahrung und EU-Arbeitserlaubnis.",
+     "place": "Deutschland (Kundenstandort)"
+    },
+    "fr": {
+     "title": "Chef d’équipe / technicien de terrain",
+     "summary": "Encadrer une équipe sur site client, dépanner et entretenir les humanoïdes ; diplôme ou équivalent, 2 à 5 ans et droit de travail dans l’UE.",
+     "place": "Allemagne (site client)"
+    },
+    "pt": {
+     "title": "Líder de turno / técnico de campo",
+     "summary": "Liderar a equipe no cliente, diagnosticar e manter humanoides; formação ou equivalente, 2–5 anos e direito de trabalho na UE.",
+     "place": "Alemanha (unidade do cliente)"
+    },
+    "zh": {
+     "title": "现场运维班组长/服务技师",
+     "summary": "在客户现场带班，排查并维护人形机器人；需工科或同等背景、2–5年经验及欧盟工作许可。",
+     "place": "德国（客户现场）"
+    }
+   }
+  },
+  {
+   "id": "j_humanoid_de_fieldops",
+   "actor": "humanoid",
+   "company": "Humanoid",
+   "title": "Terepi robotüzemeltető",
+   "summary": "Humanoidok indítása, felügyelete és alapkarbantartása ügyfélnél; diploma nem kell (szakképzés vagy gyakorlat elég), német, angol és EU-s munkavállalási jog szükséges.",
+   "place": "Schweinfurt, Németország",
+   "country": "de",
+   "workplace": "onsite",
+   "kind": "operator",
+   "url": "https://www.physicalai.jobs/humanoid/field-operations-associate",
+   "seen": "2026-12-03",
+   "posted": "2026-11-15",
+   "tr": {
+    "en": {
+     "title": "Field Operations Associate",
+     "summary": "Start, monitor and do basic upkeep on humanoids at customer sites; vocational training or experience suffices, plus German, English and EU work rights.",
+     "place": "Schweinfurt, Germany"
+    },
+    "es": {
+     "title": "Asociado de operaciones en campo",
+     "summary": "Arrancar, supervisar y dar mantenimiento básico a humanoides en el cliente; basta formación técnica o experiencia, más alemán, inglés y permiso en la UE.",
+     "place": "Schweinfurt, Alemania"
+    },
+    "de": {
+     "title": "Field Operations Associate",
+     "summary": "Humanoide beim Kunden starten, überwachen und einfach warten; Ausbildung oder Praxis genügt, dazu Deutsch, Englisch und EU-Arbeitserlaubnis.",
+     "place": "Schweinfurt, Deutschland"
+    },
+    "fr": {
+     "title": "Agent d’exploitation terrain",
+     "summary": "Démarrer, surveiller et entretenir les humanoïdes chez le client ; formation professionnelle ou expérience suffisante, allemand, anglais et droit de travail UE.",
+     "place": "Schweinfurt, Allemagne"
+    },
+    "pt": {
+     "title": "Assistente de operações de campo",
+     "summary": "Iniciar, monitorar e fazer manutenção básica de humanoides no cliente; basta formação técnica ou experiência, mais alemão, inglês e direito de trabalho na UE.",
+     "place": "Schweinfurt, Alemanha"
+    },
+    "zh": {
+     "title": "现场运营专员",
+     "summary": "在客户现场启动、监控并日常维护人形机器人；职业培训或实践经验即可，需德语、英语和欧盟工作许可。",
+     "place": "德国施韦因富特"
+    }
+   }
+  },
+  {
+   "id": "j_1x_data_swing",
+   "actor": "onex",
+   "company": "1X Technologies",
+   "title": "Adatgyűjtő operátor (délutáni műszak)",
+   "summary": "Adatgyűjtés VR-eszközökkel, szigorú eljárásrend szerint; diplomát nem említ, de hosszú állás, 23 kg emelése és 165–183 cm testmagasság kell.",
+   "place": "San Carlos, CA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "operator",
+   "url": "https://robottraining.jobs/jobs/1x/operator-data-collection-swing-shift?at=e58d1602-3918-4b83-adce-ae8a87ad2abb",
+   "seen": "2026-12-03",
+   "pay": "28–36 USD/h",
+   "tr": {
+    "en": {
+     "title": "Data Collection Operator (swing shift)",
+     "summary": "Collect data with VR gear following strict procedures; no degree mentioned, but long standing, lifting 50 lbs and height 5'5\"–6'0\" required.",
+     "place": "San Carlos, CA, USA"
+    },
+    "es": {
+     "title": "Operador de recolección de datos (turno vespertino)",
+     "summary": "Recopilar datos con equipo de RV siguiendo procedimientos; no menciona título, pero exige estar de pie, cargar 23 kg y medir 1.65–1.83 m.",
+     "place": "San Carlos, CA, EE. UU."
+    },
+    "de": {
+     "title": "Operator Datenerfassung (Spätschicht)",
+     "summary": "Datenerfassung mit VR-Ausrüstung nach festen Abläufen; kein Abschluss genannt, aber langes Stehen, 23 kg Heben und 165–183 cm Körpergröße.",
+     "place": "San Carlos, CA, USA"
+    },
+    "fr": {
+     "title": "Opérateur collecte de données (équipe du soir)",
+     "summary": "Collecter des données avec équipement VR selon des procédures ; aucun diplôme mentionné, mais station debout, port de 23 kg et taille 1,65–1,83 m.",
+     "place": "San Carlos, CA, États-Unis"
+    },
+    "pt": {
+     "title": "Operador de coleta de dados (turno da tarde)",
+     "summary": "Coletar dados com equipamento de RV seguindo procedimentos; não cita diploma, mas exige ficar em pé, erguer 23 kg e altura de 1,65–1,83 m.",
+     "place": "San Carlos, CA, EUA"
+    },
+    "zh": {
+     "title": "数据采集操作员（中班）",
+     "summary": "按规程使用VR设备采集数据；未要求学历，但需长时间站立、可搬23公斤、身高165–183厘米。",
+     "place": "美国加州圣卡洛斯"
+    }
+   }
+  },
+  {
+   "id": "j_persona_field_ops",
+   "actor": "",
+   "company": "Persona AI",
+   "title": "Terepi robotüzemeltetési szakember",
+   "summary": "Robotok telepítése és üzemeltetése ügyfeleknél, akár 25% utazással; 3+ év tapasztalat, Python, Bash, Linux és hálózati alapok kellenek.",
+   "place": "Houston, TX, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "url": "https://freehire.me/jobs/senior-technician-robot-operations-persona-ai-inc-nn5fixfa",
+   "seen": "2026-12-03",
+   "posted": "2026-11-05",
+   "tr": {
+    "en": {
+     "title": "Field Operations Specialist, Robotics",
+     "summary": "Deploy and run robots at customer sites with up to 25% travel; needs 3+ years, Python, Bash, Linux and networking basics.",
+     "place": "Houston, TX, USA"
+    },
+    "es": {
+     "title": "Especialista de operaciones en campo, robótica",
+     "summary": "Desplegar y operar robots en clientes, con hasta 25 % de viajes; 3 años o más, Python, Bash, Linux y redes básicas.",
+     "place": "Houston, TX, EE. UU."
+    },
+    "de": {
+     "title": "Field Operations Specialist Robotik",
+     "summary": "Roboter beim Kunden in Betrieb nehmen und betreiben, bis 25 % Reisen; 3+ Jahre, Python, Bash, Linux und Netzwerkgrundlagen.",
+     "place": "Houston, TX, USA"
+    },
+    "fr": {
+     "title": "Spécialiste opérations terrain en robotique",
+     "summary": "Déployer et exploiter des robots chez les clients, jusqu’à 25 % de déplacements ; 3 ans, Python, Bash, Linux et réseaux.",
+     "place": "Houston, TX, États-Unis"
+    },
+    "pt": {
+     "title": "Especialista em operações de campo (robótica)",
+     "summary": "Implantar e operar robôs em clientes, com até 25% de viagens; 3+ anos, Python, Bash, Linux e redes básicas.",
+     "place": "Houston, TX, EUA"
+    },
+    "zh": {
+     "title": "机器人现场运营专员",
+     "summary": "在客户现场部署和运行机器人，出差最多25%；需3年以上经验、Python、Bash、Linux和网络基础。",
+     "place": "美国得州休斯敦"
+    }
+   }
+  },
+  {
+   "id": "j_persona_ml",
+   "actor": "",
+   "company": "Persona AI",
+   "title": "Robotikai gépi tanulási mérnök",
+   "summary": "Tanuláson alapuló robotvezérlés fejlesztése és élesítése; legalább 3 év robotikai gépi tanulás és PyTorch, JAX vagy TensorFlow kell.",
+   "place": "Pensacola, FL vagy Houston, TX, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "ai",
+   "url": "https://jobs.ashbyhq.com/persona.ai/b211bb98-0522-4d48-8f05-5df4b164dee2",
+   "seen": "2026-12-03",
+   "tr": {
+    "en": {
+     "title": "Robotics Machine Learning Engineer",
+     "summary": "Develop and deploy learning-based robot control; needs 3+ years of ML for robotics and PyTorch, JAX or TensorFlow.",
+     "place": "Pensacola, FL or Houston, TX, USA"
+    },
+    "es": {
+     "title": "Ingeniero de aprendizaje automático en robótica",
+     "summary": "Desarrollar y desplegar control de robots basado en aprendizaje; 3 años o más en ML aplicado a robótica y PyTorch, JAX o TensorFlow.",
+     "place": "Pensacola, FL, o Houston, TX, EE. UU."
+    },
+    "de": {
+     "title": "Machine-Learning-Ingenieur Robotik",
+     "summary": "Lernbasierte Robotersteuerung entwickeln und einsetzen; 3+ Jahre ML in der Robotik sowie PyTorch, JAX oder TensorFlow.",
+     "place": "Pensacola, FL oder Houston, TX, USA"
+    },
+    "fr": {
+     "title": "Ingénieur machine learning en robotique",
+     "summary": "Développer et déployer un contrôle robotique par apprentissage ; 3 ans de ML appliqué à la robotique et PyTorch, JAX ou TensorFlow.",
+     "place": "Pensacola, FL ou Houston, TX, États-Unis"
+    },
+    "pt": {
+     "title": "Engenheiro de machine learning para robótica",
+     "summary": "Desenvolver e implantar controle de robôs baseado em aprendizado; 3+ anos de ML em robótica e PyTorch, JAX ou TensorFlow.",
+     "place": "Pensacola, FL ou Houston, TX, EUA"
+    },
+    "zh": {
+     "title": "机器人机器学习工程师",
+     "summary": "开发并部署基于学习的机器人控制；需3年以上机器人机器学习经验，掌握PyTorch、JAX或TensorFlow。",
+     "place": "美国佛州彭萨科拉或得州休斯敦"
     }
    }
   }

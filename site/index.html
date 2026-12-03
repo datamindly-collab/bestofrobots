@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BestOfRobots – humanoid robot market</title>
+<meta name="description" content="The global hub on humanoid robots: makers, robots, prices, careers, news and fact-checks, in 7 languages.">
+<meta property="og:title" content="BestOfRobots – humanoid robot market">
+<meta property="og:description" content="The global hub on humanoid robots: makers, robots, prices, careers, news and fact-checks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>html,body{background:#000;color:#f3efe6;margin:0;font-family:Inter,system-ui,sans-serif}#boot{padding:40px;color:#a7a196}</style>
+</head>
+<body>
+<p id="boot">BestOfRobots…</p>
+<noscript><h1>BestOfRobots – humanoid robot market</h1><p>The global hub on humanoid robots. Please enable JavaScript.</p></noscript>
+<script>
+(async()=>{
+  const R='https://raw.githubusercontent.com/datamindly-collab/bestofrobots/main/';
+  const get=p=>fetch(R+p,{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(p+' '+r.status);return r.text()});
+  const addJs=(code)=>{const s=document.createElement('script');s.textContent=code;document.body.append(s)};
+  try{
+    const [css,body,head,i18,app,data]=await Promise.all(['site/style.css','site/body.html','site/head.js','site/i18n.js','site/app.js','data/bor-data.json'].map(get));
+    const st=document.createElement('style');st.textContent=css;document.head.append(st);addJs(head);
+    document.getElementById('boot').remove();document.body.insertAdjacentHTML('afterbegin',body);
+    await new Promise(ok=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js';s.onload=ok;s.onerror=ok;document.head.append(s)});
+    window.BOR_WIX=1;window.BOR_LAND=fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json').then(r=>r.json()).then(async t=>{const tj=await import('https://cdn.jsdelivr.net/npm/topojson-client@3/+esm');return tj.feature(t,t.objects.countries)});
+    addJs(i18);addJs(app);
+    const d=JSON.parse(data);
+    for(const k of ['actors','links','metrics','events','glossary','sources','products','fin','csemege','careers'])window.borApply(k,d[k]||[]);
+    window.borApply('meta',d.meta?[d.meta]:[]);
+  }catch(e){const b=document.getElementById('boot');if(b)b.textContent='Loading failed: '+e.message}
+})();
+</script>
+</body>
+</html>

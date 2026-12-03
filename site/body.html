@@ -1,0 +1,117 @@
+<header class="hero">
+  <div class="top">
+    <div>
+      <p class="eyebrow" data-i="eyebrow">BESTOFROBOTS · A BESTOFYOU SPIN-OFFJA</p>
+      <h1 data-ih="h1">Humanoid robotpiac <em>élő térkép</em></h1>
+      <p class="lead" data-i="lead"></p>
+    </div>
+    <div class="side">
+      <div class="langs" id="langs" role="group" aria-label="Language"><button type="button" data-lang="hu">HU</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="es">ES</button><button type="button" data-lang="de">DE</button><button type="button" data-lang="fr">FR</button><button type="button" data-lang="pt">PT</button><button type="button" data-lang="zh" lang="zh">中文</button></div>
+      <p class="stamp" id="stamp" data-i="loading"></p>
+    </div>
+  </div>
+  <div class="map">
+    <div class="gwrap" id="gw"><div class="views" id="views"><button type="button" data-v="vilag" data-i="v_vilag"></button><button type="button" data-v="europa" data-i="v_europa"></button><button type="button" data-v="latam" data-i="v_latam"></button><button type="button" data-v="kina" data-i="v_kina"></button><button type="button" data-v="amerika" data-i="v_amerika"></button><button type="button" data-v="jpkr" data-i="v_jpkr"></button></div><div id="globe" data-ia="globeAria"></div><span class="note" id="gnote" data-i="gLoading"></span><div class="zoom"><button type="button" id="zin" data-ia="zin">+</button><button type="button" id="zout" data-ia="zout">−</button></div></div>
+    <aside class="panel" data-ia="panelAria">
+      <input type="search" id="q" data-ip="qph" data-ia="qph">
+      <div class="chips" id="roles" role="group" data-ia="rolesAria"></div>
+      <a class="more" href="#szamok" data-i="more"></a>
+      <div class="detail" id="detail"></div>
+    </aside>
+  </div>
+</header>
+
+<section class="band tiles-band" id="tiles"><div class="wrap"><div class="tiles" id="tilegrid"></div></div></section>
+
+<nav class="secnav band" style="padding-block:10px" data-ia="navAria"><div class="wrap scroll" id="secnav"></div></nav>
+
+<section class="band sec" id="karrier"><div class="wrap">
+  <p class="eyebrow" data-i="jbEyebrow"></p>
+  <h2 data-i="jbH2"></h2>
+  <p class="lead" data-i="jbLead"></p>
+  <div class="rctl jfil"><label><span data-i="jbCountry"></span> <select id="jcountry"></select></label><div class="caps" id="jwork"></div><div class="caps" id="jkind"></div></div>
+  <div class="tgrid" id="jgrid"></div>
+  <h3 class="jsub" data-i="jbLearn"></h3>
+  <div class="caps" id="jlearn"></div>
+  <p class="note2" data-i="jbNote"></p>
+</div></section>
+
+<section class="band sec" id="kalibral"><div class="wrap">
+  <p class="eyebrow" data-i="kalEyebrow"></p>
+  <h2 data-i="kalH2"></h2>
+  <p class="lead" data-i="kalLead"></p>
+  <button type="button" class="go opener" id="kalOpen" data-i="kalStart"></button>
+  <div class="quiz" id="quiz"></div>
+  <div id="result"></div>
+</div></section>
+
+<section class="band sec" id="robotok"><div class="wrap">
+  <h2 data-i="robH2"></h2>
+  <p class="lead" data-i="robLead"></p>
+  <div class="rbar">
+    <div class="caps" id="capf" role="group" data-ia="fTitle"></div>
+    <div class="caps" id="statf" role="group"></div>
+    <div class="caps" id="skillf" role="group"></div>
+    <div class="rctl">
+      <label><span data-i="fBudget"></span> <select id="rbud"></select></label>
+      <label><span data-i="fCountry"></span> <select id="rcountry"></select></label>
+      <label><span data-i="fSize"></span> <select id="rsize"></select></label>
+      <label><span data-i="fSort"></span> <select id="rsort"></select></label>
+      <span class="meta" id="rcount"></span>
+    </div>
+  </div>
+  <div class="rwrap"><button type="button" class="rarr" data-rs="-1" aria-label="‹">‹</button><div class="rgrid" id="rgrid"></div><button type="button" class="rarr r" data-rs="1" aria-label="›">›</button></div>
+  <div class="cmpbar"><input id="cmpadd" list="cmplist" type="search" autocomplete="off"><datalist id="cmplist"></datalist></div>
+  <div id="rcmp"></div>
+  <details class="full"><summary data-i="fullTable"></summary><div class="scroll" style="display:block;margin-top:12px"><table class="cmp" id="cmp"></table></div></details>
+</div></section>
+
+<section class="band sec" id="penzugy"><div class="wrap">
+  <p class="eyebrow" data-i="finEyebrow"></p>
+  <h2 data-i="finH2"></h2>
+  <p class="lead" data-i="finLead"></p>
+  <div class="fcards" id="fcards"></div>
+  <div class="charts" id="fcharts"></div>
+  <p class="note2" data-i="finNote"></p>
+</div></section>
+
+<section class="band sec" id="szamok"><div class="wrap">
+  <h2 data-i="numH2"></h2>
+  <p class="lead" data-i="numLead"></p>
+  <div class="kpis" id="kpis" style="margin-top:20px"></div>
+  <div class="charts" id="charts"></div>
+</div></section>
+
+<div id="rolesecs"></div>
+
+<section class="band sec" id="csemege"><div class="wrap">
+  <p class="eyebrow" data-i="csEyebrow"></p>
+  <h2 data-i="csH2"></h2>
+  <p class="lead" data-i="csLead"></p>
+  <div class="caps" id="csf"></div>
+  <div class="tgrid" id="tgrid"></div>
+  <p class="note2" data-i="csNote"></p>
+</div></section>
+
+<section class="band sec" id="hirek"><div class="wrap">
+  <h2 data-i="newsH2"></h2>
+  <p class="lead" data-i="newsLead"></p>
+  <div class="news" id="news"></div>
+</div></section>
+
+<section class="band sec" id="szoszedet"><div class="wrap">
+  <h2 data-i="glH2"></h2>
+  <p class="lead" data-i="glLead"></p>
+  <div class="gfil"><input type="search" id="gq" autocomplete="off"><div class="caps" id="gcat"></div></div>
+  <div class="gloss" id="gloss"></div>
+</div></section>
+
+<section class="band sec" id="forrasok"><div class="wrap">
+  <h2 data-i="srcH2"></h2>
+  <p class="lead" data-i="srcLead"></p>
+  <div id="srcs"></div>
+</div></section>
+
+<dialog id="prof" aria-labelledby="profTitle"><div class="pwrap"><button type="button" id="profClose" class="tog" aria-label="×">✕</button><div id="profBody"></div></div></dialog>
+
+<footer class="band sec"><div class="wrap"><span data-i="foot"></span> <span id="foot"></span> <button type="button" class="linkbtn" id="expBtn" data-i="expBtn"></button><textarea id="expOut" hidden readonly style="width:100%;height:120px;margin-top:8px"></textarea></div></footer>

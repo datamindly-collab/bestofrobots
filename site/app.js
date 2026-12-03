@@ -8,7 +8,7 @@ function withTr(k,docs){if(!SEED||!Array.isArray(SEED[k]))return docs;const ix=O
   return docs.map(d=>{const s=ix[d.id];if(s){if(!d.web&&s.web)d={...d,web:s.web};if(!d.learn&&s.learn)d={...d,learn:s.learn}}if(d.tr)return d;if(!s||!s.tr)return d;const tr={};
     for(const L in s.tr){tr[L]={};for(const f in s.tr[L]){if(f==='avail'||f==='service'){const o={};for(const lo in s.tr[L][f]){if((d[f]||{})[lo]===(s[f]||{})[lo])o[lo]=s.tr[L][f][lo]}tr[L][f]=o}else if(d[f]===s[f])tr[L][f]=s.tr[L][f]}}
     return{...d,tr}})}
-const S={actors:[],links:[],metrics:[],events:[],glossary:[],sources:[],products:[],fin:[],csemege:[],careers:[],meta:null};if(window.BOR_SEED)Object.assign(S,window.BOR_SEED);const ERR=[];
+const S={actors:[],links:[],metrics:[],events:[],glossary:[],sources:[],products:[],fin:[],csemege:[],careers:[],meta:null};if(window.BOR_SEED)Object.assign(S,window.BOR_SEED);const ERR=[];var GF={cat:'',q:''},JF={country:'',work:new Set(),kind:new Set()};
 const on=new Set(Object.keys(COLORS));let sel=null,q='',globe=null,land=null,dbState='';
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -131,8 +131,10 @@ function renderSecs(){
 function renderRest(){
   const ev=[...S.events].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
   $('news').innerHTML=ev.length?`<ul>${ev.map(e=>`<li><time>${esc(e.date)}</time>${safe(e.url)?`<a href="${esc(e.url)}"><b>${esc(tx(e,'title'))}</b></a>`:`<b>${esc(tx(e,'title'))}</b>`}<br><span class="meta">${esc(tx(e,'summary'))}</span></li>`).join('')}</ul>`:`<p class="empty">${esc(t('noNews'))}</p>`;
-  const gl=[...S.glossary].sort((a,b)=>String(tx(a,'term')).localeCompare(String(tx(b,'term')),LANG));
-  $('gloss').innerHTML=gl.length?gl.map(g=>`<details><summary>${esc(tx(g,'term'))}</summary><p><b>${esc(tx(g,'short'))}</b></p><p>${esc(tx(g,'long'))}</p>${safe(g.video)?`<p><a href="${esc(g.video)}">${esc(t('video'))}</a></p>`:''}</details>`).join(''):`<p class="empty">${esc(t('noGloss'))}</p>`;
+  const gcs=[...new Set(S.glossary.map(g=>tx(g,'cat')).filter(Boolean))].sort((x,y)=>x.localeCompare(y,LANG));if(GF.cat&&!gcs.includes(GF.cat))GF.cat='';
+  $('gcat').innerHTML=[['',t('vAll')],...gcs.map(c=>[c,c])].map(([v,l])=>`<button type="button" class="cap" aria-pressed="${GF.cat===v}" data-gc="${esc(v)}">${esc(l)}</button>`).join('');$('gq').placeholder=t('glSearch');
+  const gl=[...S.glossary].filter(g=>(!GF.cat||tx(g,'cat')===GF.cat)&&(!GF.q||[tx(g,'term'),g.en,g.term,tx(g,'short'),tx(g,'long')].join(' ').toLowerCase().includes(GF.q))).sort((a,b)=>String(tx(a,'term')).localeCompare(String(tx(b,'term')),LANG));
+  $('gloss').innerHTML=gl.length?gl.map(g=>`<details><summary>${esc(tx(g,'term'))}${g.en&&LANG!=='en'&&g.en!==tx(g,'term')?` <span class="gen">${esc(g.en)}</span>`:''}</summary><p><b>${esc(tx(g,'short'))}</b></p>${tx(g,'long')?`<p>${esc(tx(g,'long'))}</p>`:''}${safe(g.video)?`<p><a href="${esc(g.video)}">${esc(t('video'))}</a></p>`:''}</details>`).join(''):`<p class="empty">${esc(t('noGloss'))}</p>`;
   const mk=S.actors.filter(a=>!a.internal&&(a.roles||[]).includes('gyarto')&&safe(a.web)).map(a=>({name:a.name,url:a.web,cat:t('srcMaker'),lang:'–',why:t('srcMakerWhy'),_m:1}));const sr=[...S.sources,...mk].sort((a,b)=>String(tx(a,'cat')).localeCompare(String(tx(b,'cat')),LANG)||String(a.name).localeCompare(String(b.name)));const th=t('thSrc');
   $('srcs').innerHTML=sr.length?`<table class="stack"><thead><tr>${th.map(x=>`<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${sr.map(s=>`<tr><td data-l="${esc(th[0])}">${safe(s.url)?`<a href="${esc(s.url)}">${esc(tx(s,'name'))}</a>`:esc(tx(s,'name'))}</td><td data-l="${esc(th[1])}">${esc(s._m?s.cat:tx(s,'cat'))}</td><td data-l="${esc(th[2])}">${esc(s._m?s.lang:tx(s,'lang'))}</td><td data-l="${esc(th[3])}">${esc(s._m?s.why:tx(s,'why'))}</td></tr>`).join('')}</tbody></table>`:`<p class="empty">${esc(t('noSrc'))}</p>`;
   const mm=S.meta;const cnt=`${S.actors.filter(a=>!a.internal).length} ${t('actorsN')} · ${S.links.length} ${t('linksN')}`;
@@ -306,7 +308,7 @@ function limitAll(){
   document.querySelectorAll('#rolesecs section').forEach(s=>L(s.querySelector('tbody'),'tr',5,s.id));
   L($('news').querySelector('ul'),'li',5,'news');L($('srcs').querySelector('tbody'),'tr',5,'srcs');L($('gloss'),'details',6,'gloss');L($('tgrid'),'.tc',6,'tgrid');L($('jgrid'),'.tc',6,'jgrid');
 }
-function renderAll(){renderFin();renderCs();renderJobs();renderDetail();renderKpis();renderSecs();renderRest();renderCmp();renderRobots();drawGlobe();applyColl();limitAll()}
+function renderAll(){renderFin();renderCs();renderJobs();renderTiles();renderDetail();renderKpis();renderSecs();renderRest();renderCmp();renderRobots();drawGlobe();applyColl();limitAll()}
 
 rInit();$('kalOpen').addEventListener('click',()=>{COLL.delete('kalibral');applyColl()});applyStatic();renderQuiz();renderAll();initGlobe();
 (async()=>{
@@ -317,7 +319,7 @@ rInit();$('kalOpen').addEventListener('click',()=>{COLL.delete('kalibral');apply
   let got=false;const tm=setTimeout(()=>{if(!got){dbState='dbSlow';renderRest()}},10000);
   let pend=0;const sched=()=>{if(pend)return;pend=requestAnimationFrame(()=>{pend=0;renderAll()})};
   for(const k of ['actors','links','metrics','events','glossary','sources','products','fin','csemege','careers']){
-    db.collection(k).onSnapshot(s=>{got=true;clearTimeout(tm);dbState='';if(s.size>0)S[k]=withTr(k,s.docs.map(d=>({id:d.id,...d.data()})));sched()},e=>{clearTimeout(tm);ERR.push(k+': '+(e&&e.code||'error'));sched()});
+    db.collection(k).onSnapshot(s=>{got=true;clearTimeout(tm);dbState='';if(s.size>0){const dbd=s.docs.map(d=>({id:d.id,...d.data()}));const ids=new Set(dbd.map(d=>d.id));const extra=(SEED&&Array.isArray(SEED[k]))?SEED[k].filter(d=>!ids.has(d.id)):[];S[k]=withTr(k,[...dbd,...extra])}sched()},e=>{clearTimeout(tm);ERR.push(k+': '+(e&&e.code||'error'));sched()});
   }
   db.doc('meta/info').onSnapshot(s=>{if(s.exists){const d=s.data();S.meta=(!d.tr&&SEED&&SEED.meta&&SEED.meta.note===d.note)?{...d,tr:SEED.meta.tr}:d};sched()},e=>{ERR.push('meta: '+(e&&e.code||'error'));sched()});
 })();
@@ -332,8 +334,13 @@ function renderCs(){const box=$('tgrid');if(!box)return;const CSV=['igaz','reszb
 document.addEventListener('click',e=>{const b=e.target.closest('[data-cs]');if(!b)return;CSF=b.dataset.cs;renderCs();limitAll()});
 
 function renderJobs(){const box=$('jgrid');if(!box)return;const m=byId();
-  const J=[...(S.careers||[])].sort((x,y)=>String(y.seen).localeCompare(String(x.seen)));
-  box.innerHTML=J.map(j=>{const a=m[j.actor];const k=j.kind||'technikus';return `<article class="tc"><div class="tch"><span class="vd vd-igaz">${esc(t('k'+k[0].toUpperCase()+k.slice(1)))}</span><span class="tk">${esc(tx(j,'place'))}</span>${j.pay?`<span class="td">${esc(j.pay)}</span>`:''}</div><h3>${esc(tx(j,'title'))}</h3><p class="tpl">${a?`<button type="button" class="linkbtn" data-prof="${esc(a.id)}">${esc(a.name)}</button>`:esc(j.company)}</p><p>${esc(tx(j,'summary'))}</p>${safe(j.url)?`<a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(t('jbApply'))} ↗</a>`:''}</article>`}).join('');
+  const CN=t('jbCountries'),WK=['onsite','hybrid','remote'],KD=['technikus','operator','mernok','ai','uzlet'];
+  const all=S.careers||[];const cs=[...new Set(all.map(j=>j.country).filter(Boolean))];
+  $('jcountry').innerHTML=`<option value="">${esc(t('jbGlobal'))}</option>`+cs.map(c=>`<option value="${esc(c)}"${JF.country===c?' selected':''}>${esc(CN[c]||c.toUpperCase())}</option>`).join('');
+  $('jwork').innerHTML=WK.map(w=>`<button type="button" class="cap" aria-pressed="${JF.work.has(w)}" data-jw="${w}">${esc(t('jw_'+w))} <span class="n">${all.filter(j=>(j.workplace||'onsite')===w).length}</span></button>`).join('');
+  $('jkind').innerHTML=KD.filter(k=>all.some(j=>(j.kind||'technikus')===k)).map(k=>`<button type="button" class="cap" aria-pressed="${JF.kind.has(k)}" data-jk="${k}">${esc(t('k'+k[0].toUpperCase()+k.slice(1)))}</button>`).join('');
+  const J=all.filter(j=>(!JF.country||j.country===JF.country)&&(!JF.work.size||JF.work.has(j.workplace||'onsite'))&&(!JF.kind.size||JF.kind.has(j.kind||'technikus'))).sort((x,y)=>String(y.seen).localeCompare(String(x.seen)));
+  box.innerHTML=J.map(j=>{const a=m[j.actor];const k=j.kind||'technikus';return `<article class="tc"><div class="tch"><span class="vd vd-igaz">${esc(t('k'+k[0].toUpperCase()+k.slice(1)))}</span><span class="tk">${esc(tx(j,'place'))} · ${esc(t('jw_'+(j.workplace||'onsite')))}</span>${j.pay?`<span class="td">${esc(j.pay)}</span>`:''}</div><h3>${esc(tx(j,'title'))}</h3><p class="tpl">${a?`<button type="button" class="linkbtn" data-prof="${esc(a.id)}">${esc(a.name)}</button>`:esc(j.company)}</p><p>${esc(tx(j,'summary'))}</p>${safe(j.url)?`<a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(t('jbApply'))} ↗</a>`:''}</article>`}).join('');
   const Lr=S.actors.filter(a=>!a.internal&&(a.roles||[]).includes('oktatas')&&safe(a.learn));
   $('jlearn').innerHTML=Lr.map(a=>`<a class="cap" href="${esc(a.learn)}" target="_blank" rel="noopener">${esc(a.name)} ↗</a>`).join('')+`<a class="cap" href="#oktatas">${esc(t('secs').oktatas[0])} ↓</a>`;
 }
@@ -341,5 +348,26 @@ async function borExport(){const out={exportedAt:new Date().toISOString()};for(c
   const txt=JSON.stringify(out);const ta=$('expOut');ta.hidden=false;ta.value=txt;$('expBtn').textContent=t('expDone');
   try{const dl=window.claude?await window.claude.use('downloads'):null;if(dl)await dl.save({filename:'bestofrobots-data.json',data:txt})}catch(e){}}
 $('expBtn').addEventListener('click',borExport);
+
+document.addEventListener('click',e=>{const g=e.target.closest('[data-gc]');if(g){GF.cat=g.dataset.gc;renderRest();return}
+  const w=e.target.closest('[data-jw]');if(w){const k=w.dataset.jw;JF.work.has(k)?JF.work.delete(k):JF.work.add(k);renderJobs();limitAll();return}
+  const k=e.target.closest('[data-jk]');if(k){const v=k.dataset.jk;JF.kind.has(v)?JF.kind.delete(v):JF.kind.add(v);renderJobs();limitAll();return}
+  const tl=e.target.closest('[data-tile]');if(tl){const id=tl.dataset.tile;COLL.delete(id);applyColl();const el=$(id);if(el)el.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})}});
+document.addEventListener('input',e=>{if(e.target.id==='gq'){GF.q=e.target.value.trim().toLowerCase();renderRest()}});
+document.addEventListener('change',e=>{if(e.target.id==='jcountry'){JF.country=e.target.value;renderJobs();limitAll()}});
+function renderTiles(){const box=$('tilegrid');if(!box)return;const N=t('nav');const P=S.products||[];
+  const ev=[...S.events].sort((x,y)=>String(y.date).localeCompare(String(x.date)))[0];
+  const cs=[...(S.csemege||[])].sort((x,y)=>String(y.date).localeCompare(String(x.date)))[0];
+  const jb=[...(S.careers||[])].sort((x,y)=>String(y.seen).localeCompare(String(x.seen)))[0];
+  const T2=[
+   ['karrier',t('jbNav'),t('tJobs').replace('{n}',(S.careers||[]).length),jb?tx(jb,'title')+' · '+(jb.company||''):'','hot'],
+   ['kalibral',N.kalibral,t('tQuiz'),'',''],
+   ['robotok',N.robotok,t('tRobots').replace('{n}',P.length).replace('{k}',P.filter(p=>(p.status||'kaphato')==='kaphato').length),'',''],
+   ['csemege',t('csNav'),cs?t('v'+cap1(cs.verdict))+':':'',cs?tx(cs,'title'):'','hot'],
+   ['oktatas',t('secs').oktatas[0],t('tLearn').replace('{n}',S.actors.filter(a=>!a.internal&&(a.roles||[]).includes('oktatas')).length),'','hot'],
+   ['penzugy',t('finNav'),t('tFin'),'',''],
+   ['hirek',N.hirek,ev?ev.date:'',ev?tx(ev,'title'):'',''],
+   ['szoszedet',N.szoszedet,t('tGloss').replace('{n}',S.glossary.length),'','']];
+  box.innerHTML=T2.map(([id,ti,a1,a2,h])=>`<button type="button" class="tile${h?' hot':''}" data-tile="${id}"><span class="tt">${esc(ti)}</span><span class="t1">${esc(a1)}</span>${a2?`<span class="t2">${esc(a2)}</span>`:''}<span class="ta">→</span></button>`).join('')}
 
 }

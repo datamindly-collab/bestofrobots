@@ -83,7 +83,7 @@ export async function borChat(body, ip) {
   const r = await fetch('https://api.anthropic.com/v1/messages', {
     method: 'POST',
     headers: { 'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
-    body: JSON.stringify({ model: MODEL, max_tokens: 500, system: system(lang), messages: msgs })
+    body: JSON.stringify({ model: MODEL, max_tokens: 900, system: system(lang), messages: msgs })
   });
   if (!r.ok) return { ok: false, code: 'ai', status: r.status };
   const d = await r.json();

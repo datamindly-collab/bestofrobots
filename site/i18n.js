@@ -411,3 +411,10 @@ Object.assign(T.de,{"roiFreePh": "…oder beschreib in deinen Worten, wofür du 
 Object.assign(T.fr,{"roiFreePh": "…ou décrivez avec vos mots à quoi doit servir le robot"});
 Object.assign(T.pt,{"roiFreePh": "…ou descreva com suas palavras para que precisa do robô"});
 Object.assign(T.zh,{"roiFreePh": "……或用你自己的话描述你需要机器人做什么"});
+Object.assign(T.hu,{"roiTitle": "Megéri neked egy robot? (ROI-számítás)", "roiDayN": "{n} nap"});
+Object.assign(T.en,{"roiTitle": "Does a robot pay off for you? (ROI calculation)", "roiDayN": "{n} days"});
+Object.assign(T.es,{"roiTitle": "¿Te conviene un robot? (cálculo de ROI)", "roiDayN": "{n} días"});
+Object.assign(T.de,{"roiTitle": "Lohnt sich ein Roboter für dich? (ROI-Berechnung)", "roiDayN": "{n} Tage"});
+Object.assign(T.fr,{"roiTitle": "Un robot est-il rentable pour vous ? (calcul du ROI)", "roiDayN": "{n} jours"});
+Object.assign(T.pt,{"roiTitle": "Um robô compensa para você? (cálculo de ROI)", "roiDayN": "{n} dias"});
+Object.assign(T.zh,{"roiTitle": "机器人对你划算吗？（投资回报计算）", "roiDayN": "{n}天"});

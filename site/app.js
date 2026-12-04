@@ -446,7 +446,7 @@ function roiChips(k){
   if(k==='task')return ['raktar','gyar','recepcio','haztartas','rendezveny','oktatas'].map(x=>[x,t('roiT_'+x)]);
   if(k==='fte')return [[1,'1'],[2,'2'],[3,'3'],[5,'5'],[10,'10']];
   if(k==='shifts')return [[1,'1'],[2,'2'],[3,'3']];
-  if(k==='days')return [[5,'5'],[6,'6'],[7,'7']];
+  if(k==='days')return [1,2,3,4,5,6,7].map(n=>[n,t('roiDayN').replace('{n}',n)]);
   if(k==='mode')return [['buy',t('roiM_buy')],['raas',t('roiM_raas')],['both',t('roiM_both')]];
   return [];
 }
@@ -470,13 +470,13 @@ function roiCalc(p){const fx=RA.fx[ROI.cur]||1,share=(RA.share[ROI.task]||0)/100
   const pay=netYr>0&&capex>0?capex/(netYr/12):null, roi5=capex>0?(netYr*RA.life-capex)/capex*100:null, beRent=robots?saveYr/12/robots:0;
   return {hoursYr,laborYr,saveYr,robots,capex,opexYr,netYr,pay,roi5,beRent}}
 function fmtC(v){if(v==null||!isFinite(v))return'—';try{return new Intl.NumberFormat(LANG==='zh'?'zh-CN':LANG==='es'?'es-MX':LANG==='pt'?'pt-BR':LANG,{style:'currency',currency:ROI.cur,maximumFractionDigits:0}).format(v)}catch(e){return Math.round(v)+' '+ROI.cur}}
-function roiFinish(){ROI.done=true;const C=roiCands();
+function roiFinish(){ROI.done=true;ROI.jump=ROI.log.length;const C=roiCands();
   if(ROI.task==='rendezveny'||ROI.task==='oktatas'){ROI.log.push({who:'bot',text:t('roiNoLabor')})}
   else if(C.length){const c=roiCalc(C[0]);ROI.log.push({who:'bot',text:t('roiSum').replace('{labor}',fmtC(c.laborYr)).replace('{save}',fmtC(c.saveYr)).replace('{n}',c.robots).replace('{rent}',fmtC(c.beRent))})}
   ROI.log.push({who:'bot',text:t('roiNext'),res:1});
 }
 function roiRes(){const C=roiCands();if(!C.length)return `<p class="meta">${esc(t('roiNoCand'))}</p>`;
-  const m=byId();return `<div class="roires">${C.map(p=>{const c=roiCalc(p),labor=!(ROI.task==='rendezveny'||ROI.task==='oktatas');return `<div class="roic">${safe(p.img)?`<img src="${esc(p.img)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:''}<b>${esc(p.name)}</b><span class="meta">${esc((m[p.maker]||{}).name||'')} · ${fmtC(p.priceUsd*(RA.fx[ROI.cur]||1))}</span>${labor?`<span>${esc(t('roiPay'))}: <b>${c.pay?Math.round(c.pay)+' '+t('roiMo'):'—'}</b></span><span>${esc(t('roiR5'))}: <b>${c.roi5!=null?Math.round(c.roi5)+'%':'—'}</b></span>`:''}<button type="button" class="linkbtn" data-prof="${esc(p.id)}">${esc(t('roiSee'))} →</button></div>`}).join('')}</div>`}
+  const m=byId();return `<div class="roires">${C.map(p=>{const c=roiCalc(p),labor=!(ROI.task==='rendezveny'||ROI.task==='oktatas');return `<div class="roic">${safe(p.img)?`<img src="${esc(p.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:''}<b>${esc(p.name)}</b><span class="meta">${esc((m[p.maker]||{}).name||'')} · ${fmtC(p.priceUsd*(RA.fx[ROI.cur]||1))}</span>${labor?`<span>${esc(t('roiPay'))}: <b>${c.pay?Math.round(c.pay)+' '+t('roiMo'):'—'}</b></span><span>${esc(t('roiR5'))}: <b>${c.roi5!=null?Math.round(c.roi5)+'%':'—'}</b></span>`:''}<button type="button" class="linkbtn" data-prof="${esc(p.id)}">${esc(t('roiSee'))} →</button></div>`}).join('')}</div>`}
 function roiLeadForm(){if(ROI.sent)return `<p class="roiok">${esc(t('roiThanks'))}</p>`;return `<form class="roilead" id="roiLead" novalidate><b>${esc(t('roiLeadH'))}</b><input id="rlName" placeholder="${esc(t('roiLName'))}" autocomplete="name"><input id="rlEmail" type="email" placeholder="E-mail" autocomplete="email"><input id="rlCo" placeholder="${esc(t('roiLCo'))}" autocomplete="organization"><label class="jacons"><input type="checkbox" id="rlOk"> <span>${esc(t('roiLOk'))}</span></label><button class="go" type="submit">${esc(t('roiLGo'))}</button><span class="meta" id="rlMsg" role="status"></span></form>`}
 function renderRoi(){roiInit();const box=PAGE==='roi'?$('roibox2'):$('roibox');if(!box)return;roiStart();
   const k=ROI_STEPS[ROI.step],last=ROI.log[ROI.log.length-1];
@@ -485,9 +485,9 @@ function renderRoi(){roiInit();const box=PAGE==='roi'?$('roibox2'):$('roibox');i
   const wage=!ROI.done&&ROI.path!=='home'&&k==='wage'?`<form class="roiwage" id="roiWage"><select id="roiCur">${Object.keys(RA.fx).map(c=>`<option${c===ROI.cur?' selected':''}>${c}</option>`).join('')}</select><input id="roiW" type="number" min="0" step="0.5" inputmode="decimal" placeholder="${esc(t('roiWPh'))}"><button class="go" type="submit">→</button></form><p class="meta">${esc(t('roiWHint'))}</p>`:'';
   const ai=roiAiOn()&&!ROI.done?`${(ROI.aiChoices||[]).length?`<div class="caps roichips">${ROI.aiChoices.map(c=>`<button type="button" class="cap" data-roiai="1">${esc(c)}</button>`).join('')}</div>`:''}<form class="roiwage" id="roiAiF"><input id="roiAiT" autocomplete="off" placeholder="${esc(t('roiAiPh'))}"${ROI.busy?' disabled':''}><button class="go" type="submit"${ROI.busy?' disabled':''}>→</button></form>`:'';
   const park=$('kalibral')&&$('kalibral').querySelector('.wrap');['quiz','result'].forEach(id=>{const n=$(id);if(n&&park&&n.parentNode!==park)park.append(n)});
-  box.innerHTML=`<div class="roihead"><b>${esc(t('roiTitle'))}</b><span class="meta">${esc(t('roiSub'))}</span></div><div class="roilog" id="roiLog">${ROI.log.map(x=>`<p class="rm ${x.who}">${esc(x.text)}</p>`).join('')}${ROI.busy?'<p class="rm bot">…</p>':''}${ROI.path==='home'?'<div id="roiQuizSlot"></div>':''}${ROI.done?roiRes()+roiLeadForm():''}</div>${roiAiOn()?ai:chips+free+wage}<div class="roifoot">${ROI.log.length>2?`<button type="button" class="linkbtn" data-roireset="1">${esc(t('roiAgain'))}</button>`:''}${PAGE!=='roi'?`<a class="linkbtn" href="${pageHref('roi')}">${esc(t('roiFull'))} →</a>`:''}</div>`;
+  box.innerHTML=`<div class="roihead"><b>${esc(t('roiTitle'))}</b><span class="meta">${esc(t('roiSub'))}</span></div><div class="roilog" id="roiLog">${ROI.log.map((x,i)=>`<p class="rm ${x.who}"${i===ROI.jump?' id="roiJump"':''}>${esc(x.text)}</p>`).join('')}${ROI.busy?'<p class="rm bot">…</p>':''}${ROI.path==='home'?'<div id="roiQuizSlot"></div>':''}${ROI.done?roiRes()+roiLeadForm():''}</div>${roiAiOn()?ai:chips+free+wage}<div class="roifoot">${ROI.log.length>2?`<button type="button" class="linkbtn" data-roireset="1">${esc(t('roiAgain'))}</button>`:''}${PAGE!=='roi'?`<a class="linkbtn" href="${pageHref('roi')}">${esc(t('roiFull'))} →</a>`:''}</div>`;
   const slot=$('roiQuizSlot');if(slot){slot.append($('quiz'),$('result'))}
-  const lg=$('roiLog');if(lg&&!slot)lg.scrollTop=lg.scrollHeight;
+  const lg=$('roiLog');if(lg&&!slot){const j=$('roiJump');if(j&&ROI.jump!=null&&!ROI.jumped){lg.scrollTop=j.offsetTop-lg.offsetTop-8;ROI.jumped=1}else if(ROI.jumped){}else lg.scrollTop=lg.scrollHeight}
   renderRoiCalc();}
 function renderRoiCalc(){const box=$('roicalc');if(!box||PAGE!=='roi')return;const C=roiCands(),p=C[0],c=roiCalc(p);
   const num=(id,v,lab,suf)=>`<label class="rcf"><span>${esc(lab)}</span><input type="number" data-rc="${id}" value="${v==null?'':v}" min="0" step="any">${suf?`<em>${esc(suf)}</em>`:''}</label>`;
@@ -495,13 +495,13 @@ function renderRoiCalc(){const box=$('roicalc');if(!box||PAGE!=='roi')return;con
   <div class="rcout"><div><span>${esc(t('roiO_labor'))}</span><b>${fmtC(c.laborYr)}</b></div><div><span>${esc(t('roiO_save'))}</span><b>${fmtC(c.saveYr)}</b></div><div><span>${esc(t('roiO_robots'))}</span><b>${c.robots}</b></div><div><span>${esc(t('roiO_capex'))}${p?' ('+esc(p.name)+')':''}</span><b>${fmtC(c.capex)}</b></div><div><span>${esc(t('roiPay'))}</span><b>${c.pay?Math.round(c.pay)+' '+esc(t('roiMo')):'—'}</b></div><div><span>${esc(t('roiO_rent'))}</span><b>${fmtC(c.beRent)}</b></div></div>
   <p class="meta">${esc(t('roiDisc'))}</p>`}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-roi]');if(b){roiAnswer(b.dataset.roi,b.dataset.v,b.textContent);renderRoi();return}
-  if(e.target.closest('[data-roireset]')){QI=0;for(const q in A2)delete A2[q];if($('result'))$('result').innerHTML='';Object.assign(ROI,{path:'',ai:undefined,aiChoices:[],busy:false,step:0,task:'',fte:null,shifts:null,days:null,wage:null,mode:'',log:[],done:false,sent:false});renderRoi()}});
+  if(e.target.closest('[data-roireset]')){QI=0;for(const q in A2)delete A2[q];if($('result'))$('result').innerHTML='';Object.assign(ROI,{jump:null,jumped:0,path:'',ai:undefined,aiChoices:[],busy:false,step:0,task:'',fte:null,shifts:null,days:null,wage:null,mode:'',log:[],done:false,sent:false});renderRoi()}});
 document.addEventListener('submit',async e=>{
   if(e.target.id==='roiWage'){e.preventDefault();const v=parseFloat($('roiW').value);ROI.cur=$('roiCur').value;if(!(v>0)){$('roiW').focus();return}roiAnswer('wage',v,v+' '+ROI.cur+'/h');renderRoi();return}
   if(e.target.id==='roiLead'){e.preventDefault();const em=$('rlEmail').value.trim(),msg=$('rlMsg');
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){msg.textContent=t('jaBad');return}if(!$('rlOk').checked){msg.textContent=t('roiLNeedOk');return}
     const c=roiCalc(roiCands()[0]);const d={email:em,name:$('rlName').value.trim().slice(0,80),company:$('rlCo').value.trim().slice(0,120),task:ROI.task,fte:ROI.fte,shifts:ROI.shifts,days:ROI.days,wage:ROI.wage,cur:ROI.cur,mode:ROI.mode,robots:roiCands().map(p=>p.id),payMonths:c.pay?Math.round(c.pay):null,lang:LANG,consent:true,consentText:t('roiLOk'),chat:ROI.log.map(x=>(x.who==='me'?'> ':'')+x.text).join('\n').slice(0,4000)};
-    msg.textContent='…';try{if(window.borLead){await window.borLead(d)}else{throw new Error('demo')}ROI.sent=true;renderRoi()}catch(err){msg.textContent=window.borLead?t('jaErr'):t('roiDemo')}}});
+    msg.textContent='…';try{if(window.borLead){await window.borLead(d);if(window.BOR_AI){fetch(window.BOR_AI.replace(/borChat$/,'borLead'),{method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify(d)}).catch(()=>{})}}else{throw new Error('demo')}ROI.sent=true;renderRoi()}catch(err){msg.textContent=window.borLead?t('jaErr'):t('roiDemo')}}});
 document.addEventListener('input',e=>{const f=e.target.dataset&&e.target.dataset.rc;if(!f)return;const v=parseFloat(e.target.value);if(!(v>=0))return;
   if(['fte','shifts','days','wage'].includes(f))ROI[f]=v;else if(f==='share')RA.share[ROI.task||'raktar']=v;else if(f==='fx')RA.fx[ROI.cur]=v;else RA[f]=v;
   const el=document.activeElement,id=f;renderRoiCalc();const n=document.querySelector(`[data-rc="${id}"]`);if(n&&el&&el.dataset.rc===id){n.focus();const L=n.value.length;try{n.setSelectionRange(L,L)}catch(_){}}});

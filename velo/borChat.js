@@ -1,6 +1,6 @@
 // ─────────────────────────────────────────────────────────────────────────────
 // BestOfRobots – ROI discovery advisor (runs on the TalkToLorenzo Wix site)
-// WHERE: TalkToLorenzo Wix Editor → Dev Mode → Backend → new file:  backend/borChat.js
+// WHERE: src/backend/borChat.js on the TalkToLorenzo site (Git-connected)
 // The bestofrobots.io page calls it from the visitor's browser:
 //   POST https://www.talktolorenzo.com/_functions/borChat   (see http-functions snippet)
 // Needs:
@@ -43,6 +43,7 @@ CAPTURE with hidden signals, each on its own line (the visitor never sees them):
 THE FLOW – one question at a time, reflect briefly before asking the next:
 1. Opening (first message): one warm sentence of welcome, one sentence on what you'll do together ("a few questions, then the page shows payback and matching robots"), then ask what work they want a robot for. Offer [CHOICES].
 2. Understand the work: what exactly the robot would do, how many people do it per shift, shifts, days. If they describe tasks a humanoid cannot do well today (fine craft, heavy loads above ~20 kg, wet or outdoor work, safety-critical care), say so honestly in one sentence.
+When you ask how many days a week the work runs, offer [CHOICES]1|2|3|4|5|6|7[/CHOICES] (with the word for days in their language). When you ask about shifts, offer 1|2|3.
 3. Cost of an hour of work. If they don't know, ask for the monthly gross salary and convert it yourself to an hourly figure only as a rough helper (monthly / 173), say it's rough, and let them correct it.
 4. Buy or rent. 5. Emit [ROI_READY] and say in one sentence that the results and matching robots are shown below, and that a tailored offer can be requested with the form.
 
@@ -87,4 +88,41 @@ export async function borChat(body, ip) {
   const d = await r.json();
   const text = (d.content || []).filter(c => c.type === 'text').map(c => c.text).join('\n').trim();
   return { ok: !!text, text };
+}
+
+// ── Offer request from the ROI advisor: e-mail to the owner + short confirmation to the visitor ──
+const LEAD_TXT = {
+  hu: ['Megkaptuk az ajánlatkérésed – BestOfRobots', 'Köszönjük! Megkaptuk az ajánlatkérésed, és hamarosan jelentkezünk a megadott e-mail-címen.'],
+  en: ['We received your offer request – BestOfRobots', 'Thank you! We received your request and will get back to you soon at this e-mail address.'],
+  es: ['Recibimos tu solicitud – BestOfRobots', '¡Gracias! Recibimos tu solicitud y te contactaremos pronto en este correo.'],
+  de: ['Wir haben deine Anfrage erhalten – BestOfRobots', 'Danke! Wir haben deine Anfrage erhalten und melden uns bald unter dieser E-Mail-Adresse.'],
+  fr: ['Nous avons reçu votre demande – BestOfRobots', 'Merci ! Nous avons reçu votre demande et revenons vers vous bientôt à cette adresse.'],
+  pt: ['Recebemos sua solicitação – BestOfRobots', 'Obrigado! Recebemos sua solicitação e entraremos em contato em breve por este e-mail.'],
+  zh: ['我们已收到你的报价请求 – BestOfRobots', '谢谢！我们已收到你的请求，会尽快通过此邮箱与你联系。']
+};
+function h(t) { return String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+async function sec(k) { try { return (await getSecret(k)) || ''; } catch (e) { return ''; } }
+async function mail(key, from, to, subject, html, replyTo) {
+  const body = { from, to: [to], subject, html };
+  if (replyTo) body.reply_to = replyTo;
+  const r = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { 'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  return r.ok;
+}
+export async function borLead(d, ip) {
+  const day = new Date().toISOString().slice(0, 10);
+  if (!(await bump('lead:' + (ip || 'x') + ':' + day, 5))) return { ok: false, code: 'limit' };
+  const email = String((d && d.email) || '').trim().slice(0, 160);
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || !(d && d.consent)) return { ok: false, code: 'bad' };
+  const key = await sec('RESEND_API_KEY'); if (!key) return { ok: false, code: 'mail' };
+  const from = (await sec('RESEND_FROM')) || 'Lorenzo <lorenzo@talktolorenzo.com>';
+  const owner = (String(await sec('OWNER_EMAILS')).split(/[,;\s]+/).filter(Boolean)[0]) || '';
+  const rows = [['Név', d.name], ['E-mail', email], ['Cég', d.company], ['Feladat', d.task], ['Fő/műszak', d.fte], ['Műszak/nap', d.shifts], ['Nap/hét', d.days], ['Munkaóra', (d.wage || '') + ' ' + (d.cur || '')], ['Vásárlás/bérlés', d.mode], ['Ajánlott robotok', (d.robots || []).join(', ')], ['Megtérülés (hó)', d.payMonths], ['Nyelv', d.lang]];
+  const html = '<h2 style="font-family:Georgia,serif">Új ajánlatkérés – BestOfRobots ROI-tanácsadó</h2><table style="font-family:Arial,sans-serif;font-size:14px;border-collapse:collapse">' +
+    rows.map(r => '<tr><td style="padding:4px 12px 4px 0;color:#666">' + h(r[0]) + '</td><td style="padding:4px 0"><b>' + h(r[1]) + '</b></td></tr>').join('') +
+    '</table><h3 style="font-family:Georgia,serif">Beszélgetés</h3><pre style="white-space:pre-wrap;font-family:Arial,sans-serif;font-size:13px;background:#f5f2ea;padding:12px;border-radius:8px">' + h(String(d.chat || '').slice(0, 4000)) + '</pre>';
+  let sent = false;
+  if (owner) sent = await mail(key, from, owner, 'BestOfRobots ajánlatkérés: ' + (d.company || d.name || email), html, email);
+  const L = LEAD_TXT[d.lang] || LEAD_TXT.en;
+  await mail(key, from, email, L[0], '<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.5">' + h(L[1]) + '<br><br>BestOfRobots · bestofrobots.io</div>', owner || undefined);
+  return { ok: sent };
 }

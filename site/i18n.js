@@ -418,3 +418,10 @@ Object.assign(T.de,{"roiTitle": "Lohnt sich ein Roboter für dich? (ROI-Berechnu
 Object.assign(T.fr,{"roiTitle": "Un robot est-il rentable pour vous ? (calcul du ROI)", "roiDayN": "{n} jours"});
 Object.assign(T.pt,{"roiTitle": "Um robô compensa para você? (cálculo de ROI)", "roiDayN": "{n} dias"});
 Object.assign(T.zh,{"roiTitle": "机器人对你划算吗？（投资回报计算）", "roiDayN": "{n}天"});
+Object.assign(T.hu,{"roiMaker": "Gyártói oldal", "roiCmp": "Összehasonlítom őket"});
+Object.assign(T.en,{"roiMaker": "Maker site", "roiCmp": "Compare them"});
+Object.assign(T.es,{"roiMaker": "Sitio del fabricante", "roiCmp": "Compararlos"});
+Object.assign(T.de,{"roiMaker": "Herstellerseite", "roiCmp": "Vergleichen"});
+Object.assign(T.fr,{"roiMaker": "Site du fabricant", "roiCmp": "Les comparer"});
+Object.assign(T.pt,{"roiMaker": "Site do fabricante", "roiCmp": "Comparar"});
+Object.assign(T.zh,{"roiMaker": "厂商网站", "roiCmp": "对比这些机器人"});

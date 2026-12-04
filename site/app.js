@@ -436,8 +436,8 @@ function renderCo(){const box=$('cogrid');if(!box)return;const C=S.courses||[];
 document.addEventListener('click',e=>{const a=e.target.closest('[data-coa]'),f=e.target.closest('[data-cof]');if(a){COA=a.dataset.coa;renderCo();limitAll()}if(f){COF=f.dataset.cof;renderCo();limitAll()}});
 
 /* ── ROI discovery + calculator ───────────────────────────── */
-var ROI,RA,ROI_USE,ROI_STEPS;function roiInit(){if(ROI)return;ROI={step:0,task:'',fte:null,shifts:null,days:null,wage:null,cur:'USD',mode:'',log:[],done:false,busy:false,lead:false,sent:false};
-RA={share:{raktar:60,gyar:50,recepcio:70,haztartas:50,rendezveny:0,oktatas:0},robotH:16,integ:20,maint:10,life:5,fx:{USD:1,EUR:0.93,MXN:18,HUF:360}};
+var ROI,RA,ROI_USE,ROI_STEPS;function roiInit(){if(ROI){return}ROI={step:0,task:'',fte:null,shifts:null,days:null,wage:null,cur:'USD',mode:'',log:[],done:false,busy:false,lead:false,sent:false};
+RA={share:{raktar:60,gyar:50,recepcio:70,haztartas:50,rendezveny:0,oktatas:0},robotH:16,integ:20,maint:10,life:5,fx:{USD:1,EUR:0.93,MXN:18,HUF:360,GBP:0.79,CNY:7.2,BRL:5.4,CAD:1.38,JPY:150}};
 ROI_USE={raktar:['ipar'],gyar:['ipar'],recepcio:['recepcio'],haztartas:['haztartas'],rendezveny:['rendezveny'],oktatas:['oktatas','kutatas']};
 ROI_STEPS=['who','task','fte','shifts','days','wage','mode'];}
 function roiQ(k){return t('roiQ_'+k)}
@@ -476,9 +476,9 @@ function roiFinish(){ROI.done=true;ROI.jump=ROI.log.length;const C=roiCands();
   ROI.log.push({who:'bot',text:t('roiNext'),res:1});
 }
 function roiRes(){const C=roiCands();if(!C.length)return `<p class="meta">${esc(t('roiNoCand'))}</p>`;
-  const m=byId();return `<div class="roires">${C.map(p=>{const c=roiCalc(p),labor=!(ROI.task==='rendezveny'||ROI.task==='oktatas');return `<div class="roic">${safe(p.img)?`<img src="${esc(p.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:''}<b>${esc(p.name)}</b><span class="meta">${esc((m[p.maker]||{}).name||'')} · ${fmtC(p.priceUsd*(RA.fx[ROI.cur]||1))}</span>${labor?`<span>${esc(t('roiPay'))}: <b>${c.pay?Math.round(c.pay)+' '+t('roiMo'):'—'}</b></span><span>${esc(t('roiR5'))}: <b>${c.roi5!=null?Math.round(c.roi5)+'%':'—'}</b></span>`:''}<button type="button" class="linkbtn" data-prof="${esc(p.id)}">${esc(t('roiSee'))} →</button></div>`}).join('')}</div>`}
+  const m=byId();return `<div class="roires">${C.map(p=>{const c=roiCalc(p),labor=!(ROI.task==='rendezveny'||ROI.task==='oktatas');return `<div class="roic">${safe(p.img)?`<img src="${esc(p.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:''}<b>${esc(p.name)}</b><span class="meta">${esc((m[p.maker]||{}).name||'')} · ${fmtC(p.priceUsd*(RA.fx[ROI.cur]||1))}</span>${labor?`<span>${esc(t('roiPay'))}: <b>${c.pay?Math.round(c.pay)+' '+t('roiMo'):'—'}</b></span><span>${esc(t('roiR5'))}: <b>${c.roi5!=null?Math.round(c.roi5)+'%':'—'}</b></span>`:''}${safe(p.buy||p.source)?`<a class="linkbtn" href="${esc(p.buy||p.source)}" target="_blank" rel="noopener">${esc(t('roiMaker'))} ↗</a>`:''}</div>`}).join('')}</div><button type="button" class="go roicmp" data-roicmp="${C.map(p=>p.id).join(',')}">${esc(t('roiCmp'))} →</button>`}
 function roiLeadForm(){if(ROI.sent)return `<p class="roiok">${esc(t('roiThanks'))}</p>`;return `<form class="roilead" id="roiLead" novalidate><b>${esc(t('roiLeadH'))}</b><input id="rlName" placeholder="${esc(t('roiLName'))}" autocomplete="name"><input id="rlEmail" type="email" placeholder="E-mail" autocomplete="email"><input id="rlCo" placeholder="${esc(t('roiLCo'))}" autocomplete="organization"><label class="jacons"><input type="checkbox" id="rlOk"> <span>${esc(t('roiLOk'))}</span></label><button class="go" type="submit">${esc(t('roiLGo'))}</button><span class="meta" id="rlMsg" role="status"></span></form>`}
-function renderRoi(){roiInit();const box=PAGE==='roi'?$('roibox2'):$('roibox');if(!box)return;roiStart();
+function renderRoi(){roiInit();if(!ROI.curSet){ROI.cur={hu:'HUF',es:'MXN',pt:'BRL',zh:'CNY',de:'EUR',fr:'EUR'}[LANG]||'USD';ROI.curSet=1}const box=PAGE==='roi'?$('roibox2'):$('roibox');if(!box)return;roiStart();
   const k=ROI_STEPS[ROI.step],last=ROI.log[ROI.log.length-1];
   const chips=!ROI.done&&ROI.path!=='home'&&k&&k!=='wage'?`<div class="caps roichips">${roiChips(k).map(([v,l])=>`<button type="button" class="cap" data-roi="${k}" data-v="${v}">${esc(l)}</button>`).join('')}</div>`:'';
   const free=!ROI.done&&!ROI.path&&k==='who'&&window.BOR_AI?`<form class="roiwage" id="roiFreeF"><input id="roiFreeT" autocomplete="off" placeholder="${esc(t('roiFreePh'))}"><button class="go" type="submit">→</button></form>`:'';
@@ -522,5 +522,10 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-roiai]');i
 document.addEventListener('submit',e=>{if(e.target.id!=='roiAiF')return;e.preventDefault();const i=$('roiAiT'),v=i.value.trim();if(!v||ROI.busy)return;i.value='';roiAiSend(v)});
 
 document.addEventListener('submit',e=>{if(e.target.id!=='roiFreeF')return;e.preventDefault();const v=$('roiFreeT').value.trim();if(!v)return;ROI.path='biz';ROI.step=1;roiAiSend(v)});
+
+function roiCompare(ids){ids=ids.filter(Boolean).slice(0,4);if(PAGE!=='home'&&PAGE!==''){location.href=(window.BOR_WIX?'/':location.pathname)+'?cmp='+ids.join(',')+'#robotok';return}
+  CMP.clear();ids.forEach(i=>CMP.add(i));renderRobots();const r=$('rcmp');if(r)r.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-roicmp]');if(b)roiCompare(b.dataset.roicmp.split(','))});
+(()=>{try{const c=new URLSearchParams(location.search).get('cmp');if(c){const ids=c.split(',').slice(0,4);setTimeout(()=>{ids.forEach(i=>CMP.add(i));renderRobots();const r=$('rcmp');if(r)r.scrollIntoView({block:'start'})},900)}}catch(e){}})();
 
 }

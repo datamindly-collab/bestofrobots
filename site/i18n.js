@@ -404,3 +404,10 @@ Object.assign(T.de,{"roiW_biz": "Für ein Unternehmen, für die Arbeit", "roiW_h
 Object.assign(T.fr,{"roiW_biz": "Pour une entreprise, pour le travail", "roiW_home": "Pour la maison, la compagnie, un usage personnel", "roiHomeIntro": "Quelques questions rapides et nous vous montrons l’humanoïde qui vous convient le mieux, avec le service le plus proche et le délai de livraison.", "roiHello": "Bonjour ! Pour quoi cherchez-vous un robot ?", "roiQ_who": "Bonjour ! Pour quoi cherchez-vous un robot ?"});
 Object.assign(T.pt,{"roiW_biz": "Para uma empresa, para trabalho", "roiW_home": "Para casa, companhia, uso pessoal", "roiHomeIntro": "Algumas perguntas rápidas e mostramos o humanoide que mais combina com você, com o serviço mais próximo e a entrega prevista.", "roiHello": "Olá! Para que você procura um robô?", "roiQ_who": "Olá! Para que você procura um robô?"});
 Object.assign(T.zh,{"roiW_biz": "用于企业、工作", "roiW_home": "用于家庭、陪伴、个人使用", "roiHomeIntro": "回答几个简单问题，我们为你推荐最合适的人形机器人，并显示最近的服务点和预计交付时间。", "roiHello": "你好！你想用机器人做什么？", "roiQ_who": "你好！你想用机器人做什么？"});
+Object.assign(T.hu,{"roiFreePh": "…vagy írd le a saját szavaiddal, mire kell a robot"});
+Object.assign(T.en,{"roiFreePh": "…or describe in your own words what you need the robot for"});
+Object.assign(T.es,{"roiFreePh": "…o describe con tus palabras para qué necesitas el robot"});
+Object.assign(T.de,{"roiFreePh": "…oder beschreib in deinen Worten, wofür du den Roboter brauchst"});
+Object.assign(T.fr,{"roiFreePh": "…ou décrivez avec vos mots à quoi doit servir le robot"});
+Object.assign(T.pt,{"roiFreePh": "…ou descreva com suas palavras para que precisa do robô"});
+Object.assign(T.zh,{"roiFreePh": "……或用你自己的话描述你需要机器人做什么"});

@@ -20278,7 +20278,7 @@
    "kind": "operator",
    "pay": "~28 USD/h",
    "place": "San Jose, CA, USA",
-   "seen": "2026-12-02",
+   "seen": "2026-12-05",
    "summary": "Egész nap futtatja a robotot az ügyfél feladatán, hibákat azonosít és jelez a mérnököknek; robotos tapasztalat előny, diploma nem feltétel.",
    "title": "Humanoid robotkezelő (operátor)",
    "tr": {
@@ -20513,7 +20513,7 @@
    "kind": "technikus",
    "pay": "30 000–40 000 MXN",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4702551006",
-   "seen": "2026-12-03",
+   "seen": "2026-12-05",
    "tr": {
     "en": {
      "title": "Technical Coordinator, data collection hub",
@@ -20559,7 +20559,7 @@
    "kind": "operator",
    "pay": "30 000–40 000 MXN",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4702544006",
-   "seen": "2026-12-03",
+   "seen": "2026-12-05",
    "tr": {
     "en": {
      "title": "Shift lead, data collection (Project Lead)",
@@ -20605,7 +20605,7 @@
    "kind": "technikus",
    "pay": "11 000–18 000 BRL/mo",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4701748006",
-   "seen": "2026-12-03",
+   "seen": "2026-12-05",
    "tr": {
     "en": {
      "title": "Technical Coordinator, data collection hub",
@@ -20651,7 +20651,7 @@
    "kind": "operator",
    "pay": "8 000–13 000 BRL/mo",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4701747006",
-   "seen": "2026-12-03",
+   "seen": "2026-12-05",
    "tr": {
     "en": {
      "title": "Shift Coordinator, data collection",
@@ -20697,7 +20697,7 @@
    "kind": "technikus",
    "pay": "35–50 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4683847006",
-   "seen": "2026-12-03",
+   "seen": "2026-12-05",
    "tr": {
     "en": {
      "title": "Field Service Technician",
@@ -20743,7 +20743,7 @@
    "kind": "technikus",
    "pay": "30–55 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4722786006",
-   "seen": "2026-12-03",
+   "seen": "2026-12-05",
    "tr": {
     "en": {
      "title": "Mobile Service Technician",
@@ -20789,7 +20789,7 @@
    "kind": "technikus",
    "pay": "40–65 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4553552006",
-   "seen": "2026-12-03",
+   "seen": "2026-12-05",
    "tr": {
     "en": {
      "title": "Manufacturing Equipment Technician",
@@ -20835,7 +20835,7 @@
    "kind": "technikus",
    "pay": "40–65 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4719958006",
-   "seen": "2026-12-03",
+   "seen": "2026-12-05",
    "tr": {
     "en": {
      "title": "Commercial Technician (Night Shift)",
@@ -20881,7 +20881,7 @@
    "kind": "operator",
    "pay": "32 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4369739006",
-   "seen": "2026-12-03",
+   "seen": "2026-12-05",
    "tr": {
     "en": {
      "title": "Humanoid Robot Pilot",
@@ -20927,7 +20927,7 @@
    "kind": "operator",
    "pay": "26–30 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4698238006",
-   "seen": "2026-12-03",
+   "seen": "2026-12-05",
    "tr": {
     "en": {
      "title": "Robot Operator, customer site",
@@ -20973,7 +20973,7 @@
    "kind": "operator",
    "pay": "26–30 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4674402006",
-   "seen": "2026-12-03",
+   "seen": "2026-12-05",
    "tr": {
     "en": {
      "title": "Robot Operator, customer site",
@@ -21019,7 +21019,7 @@
    "kind": "operator",
    "pay": "30 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4665205006",
-   "seen": "2026-12-03",
+   "seen": "2026-12-05",
    "tr": {
     "en": {
      "title": "Robot Operator, Commercial Launch Team",
@@ -21479,7 +21479,7 @@
    "workplace": "onsite",
    "kind": "technikus",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4726034006",
-   "seen": "2026-12-03",
+   "seen": "2026-12-05",
    "pay": "35–65 USD/h",
    "tr": {
     "en": {
@@ -21966,6 +21966,281 @@
      "title": "机器人机器学习工程师",
      "summary": "开发并部署基于学习的机器人控制；需3年以上机器人机器学习经验，掌握PyTorch、JAX或TensorFlow。",
      "place": "美国佛州彭萨科拉或得州休斯敦"
+    }
+   }
+  },
+  {
+   "id": "j_figure_oper_night",
+   "actor": "figure",
+   "company": "Figure AI",
+   "title": "Humanoid robotkezelő (éjszakai műszak)",
+   "summary": "Humanoid robotok üzemeltetése és hibakeresése éjszakai műszakban; robotos vagy mechanikai hibakeresési tapasztalat, 8+ óra állómunka és kb. 23 kg emelése kell.",
+   "place": "San Jose, CA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "operator",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4644962006",
+   "seen": "2026-12-05",
+   "pay": "30 USD/h",
+   "tr": {
+    "en": {
+     "title": "Humanoid Robot Operator (Night Shift)",
+     "summary": "Run and troubleshoot humanoid robots on the night shift; needs robot or mechanical troubleshooting experience, standing 8+ hours and lifting up to 50 lbs.",
+     "place": "San Jose, CA, USA"
+    },
+    "es": {
+     "title": "Operador de robot humanoide (turno nocturno)",
+     "summary": "Operar robots humanoides y resolver fallas en el turno de noche; se requiere experiencia con robots o sistemas mecánicos, estar de pie más de 8 horas y levantar hasta 23 kg.",
+     "place": "San José, CA, EE. UU."
+    },
+    "de": {
+     "title": "Bediener humanoider Roboter (Nachtschicht)",
+     "summary": "Humanoide Roboter in der Nachtschicht betreiben und Fehler beheben; nötig sind Erfahrung mit Robotern oder Mechanik, 8+ Stunden Stehen und Heben bis 23 kg.",
+     "place": "San Jose, CA, USA"
+    },
+    "fr": {
+     "title": "Opérateur de robot humanoïde (nuit)",
+     "summary": "Faire fonctionner et dépanner des robots humanoïdes de nuit ; expérience en robotique ou mécanique, station debout 8 h et plus, port jusqu’à 23 kg.",
+     "place": "San Jose, CA, États-Unis"
+    },
+    "pt": {
+     "title": "Operador de robô humanoide (turno da noite)",
+     "summary": "Operar robôs humanoides e resolver falhas no turno da noite; exige experiência com robôs ou mecânica, ficar em pé por mais de 8 horas e levantar até 23 kg.",
+     "place": "San Jose, CA, EUA"
+    },
+    "zh": {
+     "title": "人形机器人操作员（夜班）",
+     "summary": "夜班运行人形机器人并排查故障；需有机器人或机械排障经验，可站立8小时以上、搬运约23公斤。",
+     "place": "美国加州圣何塞"
+    }
+   }
+  },
+  {
+   "id": "j_figure_oper_pm",
+   "actor": "figure",
+   "company": "Figure AI",
+   "title": "Humanoid robotkezelő (délutáni műszak)",
+   "summary": "Humanoid robotok kezelése délutáni műszakban; a részletes követelmények a hirdetésben olvashatók.",
+   "place": "San Jose, CA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "operator",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4644956006",
+   "seen": "2026-12-05",
+   "tr": {
+    "en": {
+     "title": "Humanoid Robot Operator (Afternoon Shift)",
+     "summary": "Operate humanoid robots on the afternoon shift; see the posting for detailed requirements.",
+     "place": "San Jose, CA, USA"
+    },
+    "es": {
+     "title": "Operador de robot humanoide (turno vespertino)",
+     "summary": "Operar robots humanoides en el turno de la tarde; los requisitos están en el anuncio.",
+     "place": "San José, CA, EE. UU."
+    },
+    "de": {
+     "title": "Bediener humanoider Roboter (Spätschicht)",
+     "summary": "Humanoide Roboter in der Spätschicht bedienen; Details zu den Anforderungen in der Anzeige.",
+     "place": "San Jose, CA, USA"
+    },
+    "fr": {
+     "title": "Opérateur de robot humanoïde (après-midi)",
+     "summary": "Piloter des robots humanoïdes l’après-midi ; voir l’annonce pour les exigences.",
+     "place": "San Jose, CA, États-Unis"
+    },
+    "pt": {
+     "title": "Operador de robô humanoide (turno da tarde)",
+     "summary": "Operar robôs humanoides no turno da tarde; veja os requisitos no anúncio.",
+     "place": "San Jose, CA, EUA"
+    },
+    "zh": {
+     "title": "人形机器人操作员（中班）",
+     "summary": "在中班操作人形机器人；具体要求见招聘页面。",
+     "place": "美国加州圣何塞"
+    }
+   }
+  },
+  {
+   "id": "j_figure_service_am",
+   "actor": "figure",
+   "company": "Figure AI",
+   "title": "Robotszerviz-technikus (délelőtti műszak)",
+   "summary": "Humanoidok teljes körű diagnosztikája és alkatrészcseréje; 3+ év összetett rendszerekkel és kapcsolási rajzok olvasása kell, diplomát a hirdetés kivonata nem említ.",
+   "place": "Santa Clara, CA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4392728006",
+   "seen": "2026-12-05",
+   "pay": "35–65 USD/h",
+   "tr": {
+    "en": {
+     "title": "Robot Service Technician (Morning Shift)",
+     "summary": "Full diagnostics and part replacement on humanoids; needs 3+ years with complex systems and schematic reading; no degree mentioned in the listing summary.",
+     "place": "Santa Clara, CA, USA"
+    },
+    "es": {
+     "title": "Técnico de servicio de robots (turno matutino)",
+     "summary": "Diagnóstico completo y cambio de piezas en humanoides; se requieren 3+ años con sistemas complejos y lectura de diagramas.",
+     "place": "Santa Clara, CA, EE. UU."
+    },
+    "de": {
+     "title": "Roboter-Servicetechniker (Frühschicht)",
+     "summary": "Komplettdiagnose und Teiletausch an Humanoiden; 3+ Jahre mit komplexen Systemen und Schaltpläne lesen.",
+     "place": "Santa Clara, CA, USA"
+    },
+    "fr": {
+     "title": "Technicien de maintenance robot (matin)",
+     "summary": "Diagnostic complet et remplacement de pièces sur des humanoïdes ; 3 ans et plus sur systèmes complexes, lecture de schémas.",
+     "place": "Santa Clara, CA, États-Unis"
+    },
+    "pt": {
+     "title": "Técnico de serviço de robôs (turno da manhã)",
+     "summary": "Diagnóstico completo e troca de peças em humanoides; exige 3+ anos com sistemas complexos e leitura de esquemas.",
+     "place": "Santa Clara, CA, EUA"
+    },
+    "zh": {
+     "title": "机器人维修技术员（早班）",
+     "summary": "对人形机器人进行全面诊断和部件更换；需3年以上复杂系统经验并能看懂电路与线束图。",
+     "place": "美国加州圣克拉拉"
+    }
+   }
+  },
+  {
+   "id": "j_figure_harness_tech",
+   "actor": "figure",
+   "company": "Figure AI",
+   "title": "Kábelköteg-integrációs technikus",
+   "summary": "Kábelkötegek beépítése a Figure humanoidjaihoz; a részletes követelmények a hirdetésben olvashatók.",
+   "place": "San Jose, CA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4653375006",
+   "seen": "2026-12-05",
+   "tr": {
+    "en": {
+     "title": "Harness Integration Technician",
+     "summary": "Integrate wire harnesses for Figure's humanoids; see the posting for detailed requirements.",
+     "place": "San Jose, CA, USA"
+    },
+    "es": {
+     "title": "Técnico de integración de arneses",
+     "summary": "Integrar arneses de cableado en los humanoides de Figure; requisitos en el anuncio.",
+     "place": "San José, CA, EE. UU."
+    },
+    "de": {
+     "title": "Techniker Kabelbaum-Integration",
+     "summary": "Kabelbäume in Figures Humanoide integrieren; Anforderungen in der Anzeige.",
+     "place": "San Jose, CA, USA"
+    },
+    "fr": {
+     "title": "Technicien d’intégration des faisceaux",
+     "summary": "Intégrer les faisceaux électriques des humanoïdes Figure ; voir l’annonce.",
+     "place": "San Jose, CA, États-Unis"
+    },
+    "pt": {
+     "title": "Técnico de integração de chicotes",
+     "summary": "Integrar chicotes elétricos nos humanoides da Figure; veja o anúncio.",
+     "place": "San Jose, CA, EUA"
+    },
+    "zh": {
+     "title": "线束集成技术员",
+     "summary": "为Figure人形机器人集成线束；具体要求见招聘页面。",
+     "place": "美国加州圣何塞"
+    }
+   }
+  },
+  {
+   "id": "j_tesla_data_oper",
+   "actor": "tesla",
+   "company": "Tesla",
+   "title": "Adatgyűjtő operátor (Optimus)",
+   "summary": "Adatgyűjtés az Optimus betanításához, napi 7+ óra gyaloglással és kb. 14 kg felszereléssel; jó kézügyesség és alap szoftverhasználat kell.",
+   "place": "Palo Alto, CA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "operator",
+   "url": "https://www.tesla.com/careers/search/job/data-collection-operator-optimus-253975",
+   "seen": "2026-12-05",
+   "pay": "25–35 USD/h",
+   "posted": "2026-08-26",
+   "tr": {
+    "en": {
+     "title": "Data Collection Operator, Optimus",
+     "summary": "Collect training data for Optimus, walking 7+ hours a day with up to 30 lbs of gear; needs good dexterity and basic software skills.",
+     "place": "Palo Alto, CA, USA"
+    },
+    "es": {
+     "title": "Operador de recolección de datos (Optimus)",
+     "summary": "Recolectar datos para entrenar a Optimus caminando 7+ horas al día con hasta 14 kg de equipo; buena destreza y manejo básico de software.",
+     "place": "Palo Alto, CA, EE. UU."
+    },
+    "de": {
+     "title": "Datenerfassungs-Operator (Optimus)",
+     "summary": "Trainingsdaten für Optimus sammeln, 7+ Stunden Gehen täglich mit bis zu 14 kg Ausrüstung; Geschick und Software-Grundkenntnisse.",
+     "place": "Palo Alto, CA, USA"
+    },
+    "fr": {
+     "title": "Opérateur de collecte de données (Optimus)",
+     "summary": "Collecter des données d’entraînement pour Optimus en marchant 7 h et plus avec jusqu’à 14 kg ; dextérité et bases logicielles.",
+     "place": "Palo Alto, CA, États-Unis"
+    },
+    "pt": {
+     "title": "Operador de coleta de dados (Optimus)",
+     "summary": "Coletar dados para treinar o Optimus, caminhando 7+ horas por dia com até 14 kg; boa destreza e noções de software.",
+     "place": "Palo Alto, CA, EUA"
+    },
+    "zh": {
+     "title": "数据采集操作员（Optimus）",
+     "summary": "为Optimus采集训练数据，每天步行7小时以上、负重约14公斤；需手眼协调和基本软件操作能力。",
+     "place": "美国加州帕罗奥图"
+    }
+   }
+  },
+  {
+   "id": "j_pal_electronics",
+   "actor": "pal",
+   "company": "PAL Robotics",
+   "title": "Elektronikai mérnök",
+   "summary": "Motorvezérlés, akkumulátoros teljesítményelektronika és firmware a PAL robotplatformjaihoz; mérnöki alapdiploma és 4+ év tapasztalat kell.",
+   "place": "Barcelona, Spanyolország",
+   "country": "es",
+   "workplace": "onsite",
+   "kind": "mernok",
+   "url": "https://jobs.smartrecruiters.com/PalRobotics/744000137809584-electronics-engineer",
+   "seen": "2026-12-05",
+   "pay": "35 000–45 000 EUR/év",
+   "tr": {
+    "en": {
+     "title": "Electronics Engineer",
+     "summary": "BLDC motor control, battery power boards and firmware for PAL's robot platforms; needs a bachelor's degree and 4+ years.",
+     "place": "Barcelona, Spain"
+    },
+    "es": {
+     "title": "Ingeniero electrónico",
+     "summary": "Control de motores BLDC, placas de potencia y firmware para las plataformas de PAL; licenciatura y 4+ años.",
+     "place": "Barcelona, España"
+    },
+    "de": {
+     "title": "Elektronikingenieur",
+     "summary": "BLDC-Motorsteuerung, Leistungsplatinen und Firmware für PALs Roboterplattformen; Bachelor und 4+ Jahre.",
+     "place": "Barcelona, Spanien"
+    },
+    "fr": {
+     "title": "Ingénieur électronique",
+     "summary": "Commande de moteurs BLDC, cartes de puissance et firmware pour les robots PAL ; licence et 4 ans et plus.",
+     "place": "Barcelone, Espagne"
+    },
+    "pt": {
+     "title": "Engenheiro eletrônico",
+     "summary": "Controle de motores BLDC, placas de potência e firmware para as plataformas da PAL; graduação e 4+ anos.",
+     "place": "Barcelona, Espanha"
+    },
+    "zh": {
+     "title": "电子工程师",
+     "summary": "负责PAL机器人平台的无刷电机控制、电池电源板和固件；需本科学历及4年以上经验。",
+     "place": "西班牙巴塞罗那"
     }
    }
   }

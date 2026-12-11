@@ -20226,52 +20226,6 @@
    "country": "us"
   },
   {
-   "id": "j_agility_service",
-   "actor": "agility",
-   "company": "Agility Robotics",
-   "kind": "technikus",
-   "pay": "",
-   "place": "Salem, OR, USA",
-   "seen": "2026-12-02",
-   "summary": "A Digit robotok hibakeresése, javítása és felújítása, a megelőző karbantartás tervezése az ügyfél-SLA-k szerint.",
-   "title": "Szerviztechnikus a RoboFab gyárban",
-   "tr": {
-    "de": {
-     "place": "Salem, OR, USA",
-     "summary": "Fehlersuche, Reparatur und Aufarbeitung von Digit-Robotern sowie Planung der vorbeugenden Wartung nach Kunden-SLAs.",
-     "title": "Servicetechniker in der RoboFab-Fabrik"
-    },
-    "en": {
-     "place": "Salem, OR, USA",
-     "summary": "Troubleshooting, repairing and refurbishing Digit robots and planning preventive maintenance against customer SLAs.",
-     "title": "Service Technician at the RoboFab factory"
-    },
-    "es": {
-     "place": "Salem, OR, EE. UU.",
-     "summary": "Diagnóstico, reparación y reacondicionamiento de robots Digit y planeación del mantenimiento preventivo según los SLA.",
-     "title": "Técnico de servicio en la fábrica RoboFab"
-    },
-    "fr": {
-     "place": "Salem, OR, États-Unis",
-     "summary": "Diagnostic, réparation et remise à neuf des robots Digit, et planification de la maintenance préventive selon les SLA.",
-     "title": "Technicien de service à l’usine RoboFab"
-    },
-    "pt": {
-     "place": "Salem, OR, EUA",
-     "summary": "Diagnóstico, reparo e recondicionamento de robôs Digit e planejamento da manutenção preventiva conforme os SLAs.",
-     "title": "Técnico de serviço na fábrica RoboFab"
-    },
-    "zh": {
-     "place": "美国俄勒冈州塞勒姆",
-     "summary": "负责Digit机器人的故障排查、维修和翻新，并按客户服务协议规划预防性维护。",
-     "title": "RoboFab工厂维修技术员"
-    }
-   },
-   "url": "https://www.agilityrobotics.com/careers",
-   "workplace": "onsite",
-   "country": "us"
-  },
-  {
    "id": "j_figure_oper",
    "actor": "figure",
    "company": "Figure AI",
@@ -20318,105 +20272,13 @@
    "country": "us"
   },
   {
-   "id": "j_figure_tech",
-   "actor": "figure",
-   "company": "Figure AI",
-   "kind": "technikus",
-   "pay": "",
-   "place": "San Jose, CA, USA",
-   "seen": "2026-12-02",
-   "summary": "A humanoid flotta rendszeres karbantartása, ellenőrzése és javítása, a robotok előkészítése a telepítésre.",
-   "title": "Junior robotszerviz-technikus",
-   "tr": {
-    "de": {
-     "place": "San Jose, CA, USA",
-     "summary": "Wartung, Inspektion und Reparatur der Humanoiden-Flotte sowie Vorbereitung der Roboter für den Einsatz.",
-     "title": "Junior-Roboter-Servicetechniker"
-    },
-    "en": {
-     "place": "San Jose, CA, USA",
-     "summary": "Routine maintenance, inspection and repair of the humanoid fleet, and prepping robots for deployment.",
-     "title": "Jr Robot Service Technician"
-    },
-    "es": {
-     "place": "San José, CA, EE. UU.",
-     "summary": "Mantenimiento, inspección y reparación de la flota de humanoides, y preparación de los robots para su despliegue.",
-     "title": "Técnico junior de servicio de robots"
-    },
-    "fr": {
-     "place": "San José, CA, États-Unis",
-     "summary": "Maintenance, inspection et réparation de la flotte d’humanoïdes, et préparation des robots au déploiement.",
-     "title": "Technicien junior de maintenance robot"
-    },
-    "pt": {
-     "place": "San José, CA, EUA",
-     "summary": "Manutenção, inspeção e reparo da frota de humanoides e preparação dos robôs para implantação.",
-     "title": "Técnico júnior de serviço de robôs"
-    },
-    "zh": {
-     "place": "美国加州圣何塞",
-     "summary": "负责人形机器人机队的日常维护、检查和维修，并为部署做准备。",
-     "title": "初级机器人维修技术员"
-    }
-   },
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4698535006",
-   "workplace": "onsite",
-   "country": "us"
-  },
-  {
-   "id": "j_humanoid_uk",
-   "actor": "humanoid",
-   "company": "Humanoid",
-   "kind": "technikus",
-   "pay": "",
-   "place": "London, UK",
-   "seen": "2026-12-02",
-   "summary": "Humanoid robotok építése alkatrészszinttől a kész robotig; elektromechanikai szerelési tapasztalat kell.",
-   "title": "Robottechnikus (mechatronika)",
-   "tr": {
-    "de": {
-     "place": "London, Vereinigtes Königreich",
-     "summary": "Humanoide vom Bauteil bis zum fertigen Roboter bauen; Erfahrung in elektromechanischer Montage erforderlich.",
-     "title": "Robotiktechniker (Mechatronik)"
-    },
-    "en": {
-     "place": "London, UK",
-     "summary": "Building humanoid robots from component level to the finished robot; electromechanical assembly experience required.",
-     "title": "Robotics Technician (Mechatronics)"
-    },
-    "es": {
-     "place": "Londres, Reino Unido",
-     "summary": "Construir humanoides desde los componentes hasta el robot terminado; se requiere experiencia en ensamble electromecánico.",
-     "title": "Técnico en robótica (mecatrónica)"
-    },
-    "fr": {
-     "place": "Londres, Royaume-Uni",
-     "summary": "Construire des humanoïdes du composant au robot fini ; expérience en assemblage électromécanique requise.",
-     "title": "Technicien robotique (mécatronique)"
-    },
-    "pt": {
-     "place": "Londres, Reino Unido",
-     "summary": "Montar humanoides do componente ao robô pronto; exige experiência em montagem eletromecânica.",
-     "title": "Técnico de robótica (mecatrônica)"
-    },
-    "zh": {
-     "place": "英国伦敦",
-     "summary": "从零部件到整机组装人形机器人；需要机电装配经验。",
-     "title": "机器人技术员（机电一体化）"
-    }
-   },
-   "url": "https://www.simplyhired.co.uk/job/cdC1nPEGIdoLrSptaoWijFL6GDyO4MSbJb1BxPC_NSdrRJXn4SxeRg",
-   "workplace": "onsite",
-   "country": "gb"
-  },
-  {
    "id": "j_persona_tech",
    "actor": "",
    "company": "Persona AI",
    "kind": "technikus",
    "pay": "",
    "place": "Houston, TX, USA",
-   "seen": "2026-12-02",
+   "seen": "2026-12-11",
    "summary": "Elektromechanikus rendszerek összeszerelése, tesztelése és finomítása egy ipari humanoid robotnál.",
    "title": "Senior robottechnikus",
    "tr": {
@@ -20452,52 +20314,6 @@
     }
    },
    "url": "https://www.monster.com/job-openings/senior-robotics-technician-houston-tx--cea1246f-41c5-4559-aa6f-9bfb0d53e310",
-   "workplace": "onsite",
-   "country": "us"
-  },
-  {
-   "id": "j_rhoda_tech",
-   "actor": "",
-   "company": "Rhoda AI",
-   "kind": "technikus",
-   "pay": "",
-   "place": "Palo Alto, CA, USA",
-   "seen": "2026-12-02",
-   "summary": "Szerelési és javítási munkautasítások írása, kalibrálás és hibakeresés humanoid robotplatformokon.",
-   "title": "Junior technikus, rendszerintegráció",
-   "tr": {
-    "de": {
-     "place": "Palo Alto, CA, USA",
-     "summary": "Montage- und Reparaturanweisungen schreiben, Kalibrierung und Fehlersuche an Humanoid-Plattformen.",
-     "title": "Junior-Techniker, Systemintegration"
-    },
-    "en": {
-     "place": "Palo Alto, CA, USA",
-     "summary": "Writing assembly and repair procedures, calibration and troubleshooting on humanoid robot platforms.",
-     "title": "Junior Technician, systems integration"
-    },
-    "es": {
-     "place": "Palo Alto, CA, EE. UU.",
-     "summary": "Redactar procedimientos de ensamble y reparación, calibración y diagnóstico en plataformas humanoides.",
-     "title": "Técnico junior, integración de sistemas"
-    },
-    "fr": {
-     "place": "Palo Alto, CA, États-Unis",
-     "summary": "Rédiger des procédures d’assemblage et de réparation, calibration et diagnostic sur des plateformes humanoïdes.",
-     "title": "Technicien junior, intégration système"
-    },
-    "pt": {
-     "place": "Palo Alto, CA, EUA",
-     "summary": "Escrever procedimentos de montagem e reparo, calibração e diagnóstico em plataformas humanoides.",
-     "title": "Técnico júnior, integração de sistemas"
-    },
-    "zh": {
-     "place": "美国加州帕洛阿尔托",
-     "summary": "编写装配和维修规程，在人形机器人平台上进行校准和故障排查。",
-     "title": "初级技术员（系统集成）"
-    }
-   },
-   "url": "https://jobs.preludeventures.com/companies/rhoda-ai-2/jobs/70974074-junior-technician",
    "workplace": "onsite",
    "country": "us"
   },
@@ -20697,7 +20513,7 @@
    "kind": "technikus",
    "pay": "35–50 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4683847006",
-   "seen": "2026-12-05",
+   "seen": "2026-12-11",
    "tr": {
     "en": {
      "title": "Field Service Technician",
@@ -20743,7 +20559,7 @@
    "kind": "technikus",
    "pay": "30–55 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4722786006",
-   "seen": "2026-12-05",
+   "seen": "2026-12-11",
    "tr": {
     "en": {
      "title": "Mobile Service Technician",
@@ -20789,7 +20605,7 @@
    "kind": "technikus",
    "pay": "40–65 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4553552006",
-   "seen": "2026-12-05",
+   "seen": "2026-12-11",
    "tr": {
     "en": {
      "title": "Manufacturing Equipment Technician",
@@ -20881,7 +20697,7 @@
    "kind": "operator",
    "pay": "32 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4369739006",
-   "seen": "2026-12-05",
+   "seen": "2026-12-11",
    "tr": {
     "en": {
      "title": "Humanoid Robot Pilot",
@@ -20927,7 +20743,7 @@
    "kind": "operator",
    "pay": "26–30 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4698238006",
-   "seen": "2026-12-05",
+   "seen": "2026-12-11",
    "tr": {
     "en": {
      "title": "Robot Operator, customer site",
@@ -20973,7 +20789,7 @@
    "kind": "operator",
    "pay": "26–30 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4674402006",
-   "seen": "2026-12-05",
+   "seen": "2026-12-11",
    "tr": {
     "en": {
      "title": "Robot Operator, customer site",
@@ -21019,7 +20835,7 @@
    "kind": "operator",
    "pay": "30 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4665205006",
-   "seen": "2026-12-05",
+   "seen": "2026-12-11",
    "tr": {
     "en": {
      "title": "Robot Operator, Commercial Launch Team",
@@ -21249,7 +21065,7 @@
    "kind": "mernok",
    "pay": "",
    "url": "https://job-boards.greenhouse.io/apptronik/jobs/5740667004",
-   "seen": "2026-12-03",
+   "seen": "2026-12-11",
    "tr": {
     "en": {
      "title": "Field Service Engineer",
@@ -21660,7 +21476,7 @@
    "workplace": "onsite",
    "kind": "technikus",
    "url": "https://www.physicalai.jobs/humanoid/robotics-engineering-technician",
-   "seen": "2026-12-03",
+   "seen": "2026-12-11",
    "posted": "2026-11-09",
    "tr": {
     "en": {
@@ -21706,7 +21522,7 @@
    "workplace": "onsite",
    "kind": "technikus",
    "url": "https://jobs.ashbyhq.com/humanoid/01385350-d4ef-404f-94c1-a2b593f67b97",
-   "seen": "2026-12-03",
+   "seen": "2026-12-11",
    "tr": {
     "en": {
      "title": "Senior In-House Repair Technician",
@@ -21751,7 +21567,7 @@
    "workplace": "onsite",
    "kind": "technikus",
    "url": "https://www.physicalai.jobs/humanoid/field-operations-team-lead-shift-supervisor",
-   "seen": "2026-12-03",
+   "seen": "2026-12-11",
    "posted": "2026-09-22",
    "tr": {
     "en": {
@@ -21797,7 +21613,7 @@
    "workplace": "onsite",
    "kind": "operator",
    "url": "https://www.physicalai.jobs/humanoid/field-operations-associate",
-   "seen": "2026-12-03",
+   "seen": "2026-12-11",
    "posted": "2026-11-15",
    "tr": {
     "en": {
@@ -22241,6 +22057,370 @@
      "title": "电子工程师",
      "summary": "负责PAL机器人平台的无刷电机控制、电池电源板和固件；需本科学历及4年以上经验。",
      "place": "西班牙巴塞罗那"
+    }
+   }
+  },
+  {
+   "id": "j_figure_lathrop_service",
+   "actor": "figure",
+   "company": "Figure AI",
+   "title": "Szerviztechnikus, kereskedelmi üzem (Lathrop)",
+   "summary": "Humanoid robotok és a telephelyi infrastruktúra karbantartása, hibakeresése az ügyfélnél; legalább 3 év összetett rendszerekkel szerzett gyakorlat kell, diploma nem.",
+   "place": "Lathrop, CA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "pay": "35–55 USD/h",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4735602006",
+   "seen": "2026-12-11",
+   "tr": {
+    "en": {
+     "title": "Service Technician, Commercial Operations (Lathrop)",
+     "summary": "Maintaining and troubleshooting humanoid robots and site infrastructure at customer locations; needs 3+ years with complex systems, no degree required.",
+     "place": "Lathrop, CA, USA"
+    },
+    "es": {
+     "title": "Técnico de servicio, operaciones comerciales (Lathrop)",
+     "summary": "Mantener y diagnosticar robots humanoides e infraestructura en sitios de clientes; se piden 3+ años con sistemas complejos, sin título universitario.",
+     "place": "Lathrop, CA, EE. UU."
+    },
+    "de": {
+     "title": "Servicetechniker, kommerzieller Betrieb (Lathrop)",
+     "summary": "Wartung und Fehlersuche an humanoiden Robotern und Standortinfrastruktur beim Kunden; 3+ Jahre Erfahrung mit komplexen Systemen, kein Studium nötig.",
+     "place": "Lathrop, CA, USA"
+    },
+    "fr": {
+     "title": "Technicien de maintenance, opérations commerciales (Lathrop)",
+     "summary": "Entretien et dépannage de robots humanoïdes et de l’infrastructure sur sites clients ; 3 ans d’expérience sur systèmes complexes, sans diplôme exigé.",
+     "place": "Lathrop, CA, États-Unis"
+    },
+    "pt": {
+     "title": "Técnico de serviço, operações comerciais (Lathrop)",
+     "summary": "Manutenção e diagnóstico de robôs humanoides e da infraestrutura nos clientes; exige 3+ anos com sistemas complexos, sem diploma.",
+     "place": "Lathrop, CA, EUA"
+    },
+    "zh": {
+     "title": "服务技术员，商业运营（Lathrop）",
+     "summary": "在客户现场维护和排查人形机器人及场地设施故障；需3年以上复杂系统经验，无学历要求。",
+     "place": "美国加州 Lathrop"
+    }
+   }
+  },
+  {
+   "id": "j_figure_pilot_qa",
+   "actor": "figure",
+   "company": "Figure AI",
+   "title": "Adatgyűjtési minőségellenőr (pilóta-támogató csapat)",
+   "summary": "A robotpilóták adatgyűjtő munkameneteit ellenőrzi a minőségi előírások szerint és jelentést ír róluk; precizitás és jó kommunikáció kell, diploma nem.",
+   "place": "San Jose, CA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "operator",
+   "pay": "32–34 USD/h",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4729425006",
+   "seen": "2026-12-11",
+   "tr": {
+    "en": {
+     "title": "Data Collection Quality Support, Pilot Support Team",
+     "summary": "Reviews robot pilots’ data collection sessions against quality standards and writes reports; needs attention to detail and good communication, no degree.",
+     "place": "San Jose, CA, USA"
+    },
+    "es": {
+     "title": "Soporte de calidad en recolección de datos (equipo de pilotos)",
+     "summary": "Revisa las sesiones de recolección de datos de los pilotos de robots y redacta reportes; se pide precisión y buena comunicación, sin título.",
+     "place": "San José, CA, EE. UU."
+    },
+    "de": {
+     "title": "Qualitätssupport Datenerfassung (Pilot-Support-Team)",
+     "summary": "Prüft die Datenerfassungssitzungen der Roboterpiloten nach Qualitätsstandards und schreibt Berichte; Sorgfalt und Kommunikation zählen, kein Abschluss nötig.",
+     "place": "San Jose, CA, USA"
+    },
+    "fr": {
+     "title": "Support qualité collecte de données (équipe pilotes)",
+     "summary": "Contrôle les sessions de collecte des pilotes de robots selon les standards qualité et rédige des rapports ; rigueur et communication, sans diplôme requis.",
+     "place": "San José, CA, États-Unis"
+    },
+    "pt": {
+     "title": "Suporte de qualidade em coleta de dados (equipe de pilotos)",
+     "summary": "Revisa as sessões de coleta de dados dos pilotos de robôs e escreve relatórios; exige atenção a detalhes e boa comunicação, sem diploma.",
+     "place": "San José, CA, EUA"
+    },
+    "zh": {
+     "title": "数据采集质量支持（遥操作员支持团队）",
+     "summary": "按质量标准审核机器人操作员的数据采集过程并撰写评估报告；要求细致、沟通良好，无学历要求。",
+     "place": "美国加州圣何塞"
+    }
+   }
+  },
+  {
+   "id": "j_humanoid_ai_data",
+   "actor": "humanoid",
+   "company": "Humanoid",
+   "title": "AI-adatgyűjtő",
+   "summary": "Tanítóadatok gyűjtése a Humanoid robotjainak mesterséges intelligenciájához a londoni laborban; gyakorlatias, pontos munkavégzés kell.",
+   "place": "London, Egyesült Királyság",
+   "country": "gb",
+   "workplace": "onsite",
+   "kind": "operator",
+   "url": "https://jobs.ashbyhq.com/humanoid/5570dc3e-63cd-44f4-8ff2-b6979c25e868",
+   "seen": "2026-12-11",
+   "tr": {
+    "en": {
+     "title": "AI Data Collector",
+     "summary": "Collecting training data for Humanoid’s robot AI in the London lab; suits practical, precise people.",
+     "place": "London, UK"
+    },
+    "es": {
+     "title": "Recolector de datos para IA",
+     "summary": "Recolectar datos de entrenamiento para la IA de los robots de Humanoid en el laboratorio de Londres; ideal para personas prácticas y precisas.",
+     "place": "Londres, Reino Unido"
+    },
+    "de": {
+     "title": "KI-Datensammler/in",
+     "summary": "Sammeln von Trainingsdaten für die Roboter-KI von Humanoid im Londoner Labor; passend für praktisch und genau arbeitende Menschen.",
+     "place": "London, Vereinigtes Königreich"
+    },
+    "fr": {
+     "title": "Collecteur de données IA",
+     "summary": "Collecter des données d’entraînement pour l’IA des robots de Humanoid au laboratoire de Londres ; pour profils pratiques et rigoureux.",
+     "place": "Londres, Royaume-Uni"
+    },
+    "pt": {
+     "title": "Coletor de dados para IA",
+     "summary": "Coletar dados de treinamento para a IA dos robôs da Humanoid no laboratório de Londres; ideal para quem é prático e preciso.",
+     "place": "Londres, Reino Unido"
+    },
+    "zh": {
+     "title": "AI 数据采集员",
+     "summary": "在伦敦实验室为 Humanoid 机器人的人工智能采集训练数据；适合动手能力强、细致的人。",
+     "place": "英国伦敦"
+    }
+   }
+  },
+  {
+   "id": "j_humanoid_boston_repair",
+   "actor": "humanoid",
+   "company": "Humanoid",
+   "title": "Senior házon belüli javítótechnikus (Boston)",
+   "summary": "A Humanoid robotjainak műhelyi javítása és hibadiagnosztikája az új bostoni telephelyen; elektromechanikai javítási tapasztalat kell.",
+   "place": "Boston, MA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "url": "https://jobs.ashbyhq.com/humanoid/dbc3de86-a168-43b2-8311-5951142455df",
+   "seen": "2026-12-11",
+   "tr": {
+    "en": {
+     "title": "Senior In-House Repair Technician (Boston)",
+     "summary": "Workshop repair and fault diagnosis of Humanoid’s robots at the new Boston site; electromechanical repair experience needed.",
+     "place": "Boston, MA, USA"
+    },
+    "es": {
+     "title": "Técnico sénior de reparación interna (Boston)",
+     "summary": "Reparación en taller y diagnóstico de fallas de los robots de Humanoid en la nueva sede de Boston; se requiere experiencia electromecánica.",
+     "place": "Boston, MA, EE. UU."
+    },
+    "de": {
+     "title": "Senior-Reparaturtechniker/in intern (Boston)",
+     "summary": "Werkstattreparatur und Fehlerdiagnose der Humanoid-Roboter am neuen Standort Boston; Erfahrung in elektromechanischer Reparatur nötig.",
+     "place": "Boston, MA, USA"
+    },
+    "fr": {
+     "title": "Technicien senior de réparation interne (Boston)",
+     "summary": "Réparation en atelier et diagnostic des robots Humanoid sur le nouveau site de Boston ; expérience en réparation électromécanique requise.",
+     "place": "Boston, MA, États-Unis"
+    },
+    "pt": {
+     "title": "Técnico sênior de reparo interno (Boston)",
+     "summary": "Reparo em oficina e diagnóstico de falhas dos robôs da Humanoid na nova unidade de Boston; exige experiência eletromecânica.",
+     "place": "Boston, MA, EUA"
+    },
+    "zh": {
+     "title": "高级内部维修技术员（波士顿）",
+     "summary": "在新的波士顿基地对 Humanoid 机器人进行车间维修和故障诊断；需要机电维修经验。",
+     "place": "美国马萨诸塞州波士顿"
+    }
+   }
+  },
+  {
+   "id": "j_humanoid_remote_support",
+   "actor": "humanoid",
+   "company": "Humanoid",
+   "title": "Mechatronikai távtámogató mérnök",
+   "summary": "Ügyfeleknél működő humanoid robotok hibáinak távoli diagnosztizálása és a helyszíni technikusok irányítása Londonból; mechatronikai háttér kell.",
+   "place": "London, Egyesült Királyság",
+   "country": "gb",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "url": "https://jobs.ashbyhq.com/humanoid/4b498bba-e364-428e-8849-8a3db341a42b",
+   "seen": "2026-12-11",
+   "tr": {
+    "en": {
+     "title": "Mechatronics Remote Support Engineer",
+     "summary": "Remotely diagnosing faults on humanoid robots deployed at customers and guiding on-site technicians from London; mechatronics background needed.",
+     "place": "London, UK"
+    },
+    "es": {
+     "title": "Ingeniero de soporte remoto en mecatrónica",
+     "summary": "Diagnosticar a distancia fallas de robots humanoides en clientes y guiar a técnicos en sitio desde Londres; se requiere formación en mecatrónica.",
+     "place": "Londres, Reino Unido"
+    },
+    "de": {
+     "title": "Mechatronik-Remote-Support-Ingenieur/in",
+     "summary": "Fernfehlerdiagnose an beim Kunden eingesetzten humanoiden Robotern und Anleitung der Techniker vor Ort von London aus; Mechatronik-Hintergrund nötig.",
+     "place": "London, Vereinigtes Königreich"
+    },
+    "fr": {
+     "title": "Ingénieur support à distance en mécatronique",
+     "summary": "Diagnostiquer à distance les pannes des robots humanoïdes déployés chez les clients et guider les techniciens sur site depuis Londres ; profil mécatronique.",
+     "place": "Londres, Royaume-Uni"
+    },
+    "pt": {
+     "title": "Engenheiro de suporte remoto em mecatrônica",
+     "summary": "Diagnosticar remotamente falhas de robôs humanoides em clientes e orientar técnicos em campo a partir de Londres; exige formação em mecatrônica.",
+     "place": "Londres, Reino Unido"
+    },
+    "zh": {
+     "title": "机电远程支持工程师",
+     "summary": "在伦敦远程诊断部署在客户处的人形机器人故障并指导现场技术员；需要机电一体化背景。",
+     "place": "英国伦敦"
+    }
+   }
+  },
+  {
+   "id": "j_bd_atlas_fleet_tech",
+   "actor": "bd",
+   "company": "Boston Dynamics",
+   "title": "Flottaüzemeltető robottechnikus, Atlas („robot wrangler”)",
+   "summary": "Az Atlas humanoidok napi állapotellenőrzése, töltése, tisztítása és előkészítése, a hibák naplózása; 1–4 év műszaki vagy laborgyakorlat, technikusi végzettség vagy azzal egyenértékű tapasztalat.",
+   "place": "Waltham, MA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "pay": "37–47 USD/h",
+   "url": "https://www.tealhq.com/job/fleet-operations-robot-technician_7ea1adcee494b0c74b175b1dda4f407fd1a23",
+   "seen": "2026-12-11",
+   "tr": {
+    "en": {
+     "title": "Fleet Operations Robot Technician, Atlas III (“Robot Wrangler”)",
+     "summary": "Daily health checks, charging, cleaning and staging of Atlas humanoids, logging issues; 1–4 years of technical or lab work, associate degree or equivalent hands-on experience.",
+     "place": "Waltham, MA, USA"
+    },
+    "es": {
+     "title": "Técnico de robots en operaciones de flota, Atlas III",
+     "summary": "Revisiones diarias, carga, limpieza y preparación de los humanoides Atlas, registrando fallas; 1–4 años en soporte técnico o de laboratorio, título técnico o experiencia equivalente.",
+     "place": "Waltham, MA, EE. UU."
+    },
+    "de": {
+     "title": "Robotertechniker/in Flottenbetrieb, Atlas III",
+     "summary": "Tägliche Zustandschecks, Laden, Reinigen und Bereitstellen der Atlas-Humanoiden, Fehler protokollieren; 1–4 Jahre Technik- oder Laborerfahrung, Techniker-Abschluss oder gleichwertige Praxis.",
+     "place": "Waltham, MA, USA"
+    },
+    "fr": {
+     "title": "Technicien robot opérations de flotte, Atlas III",
+     "summary": "Contrôles quotidiens, recharge, nettoyage et préparation des humanoïdes Atlas, suivi des incidents ; 1 à 4 ans en support technique ou labo, diplôme technique ou expérience équivalente.",
+     "place": "Waltham, MA, États-Unis"
+    },
+    "pt": {
+     "title": "Técnico de robôs em operações de frota, Atlas III",
+     "summary": "Checagens diárias, carga, limpeza e preparação dos humanoides Atlas, registrando falhas; 1–4 anos em suporte técnico ou laboratório, curso técnico ou experiência equivalente.",
+     "place": "Waltham, MA, EUA"
+    },
+    "zh": {
+     "title": "车队运营机器人技术员（Atlas III）",
+     "summary": "负责 Atlas 人形机器人的日常检查、充电、清洁和准备，并记录问题；需1–4年技术或实验室工作经验，大专学历或同等实践经验。",
+     "place": "美国马萨诸塞州沃尔瑟姆"
+    }
+   }
+  },
+  {
+   "id": "j_engineeredarts_support",
+   "actor": "engineeredarts",
+   "company": "Engineered Arts",
+   "title": "Humanoid robot ügyfélszerviz-mérnök",
+   "summary": "Az Ameca és Mesmer robotok telepítése, ügyfeleknek szóló betanítás és hibakeresés, valamint a házon belüli robotflotta karbantartása; elektronikai alapok, jogosítvány és gyakori utazás.",
+   "place": "Falmouth, Egyesült Királyság",
+   "country": "gb",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "pay": "60 000 GBP/év",
+   "url": "https://www.wearedevelopers.com/en/jobs/ext/5237928/humanoid-robotics-support-engineer",
+   "seen": "2026-12-11",
+   "tr": {
+    "en": {
+     "title": "Humanoid Robotics Support Engineer",
+     "summary": "Installing Ameca and Mesmer robots, training customers and diagnosing faults, plus maintaining the in-house fleet; basic electronics, driving licence and frequent travel.",
+     "place": "Falmouth, UK"
+    },
+    "es": {
+     "title": "Ingeniero de soporte de robots humanoides",
+     "summary": "Instalar los robots Ameca y Mesmer, capacitar a clientes y diagnosticar fallas, además de mantener la flota interna; electrónica básica, licencia de manejo y viajes frecuentes.",
+     "place": "Falmouth, Reino Unido"
+    },
+    "de": {
+     "title": "Support-Ingenieur/in Humanoide Robotik",
+     "summary": "Installation der Roboter Ameca und Mesmer, Kundenschulung und Fehlersuche sowie Wartung der eigenen Flotte; Elektronik-Grundlagen, Führerschein, viele Reisen.",
+     "place": "Falmouth, Vereinigtes Königreich"
+    },
+    "fr": {
+     "title": "Ingénieur support robotique humanoïde",
+     "summary": "Installer les robots Ameca et Mesmer, former les clients et diagnostiquer les pannes, entretenir la flotte interne ; bases en électronique, permis et déplacements fréquents.",
+     "place": "Falmouth, Royaume-Uni"
+    },
+    "pt": {
+     "title": "Engenheiro de suporte em robótica humanoide",
+     "summary": "Instalar os robôs Ameca e Mesmer, treinar clientes e diagnosticar falhas, além de manter a frota interna; eletrônica básica, CNH e viagens frequentes.",
+     "place": "Falmouth, Reino Unido"
+    },
+    "zh": {
+     "title": "人形机器人支持工程师",
+     "summary": "负责 Ameca 和 Mesmer 机器人的安装、客户培训和故障诊断，并维护公司内部机器人；需具备基础电子知识、驾照，经常出差。",
+     "place": "英国法尔茅斯"
+    }
+   }
+  },
+  {
+   "id": "j_sanctuary_field_tech",
+   "actor": "sanctuary",
+   "company": "Sanctuary AI",
+   "title": "Helyszíni szerviztechnikus, robotika",
+   "summary": "Éles üzemben dolgozó humanoid robotok felügyelete, rutinszerű gépészeti és villamos szervizelése, hibakeresés a mérnökökkel; mechatronikai végzettség vagy egyenértékű tapasztalat, utazás.",
+   "place": "Vancouver, BC, Kanada",
+   "country": "ca",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "url": "https://jobs.lever.co/sanctuary/0f4ae70d-574e-4ebb-87e8-13170a2edcc2",
+   "seen": "2026-12-11",
+   "tr": {
+    "en": {
+     "title": "Field Service Technician – Robotics",
+     "summary": "Monitoring humanoid robots in production, routine mechanical and electrical servicing and troubleshooting with engineers; mechatronics-type degree or equivalent experience, travel.",
+     "place": "Vancouver, BC, Canada"
+    },
+    "es": {
+     "title": "Técnico de servicio en campo, robótica",
+     "summary": "Supervisar robots humanoides en producción, darles servicio mecánico y eléctrico de rutina y diagnosticar fallas con ingeniería; carrera afín o experiencia equivalente, viajes.",
+     "place": "Vancouver, BC, Canadá"
+    },
+    "de": {
+     "title": "Außendienst-Servicetechniker/in Robotik",
+     "summary": "Überwachung humanoider Roboter im Produktivbetrieb, routinemäßige mechanische und elektrische Wartung, Fehlersuche mit Ingenieuren; Mechatronik-Abschluss oder gleichwertige Erfahrung, Reisen.",
+     "place": "Vancouver, BC, Kanada"
+    },
+    "fr": {
+     "title": "Technicien de maintenance terrain, robotique",
+     "summary": "Surveiller les robots humanoïdes en production, assurer l’entretien mécanique et électrique courant et diagnostiquer avec les ingénieurs ; formation en mécatronique ou expérience équivalente, déplacements.",
+     "place": "Vancouver, C.-B., Canada"
+    },
+    "pt": {
+     "title": "Técnico de serviço de campo, robótica",
+     "summary": "Monitorar robôs humanoides em produção, fazer manutenção mecânica e elétrica de rotina e diagnosticar falhas com engenheiros; formação em mecatrônica ou experiência equivalente, viagens.",
+     "place": "Vancouver, BC, Canadá"
+    },
+    "zh": {
+     "title": "现场服务技术员（机器人）",
+     "summary": "监控生产中的人形机器人，进行日常机械和电气维护，并与工程师一起排查故障；需机电相关学历或同等经验，需出差。",
+     "place": "加拿大不列颠哥伦比亚省温哥华"
     }
    }
   }

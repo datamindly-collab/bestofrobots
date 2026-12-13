@@ -20184,9 +20184,8 @@
    "actor": "onex",
    "company": "1X Technologies",
    "kind": "technikus",
-   "pay": "25–43 USD/h",
    "place": "San Carlos, CA, USA",
-   "seen": "2026-12-03",
+   "seen": "2026-12-13",
    "summary": "A NEO háztartási humanoidok karbantartása és javítása a szervizközpontban; repülőgép-karbantartói vagy elektromechanikai háttér is jó belépő.",
    "title": "Robotszerviz-technikus (minden szinten)",
    "tr": {
@@ -20221,7 +20220,7 @@
      "title": "机器人维修技术员（各级别）"
     }
    },
-   "url": "https://www.1x.tech/open-positions/service-technician-2-5",
+   "url": "https://jobs.ashbyhq.com/1x/aea0150b-5690-422a-b43a-773c706305ff",
    "workplace": "onsite",
    "country": "us"
   },
@@ -20874,43 +20873,43 @@
    "actor": "onex",
    "company": "1X Technologies",
    "title": "Adatgyűjtő operátor (délutáni műszak)",
-   "summary": "Adatgyűjtés a NEO humanoidhoz a flottaüzemeltetési csapatban; a követelmények a hirdetésben olvashatók.",
+   "summary": "Adatgyűjtés VR-eszközökkel, szigorú eljárásrend szerint; diplomát nem említ, de hosszú állás, 23 kg emelése és 165–183 cm testmagasság kell.",
    "place": "San Carlos, CA, USA",
    "country": "us",
    "workplace": "onsite",
    "kind": "operator",
-   "pay": "",
+   "pay": "28–36 USD/h",
    "url": "https://jobs.ashbyhq.com/1x/84efa580-016a-431c-aaa3-1a744bdef6d7",
-   "seen": "2026-12-02",
+   "seen": "2026-12-13",
    "tr": {
     "en": {
      "title": "Operator, Data Collection (Swing Shift)",
-     "summary": "Data collection for the NEO humanoid in the fleet operations team; see the posting for requirements.",
+     "summary": "Collect data with VR gear following strict procedures; no degree mentioned, but long standing, lifting 50 lbs and height 5'5\"–6'0\" required.",
      "place": "San Carlos, CA, USA"
     },
     "es": {
      "title": "Operador de captura de datos (turno vespertino)",
-     "summary": "Captura de datos para el humanoide NEO en el equipo de flota; requisitos en el anuncio.",
+     "summary": "Recopilar datos con equipo de RV siguiendo procedimientos; no menciona título, pero exige estar de pie, cargar 23 kg y medir 1.65–1.83 m.",
      "place": "San Carlos, CA, EE. UU."
     },
     "de": {
      "title": "Operator Datenerfassung (Spätschicht)",
-     "summary": "Datenerfassung für den Humanoiden NEO im Flottenbetrieb; Anforderungen siehe Anzeige.",
+     "summary": "Datenerfassung mit VR-Ausrüstung nach festen Abläufen; kein Abschluss genannt, aber langes Stehen, 23 kg Heben und 165–183 cm Körpergröße.",
      "place": "San Carlos, CA, USA"
     },
     "fr": {
      "title": "Opérateur collecte de données (après-midi)",
-     "summary": "Collecte de données pour l’humanoïde NEO au sein de l’équipe flotte ; prérequis dans l’annonce.",
+     "summary": "Collecter des données avec équipement VR selon des procédures ; aucun diplôme mentionné, mais station debout, port de 23 kg et taille 1,65–1,83 m.",
      "place": "San Carlos, CA, États-Unis"
     },
     "pt": {
      "title": "Operador de coleta de dados (turno da tarde)",
-     "summary": "Coleta de dados para o humanoide NEO na equipe de frota; requisitos no anúncio.",
+     "summary": "Coletar dados com equipamento de RV seguindo procedimentos; não cita diploma, mas exige ficar em pé, erguer 23 kg e altura de 1,65–1,83 m.",
      "place": "San Carlos, CA, EUA"
     },
     "zh": {
      "title": "数据采集操作员（中班）",
-     "summary": "在机队运营团队为NEO人形机器人采集数据；要求详见招聘页面。",
+     "summary": "按规程使用VR设备采集数据；未要求学历，但需长时间站立、可搬23公斤、身高165–183厘米。",
      "place": "美国加州圣卡洛斯"
     }
    }
@@ -20927,7 +20926,7 @@
    "kind": "technikus",
    "pay": "",
    "url": "https://jobs.ashbyhq.com/1x/8926383e-91d6-47fd-8e17-0d525ebaca98",
-   "seen": "2026-12-02",
+   "seen": "2026-12-13",
    "tr": {
     "en": {
      "title": "Assembly Technician, Robot Body",
@@ -20973,7 +20972,7 @@
    "kind": "technikus",
    "pay": "",
    "url": "https://jobs.ashbyhq.com/1x/69ff8569-e4e7-4afe-96f9-947335f755f7",
-   "seen": "2026-12-02",
+   "seen": "2026-12-13",
    "tr": {
     "en": {
      "title": "Assembly Technician, Robot Hands",
@@ -21065,7 +21064,7 @@
    "kind": "mernok",
    "pay": "",
    "url": "https://job-boards.greenhouse.io/apptronik/jobs/5740667004",
-   "seen": "2026-12-11",
+   "seen": "2026-12-13",
    "tr": {
     "en": {
      "title": "Field Service Engineer",
@@ -21239,52 +21238,6 @@
    }
   },
   {
-   "id": "j_figure_service_night",
-   "actor": "figure",
-   "company": "Figure AI",
-   "title": "Robotszerviz-technikus (éjszakai műszak)",
-   "summary": "A humanoid flotta karbantartása és javítása; legalább 3 év komplex rendszerekkel, elektromos diagnosztika és mechanikai szerelés szükséges.",
-   "place": "San Jose, CA, USA",
-   "country": "us",
-   "workplace": "onsite",
-   "kind": "technikus",
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4655837006",
-   "seen": "2026-12-03",
-   "pay": "35–65 USD/h",
-   "tr": {
-    "en": {
-     "title": "Robot Service Technician (night shift)",
-     "summary": "Maintain and repair the humanoid fleet; needs 3+ years with complex systems, electrical diagnostics and mechanical assembly.",
-     "place": "San Jose, CA, USA"
-    },
-    "es": {
-     "title": "Técnico de servicio de robots (turno nocturno)",
-     "summary": "Mantener y reparar la flota de humanoides; se piden 3 años o más con sistemas complejos, diagnóstico eléctrico y ensamble mecánico.",
-     "place": "San José, CA, EE. UU."
-    },
-    "de": {
-     "title": "Roboter-Servicetechniker (Nachtschicht)",
-     "summary": "Wartung und Reparatur der Humanoidenflotte; 3+ Jahre mit komplexen Systemen, Elektrodiagnose und mechanischer Montage erforderlich.",
-     "place": "San Jose, CA, USA"
-    },
-    "fr": {
-     "title": "Technicien de maintenance robot (équipe de nuit)",
-     "summary": "Entretenir et réparer la flotte d’humanoïdes ; 3 ans d’expérience sur systèmes complexes, diagnostic électrique et assemblage mécanique requis.",
-     "place": "San Jose, CA, États-Unis"
-    },
-    "pt": {
-     "title": "Técnico de serviço de robôs (turno da noite)",
-     "summary": "Manter e reparar a frota de humanoides; exige 3+ anos com sistemas complexos, diagnóstico elétrico e montagem mecânica.",
-     "place": "San Jose, CA, EUA"
-    },
-    "zh": {
-     "title": "机器人维修技术员（夜班）",
-     "summary": "维护和修理人形机器人机队；需3年以上复杂系统经验，掌握电气诊断和机械装配。",
-     "place": "美国加州圣何塞"
-    }
-   }
-  },
-  {
    "id": "j_figure_service_pm",
    "actor": "figure",
    "company": "Figure AI",
@@ -21295,7 +21248,7 @@
    "workplace": "onsite",
    "kind": "technikus",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4726034006",
-   "seen": "2026-12-05",
+   "seen": "2026-12-13",
    "pay": "35–65 USD/h",
    "tr": {
     "en": {
@@ -21341,7 +21294,7 @@
    "workplace": "onsite",
    "kind": "operator",
    "url": "https://jobs.neura-robotics.com/offer/robot-operator-human/e3c61495-ef97-4141-8799-319541a7a59c",
-   "seen": "2026-12-03",
+   "seen": "2026-12-13",
    "tr": {
     "en": {
      "title": "Robot Operator (teleoperation)",
@@ -21386,7 +21339,7 @@
    "workplace": "onsite",
    "kind": "operator",
    "url": "https://jobs.neura-robotics.com/offer/data-operator-human/284fde6a-1767-460b-b95a-8c13dbccc908",
-   "seen": "2026-12-03",
+   "seen": "2026-12-13",
    "tr": {
     "en": {
      "title": "Data Operator",
@@ -21476,7 +21429,7 @@
    "workplace": "onsite",
    "kind": "technikus",
    "url": "https://www.physicalai.jobs/humanoid/robotics-engineering-technician",
-   "seen": "2026-12-11",
+   "seen": "2026-12-13",
    "posted": "2026-11-09",
    "tr": {
     "en": {
@@ -21522,7 +21475,7 @@
    "workplace": "onsite",
    "kind": "technikus",
    "url": "https://jobs.ashbyhq.com/humanoid/01385350-d4ef-404f-94c1-a2b593f67b97",
-   "seen": "2026-12-11",
+   "seen": "2026-12-13",
    "tr": {
     "en": {
      "title": "Senior In-House Repair Technician",
@@ -21567,7 +21520,7 @@
    "workplace": "onsite",
    "kind": "technikus",
    "url": "https://www.physicalai.jobs/humanoid/field-operations-team-lead-shift-supervisor",
-   "seen": "2026-12-11",
+   "seen": "2026-12-13",
    "posted": "2026-09-22",
    "tr": {
     "en": {
@@ -21613,7 +21566,7 @@
    "workplace": "onsite",
    "kind": "operator",
    "url": "https://www.physicalai.jobs/humanoid/field-operations-associate",
-   "seen": "2026-12-11",
+   "seen": "2026-12-13",
    "posted": "2026-11-15",
    "tr": {
     "en": {
@@ -21645,52 +21598,6 @@
      "title": "现场运营专员",
      "summary": "在客户现场启动、监控并日常维护人形机器人；职业培训或实践经验即可，需德语、英语和欧盟工作许可。",
      "place": "德国施韦因富特"
-    }
-   }
-  },
-  {
-   "id": "j_1x_data_swing",
-   "actor": "onex",
-   "company": "1X Technologies",
-   "title": "Adatgyűjtő operátor (délutáni műszak)",
-   "summary": "Adatgyűjtés VR-eszközökkel, szigorú eljárásrend szerint; diplomát nem említ, de hosszú állás, 23 kg emelése és 165–183 cm testmagasság kell.",
-   "place": "San Carlos, CA, USA",
-   "country": "us",
-   "workplace": "onsite",
-   "kind": "operator",
-   "url": "https://robottraining.jobs/jobs/1x/operator-data-collection-swing-shift?at=e58d1602-3918-4b83-adce-ae8a87ad2abb",
-   "seen": "2026-12-03",
-   "pay": "28–36 USD/h",
-   "tr": {
-    "en": {
-     "title": "Data Collection Operator (swing shift)",
-     "summary": "Collect data with VR gear following strict procedures; no degree mentioned, but long standing, lifting 50 lbs and height 5'5\"–6'0\" required.",
-     "place": "San Carlos, CA, USA"
-    },
-    "es": {
-     "title": "Operador de recolección de datos (turno vespertino)",
-     "summary": "Recopilar datos con equipo de RV siguiendo procedimientos; no menciona título, pero exige estar de pie, cargar 23 kg y medir 1.65–1.83 m.",
-     "place": "San Carlos, CA, EE. UU."
-    },
-    "de": {
-     "title": "Operator Datenerfassung (Spätschicht)",
-     "summary": "Datenerfassung mit VR-Ausrüstung nach festen Abläufen; kein Abschluss genannt, aber langes Stehen, 23 kg Heben und 165–183 cm Körpergröße.",
-     "place": "San Carlos, CA, USA"
-    },
-    "fr": {
-     "title": "Opérateur collecte de données (équipe du soir)",
-     "summary": "Collecter des données avec équipement VR selon des procédures ; aucun diplôme mentionné, mais station debout, port de 23 kg et taille 1,65–1,83 m.",
-     "place": "San Carlos, CA, États-Unis"
-    },
-    "pt": {
-     "title": "Operador de coleta de dados (turno da tarde)",
-     "summary": "Coletar dados com equipamento de RV seguindo procedimentos; não cita diploma, mas exige ficar em pé, erguer 23 kg e altura de 1,65–1,83 m.",
-     "place": "San Carlos, CA, EUA"
-    },
-    "zh": {
-     "title": "数据采集操作员（中班）",
-     "summary": "按规程使用VR设备采集数据；未要求学历，但需长时间站立、可搬23公斤、身高165–183厘米。",
-     "place": "美国加州圣卡洛斯"
     }
    }
   },
@@ -21796,7 +21703,7 @@
    "workplace": "onsite",
    "kind": "operator",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4644962006",
-   "seen": "2026-12-05",
+   "seen": "2026-12-13",
    "pay": "30 USD/h",
    "tr": {
     "en": {
@@ -21887,7 +21794,7 @@
    "workplace": "onsite",
    "kind": "technikus",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4392728006",
-   "seen": "2026-12-05",
+   "seen": "2026-12-13",
    "pay": "35–65 USD/h",
    "tr": {
     "en": {
@@ -22163,7 +22070,7 @@
    "workplace": "onsite",
    "kind": "operator",
    "url": "https://jobs.ashbyhq.com/humanoid/5570dc3e-63cd-44f4-8ff2-b6979c25e868",
-   "seen": "2026-12-11",
+   "seen": "2026-12-13",
    "tr": {
     "en": {
      "title": "AI Data Collector",
@@ -22208,7 +22115,7 @@
    "workplace": "onsite",
    "kind": "technikus",
    "url": "https://jobs.ashbyhq.com/humanoid/dbc3de86-a168-43b2-8311-5951142455df",
-   "seen": "2026-12-11",
+   "seen": "2026-12-13",
    "tr": {
     "en": {
      "title": "Senior In-House Repair Technician (Boston)",
@@ -22253,7 +22160,7 @@
    "workplace": "onsite",
    "kind": "technikus",
    "url": "https://jobs.ashbyhq.com/humanoid/4b498bba-e364-428e-8849-8a3db341a42b",
-   "seen": "2026-12-11",
+   "seen": "2026-12-13",
    "tr": {
     "en": {
      "title": "Mechatronics Remote Support Engineer",
@@ -22423,6 +22330,637 @@
      "place": "加拿大不列颠哥伦比亚省温哥华"
     }
    }
+  },
+  {
+   "id": "j_1x_harness_tech",
+   "actor": "onex",
+   "company": "1X Technologies",
+   "kind": "technikus",
+   "place": "San Carlos, CA, USA",
+   "seen": "2026-12-13",
+   "summary": "A NEO humanoid gyártásában elektromos kábelkötegekkel dolgozik; kábelszerelési és forrasztási gyakorlat lehet előny, a pontos feltételek a hirdetésben.",
+   "title": "Kábelköteg-technikus",
+   "tr": {
+    "en": {
+     "place": "San Carlos, CA, USA",
+     "summary": "Works on electrical harnesses for the NEO humanoid; cable assembly and soldering practice is likely useful, see the posting for exact requirements.",
+     "title": "Electrical Harness Technician"
+    },
+    "es": {
+     "place": "San Carlos, CA, EE. UU.",
+     "summary": "Trabaja con arneses eléctricos del humanoide NEO; la práctica en cableado y soldadura probablemente ayude; requisitos exactos en la vacante.",
+     "title": "Técnico de arneses eléctricos"
+    },
+    "de": {
+     "place": "San Carlos, CA, USA",
+     "summary": "Arbeit an elektrischen Kabelbäumen für den Humanoiden NEO; Erfahrung in Kabelkonfektion und Löten ist vermutlich hilfreich, Details in der Anzeige.",
+     "title": "Techniker für Kabelbäume"
+    },
+    "fr": {
+     "place": "San Carlos, CA, États-Unis",
+     "summary": "Travail sur les faisceaux électriques de l’humanoïde NEO ; la pratique du câblage et du brasage est sans doute utile, conditions exactes dans l’annonce.",
+     "title": "Technicien faisceaux électriques"
+    },
+    "pt": {
+     "place": "San Carlos, CA, EUA",
+     "summary": "Trabalha com chicotes elétricos do humanoide NEO; prática em montagem de cabos e solda tende a ajudar; requisitos exatos na vaga.",
+     "title": "Técnico de chicotes elétricos"
+    },
+    "zh": {
+     "place": "美国加州圣卡洛斯",
+     "summary": "负责NEO人形机器人的电气线束工作；线束装配和焊接经验可能有帮助，具体要求见招聘页面。",
+     "title": "线束技术员"
+    }
+   },
+   "url": "https://jobs.ashbyhq.com/1x/b4d8b14c-83a1-4008-a897-f2beb549c353",
+   "workplace": "onsite",
+   "country": "us"
+  },
+  {
+   "id": "j_1x_mfg_test_tech",
+   "actor": "onex",
+   "company": "1X Technologies",
+   "kind": "technikus",
+   "place": "San Carlos, CA, USA",
+   "seen": "2026-12-13",
+   "summary": "A NEO humanoid gyártásában teszteli az elkészült egységeket a gyártási csapatban; a részletes követelmények a hirdetésben.",
+   "title": "Gyártásközi teszttechnikus",
+   "tr": {
+    "en": {
+     "place": "San Carlos, CA, USA",
+     "summary": "Tests units in NEO humanoid production as part of the manufacturing team; detailed requirements are in the posting.",
+     "title": "Manufacturing Test Technician"
+    },
+    "es": {
+     "place": "San Carlos, CA, EE. UU.",
+     "summary": "Prueba unidades en la producción del humanoide NEO dentro del equipo de manufactura; requisitos detallados en la vacante.",
+     "title": "Técnico de pruebas de manufactura"
+    },
+    "de": {
+     "place": "San Carlos, CA, USA",
+     "summary": "Prüft Baugruppen in der Produktion des Humanoiden NEO im Fertigungsteam; genaue Anforderungen in der Anzeige.",
+     "title": "Fertigungsprüftechniker"
+    },
+    "fr": {
+     "place": "San Carlos, CA, États-Unis",
+     "summary": "Teste les ensembles produits pour l’humanoïde NEO au sein de l’équipe de fabrication ; exigences détaillées dans l’annonce.",
+     "title": "Technicien d’essais en production"
+    },
+    "pt": {
+     "place": "San Carlos, CA, EUA",
+     "summary": "Testa unidades na produção do humanoide NEO na equipe de manufatura; requisitos detalhados na vaga.",
+     "title": "Técnico de testes de manufatura"
+    },
+    "zh": {
+     "place": "美国加州圣卡洛斯",
+     "summary": "在制造团队中测试NEO人形机器人的生产部件；详细要求见招聘页面。",
+     "title": "制造测试技术员"
+    }
+   },
+   "url": "https://jobs.ashbyhq.com/1x/962a7b2b-98d0-4513-acad-cd3008277a4a",
+   "workplace": "onsite",
+   "country": "us"
+  },
+  {
+   "id": "j_1x_electronics_tech",
+   "actor": "onex",
+   "company": "1X Technologies",
+   "kind": "technikus",
+   "place": "San Carlos, CA, USA",
+   "seen": "2026-12-13",
+   "summary": "A NEO humanoid elektronikájának építését és ellenőrzését segíti; elektronikai jártasság szükséges lehet, a pontos feltételek a hirdetésben.",
+   "title": "Elektronikai technikus",
+   "tr": {
+    "en": {
+     "place": "San Carlos, CA, USA",
+     "summary": "Supports building and checking the NEO humanoid’s electronics; electronics skills are likely needed, see the posting.",
+     "title": "Electronics Engineering Technician"
+    },
+    "es": {
+     "place": "San Carlos, CA, EE. UU.",
+     "summary": "Apoya la construcción y revisión de la electrónica del humanoide NEO; probablemente se requieran conocimientos de electrónica, ver la vacante.",
+     "title": "Técnico en ingeniería electrónica"
+    },
+    "de": {
+     "place": "San Carlos, CA, USA",
+     "summary": "Unterstützt Aufbau und Prüfung der Elektronik des Humanoiden NEO; Elektronikkenntnisse sind vermutlich nötig, siehe Anzeige.",
+     "title": "Elektroniktechniker"
+    },
+    "fr": {
+     "place": "San Carlos, CA, États-Unis",
+     "summary": "Participe au montage et au contrôle de l’électronique de l’humanoïde NEO ; des compétences en électronique sont probablement requises, voir l’annonce.",
+     "title": "Technicien en électronique"
+    },
+    "pt": {
+     "place": "San Carlos, CA, EUA",
+     "summary": "Apoia a montagem e verificação da eletrônica do humanoide NEO; conhecimentos de eletrônica provavelmente são necessários, ver a vaga.",
+     "title": "Técnico em engenharia eletrônica"
+    },
+    "zh": {
+     "place": "美国加州圣卡洛斯",
+     "summary": "协助NEO人形机器人电子部件的搭建与检查；可能需要电子技能，详见招聘页面。",
+     "title": "电子工程技术员"
+    }
+   },
+   "url": "https://jobs.ashbyhq.com/1x/516f2f73-37dc-4730-b919-7cdc5c2b6de3",
+   "workplace": "onsite",
+   "country": "us"
+  },
+  {
+   "id": "j_1x_validation_tech",
+   "actor": "onex",
+   "company": "1X Technologies",
+   "kind": "technikus",
+   "place": "San Carlos, CA, USA",
+   "seen": "2026-12-13",
+   "summary": "A NEO humanoid alkatrészeinek és rendszereinek ellenőrző tesztjeit végzi; a részletes követelmények a hirdetésben.",
+   "title": "Validációs teszttechnikus",
+   "tr": {
+    "en": {
+     "place": "San Carlos, CA, USA",
+     "summary": "Runs validation tests on NEO humanoid parts and systems; detailed requirements are in the posting.",
+     "title": "Validation Test Technician"
+    },
+    "es": {
+     "place": "San Carlos, CA, EE. UU.",
+     "summary": "Realiza pruebas de validación de componentes y sistemas del humanoide NEO; requisitos detallados en la vacante.",
+     "title": "Técnico de pruebas de validación"
+    },
+    "de": {
+     "place": "San Carlos, CA, USA",
+     "summary": "Führt Validierungstests an Teilen und Systemen des Humanoiden NEO durch; genaue Anforderungen in der Anzeige.",
+     "title": "Techniker für Validierungstests"
+    },
+    "fr": {
+     "place": "San Carlos, CA, États-Unis",
+     "summary": "Réalise les essais de validation des pièces et systèmes de l’humanoïde NEO ; exigences détaillées dans l’annonce.",
+     "title": "Technicien d’essais de validation"
+    },
+    "pt": {
+     "place": "San Carlos, CA, EUA",
+     "summary": "Executa testes de validação de peças e sistemas do humanoide NEO; requisitos detalhados na vaga.",
+     "title": "Técnico de testes de validação"
+    },
+    "zh": {
+     "place": "美国加州圣卡洛斯",
+     "summary": "对NEO人形机器人的零部件和系统进行验证测试；详细要求见招聘页面。",
+     "title": "验证测试技术员"
+    }
+   },
+   "url": "https://jobs.ashbyhq.com/1x/83b69d9f-d72c-4509-a438-19c0c16b672e",
+   "workplace": "onsite",
+   "country": "us"
+  },
+  {
+   "id": "j_1x_motor_test_tech",
+   "actor": "onex",
+   "company": "1X Technologies",
+   "kind": "technikus",
+   "place": "San Carlos, CA, USA",
+   "seen": "2026-12-13",
+   "summary": "A NEO humanoid elektromotorjait teszteli a gyártási csapatban; a részletes követelmények a hirdetésben.",
+   "title": "Motorteszt-technikus",
+   "tr": {
+    "en": {
+     "place": "San Carlos, CA, USA",
+     "summary": "Tests the NEO humanoid’s electric motors in the manufacturing team; detailed requirements are in the posting.",
+     "title": "Motor Test Technician"
+    },
+    "es": {
+     "place": "San Carlos, CA, EE. UU.",
+     "summary": "Prueba los motores eléctricos del humanoide NEO en el equipo de manufactura; requisitos detallados en la vacante.",
+     "title": "Técnico de pruebas de motores"
+    },
+    "de": {
+     "place": "San Carlos, CA, USA",
+     "summary": "Prüft die Elektromotoren des Humanoiden NEO im Fertigungsteam; genaue Anforderungen in der Anzeige.",
+     "title": "Techniker für Motorprüfung"
+    },
+    "fr": {
+     "place": "San Carlos, CA, États-Unis",
+     "summary": "Teste les moteurs électriques de l’humanoïde NEO au sein de la fabrication ; exigences détaillées dans l’annonce.",
+     "title": "Technicien d’essais moteurs"
+    },
+    "pt": {
+     "place": "San Carlos, CA, EUA",
+     "summary": "Testa os motores elétricos do humanoide NEO na equipe de manufatura; requisitos detalhados na vaga.",
+     "title": "Técnico de testes de motores"
+    },
+    "zh": {
+     "place": "美国加州圣卡洛斯",
+     "summary": "在制造团队中测试NEO人形机器人的电机；详细要求见招聘页面。",
+     "title": "电机测试技术员"
+    }
+   },
+   "url": "https://jobs.ashbyhq.com/1x/1ff4c8fb-c6ce-4e5d-89e7-6d955aaa74e2",
+   "workplace": "onsite",
+   "country": "us"
+  },
+  {
+   "id": "j_neura_aachen_service_tech",
+   "actor": "neura",
+   "company": "Neura Robotics",
+   "kind": "technikus",
+   "place": "Aachen, Németország",
+   "seen": "2026-12-13",
+   "summary": "A 4NE1 humanoid prototípusait szereli és helyezi üzembe; ipari mechanikus vagy mechatronikai szakképzés és német vagy angol nyelvtudás kell, diploma nem.",
+   "title": "Szerviz- és karbantartó technikus, RoboGym",
+   "tr": {
+    "en": {
+     "place": "Aachen, Germany",
+     "summary": "Assembles and commissions 4NE1 humanoid prototypes; needs industrial mechanic or mechatronics vocational training and German or English, no degree.",
+     "title": "Robotics Service/Maintenance Technician, RoboGym"
+    },
+    "es": {
+     "place": "Aquisgrán, Alemania",
+     "summary": "Ensambla y pone en marcha prototipos del humanoide 4NE1; pide formación técnica en mecánica industrial o mecatrónica y alemán o inglés, sin título universitario.",
+     "title": "Técnico de servicio y mantenimiento de robots, RoboGym"
+    },
+    "de": {
+     "place": "Aachen, Deutschland",
+     "summary": "Montage und Inbetriebnahme von Prototypen des Humanoiden 4NE1; Ausbildung als Industriemechaniker oder Mechatroniker sowie Deutsch oder Englisch, kein Studium.",
+     "title": "Service- und Wartungstechniker Robotik, RoboGym"
+    },
+    "fr": {
+     "place": "Aix-la-Chapelle, Allemagne",
+     "summary": "Assemblage et mise en service de prototypes de l’humanoïde 4NE1 ; formation professionnelle en mécanique ou mécatronique et allemand ou anglais, sans diplôme universitaire.",
+     "title": "Technicien de service et maintenance robotique, RoboGym"
+    },
+    "pt": {
+     "place": "Aachen, Alemanha",
+     "summary": "Monta e comissiona protótipos do humanoide 4NE1; exige formação técnica em mecânica ou mecatrônica e alemão ou inglês, sem diploma superior.",
+     "title": "Técnico de serviço e manutenção de robôs, RoboGym"
+    },
+    "zh": {
+     "place": "德国亚琛",
+     "summary": "装配并调试4NE1人形机器人样机；需要工业机械或机电一体化职业培训及德语或英语，无需大学学历。",
+     "title": "机器人维修保养技术员（RoboGym）"
+    }
+   },
+   "url": "https://jobs.neura-robotics.com/offer/robotics-service-maintenance-techni/80ffa235-9c81-425f-bb86-2b1291eb6ddf",
+   "workplace": "onsite",
+   "country": "de"
+  },
+  {
+   "id": "j_neura_aachen_data_oper",
+   "actor": "neura",
+   "company": "Neura Robotics",
+   "kind": "operator",
+   "place": "Aachen, Németország",
+   "seen": "2026-12-13",
+   "summary": "Robotokat távirányít mozgáskövető ruhában, hogy AI-tanítóadat készüljön; szakmunkás háttér és angol kell, robotikai tapasztalat nem kötelező, műszakos munka.",
+   "title": "Adatgyűjtő robotkezelő (teleoperáció)",
+   "tr": {
+    "en": {
+     "place": "Aachen, Germany",
+     "summary": "Teleoperates robots in a motion-capture suit to create AI training data; needs a skilled-trade background and English, robotics experience optional, shift work.",
+     "title": "Data Operator (teleoperation)"
+    },
+    "es": {
+     "place": "Aquisgrán, Alemania",
+     "summary": "Teleopera robots con traje de captura de movimiento para generar datos de IA; pide formación en un oficio técnico e inglés, robótica opcional, por turnos.",
+     "title": "Operador de datos (teleoperación)"
+    },
+    "de": {
+     "place": "Aachen, Deutschland",
+     "summary": "Steuert Roboter im Motion-Capture-Anzug, um KI-Trainingsdaten zu erzeugen; handwerklich-technischer Hintergrund und Englisch, Robotikerfahrung optional, Schichtarbeit.",
+     "title": "Data Operator (Teleoperation)"
+    },
+    "fr": {
+     "place": "Aix-la-Chapelle, Allemagne",
+     "summary": "Téléopère des robots en combinaison de capture de mouvement pour produire des données d’IA ; métier technique et anglais requis, robotique facultative, travail posté.",
+     "title": "Opérateur de données (téléopération)"
+    },
+    "pt": {
+     "place": "Aachen, Alemanha",
+     "summary": "Teleopera robôs com traje de captura de movimento para gerar dados de IA; exige formação em ofício técnico e inglês, robótica opcional, em turnos.",
+     "title": "Operador de dados (teleoperação)"
+    },
+    "zh": {
+     "place": "德国亚琛",
+     "summary": "穿戴动作捕捉设备遥操作机器人，采集AI训练数据；需要技工背景和英语，机器人经验非必需，需倒班。",
+     "title": "数据采集员（遥操作）"
+    }
+   },
+   "url": "https://jobs.neura-robotics.com/offer/robot-operator-human/74d9f87d-3270-4bbe-9e66-c7ef82b9ceec",
+   "workplace": "onsite",
+   "country": "de"
+  },
+  {
+   "id": "j_figure_lathrop_ops_tech",
+   "actor": "figure",
+   "company": "Figure AI",
+   "kind": "technikus",
+   "place": "Lathrop, CA, USA",
+   "seen": "2026-12-13",
+   "summary": "Humanoidokat kezel, tanít be és javít ügyfélnél; középiskolai végzettség, elektromechanikai gyakorlat, alapszintű elektronika, Linux/Windows és 22 kg emelése kell, a spanyol előny.",
+   "title": "Robotüzemeltetési technikus",
+   "tr": {
+    "en": {
+     "place": "Lathrop, CA, USA",
+     "summary": "Operates, teaches and repairs humanoids at customer sites; needs a high school diploma, electromechanical experience, basic electronics, Linux/Windows and lifting 50 lbs; Spanish is a plus.",
+     "title": "Robotic Operations Technician"
+    },
+    "es": {
+     "place": "Lathrop, CA, EE. UU.",
+     "summary": "Opera, enseña y repara humanoides en sitios de clientes; pide preparatoria, experiencia electromecánica, electrónica básica, Linux/Windows y cargar 22 kg; el español suma.",
+     "title": "Técnico de operaciones robóticas"
+    },
+    "de": {
+     "place": "Lathrop, CA, USA",
+     "summary": "Bedient, trainiert und repariert Humanoide bei Kunden; Schulabschluss, elektromechanische Praxis, Grundlagen Elektronik, Linux/Windows und 22 kg heben; Spanisch von Vorteil.",
+     "title": "Techniker für Roboterbetrieb"
+    },
+    "fr": {
+     "place": "Lathrop, CA, États-Unis",
+     "summary": "Pilote, entraîne et répare des humanoïdes chez les clients ; diplôme d’études secondaires, pratique électromécanique, électronique de base, Linux/Windows, port de 22 kg ; l’espagnol est un plus.",
+     "title": "Technicien d’exploitation robotique"
+    },
+    "pt": {
+     "place": "Lathrop, CA, EUA",
+     "summary": "Opera, ensina e conserta humanoides em clientes; exige ensino médio, experiência eletromecânica, eletrônica básica, Linux/Windows e levantar 22 kg; espanhol é diferencial.",
+     "title": "Técnico de operações robóticas"
+    },
+    "zh": {
+     "place": "美国加州莱斯罗普",
+     "summary": "在客户现场操作、训练和维修人形机器人；需高中学历、机电经验、基础电子、Linux/Windows并能搬举约22公斤，会西班牙语加分。",
+     "title": "机器人运营技术员"
+    }
+   },
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4577015006",
+   "workplace": "onsite",
+   "country": "us",
+   "pay": "35–45 USD/h"
+  },
+  {
+   "id": "j_humanoid_prod_lead",
+   "actor": "humanoid",
+   "company": "Humanoid",
+   "kind": "technikus",
+   "place": "London, Egyesült Királyság",
+   "seen": "2026-12-13",
+   "summary": "A humanoidokat építő gyártócsapatot vezeti; szerelési és csoportvezetői tapasztalat lehet elvárás, a pontos feltételek a hirdetésben.",
+   "title": "Robotgyártási csoportvezető",
+   "tr": {
+    "en": {
+     "place": "London, United Kingdom",
+     "summary": "Leads the team building humanoid robots; assembly and team-lead experience is likely expected, see the posting.",
+     "title": "Robotics Production Team Lead"
+    },
+    "es": {
+     "place": "Londres, Reino Unido",
+     "summary": "Dirige el equipo que construye humanoides; probablemente pidan experiencia en ensamble y liderazgo, ver la vacante.",
+     "title": "Líder de equipo de producción de robots"
+    },
+    "de": {
+     "place": "London, Vereinigtes Königreich",
+     "summary": "Leitet das Team, das Humanoide baut; Montage- und Führungserfahrung wird vermutlich erwartet, siehe Anzeige.",
+     "title": "Teamleiter Roboterproduktion"
+    },
+    "fr": {
+     "place": "Londres, Royaume-Uni",
+     "summary": "Encadre l’équipe qui construit les humanoïdes ; expérience en assemblage et encadrement probablement attendue, voir l’annonce.",
+     "title": "Chef d’équipe production robotique"
+    },
+    "pt": {
+     "place": "Londres, Reino Unido",
+     "summary": "Lidera a equipe que constrói os humanoides; provavelmente exige experiência em montagem e liderança, ver a vaga.",
+     "title": "Líder de equipe de produção de robôs"
+    },
+    "zh": {
+     "place": "英国伦敦",
+     "summary": "带领人形机器人生产团队；可能需要装配和团队管理经验，详见招聘页面。",
+     "title": "机器人生产组长"
+    }
+   },
+   "url": "https://jobs.ashbyhq.com/humanoid/dd47ff4b-d5db-4d55-a476-b8d48a93adf3",
+   "workplace": "onsite",
+   "country": "gb"
+  },
+  {
+   "id": "j_humanoid_teleop_eng",
+   "actor": "humanoid",
+   "company": "Humanoid",
+   "kind": "ai",
+   "place": "London, Egyesült Királyság",
+   "seen": "2026-12-13",
+   "summary": "A humanoid távirányításának vezérlőszoftverét fejleszti; robotikai szoftveres tapasztalat szükséges lehet, a részletek a hirdetésben.",
+   "title": "Teleoperációs vezérlőszoftver-mérnök",
+   "tr": {
+    "en": {
+     "place": "London, United Kingdom",
+     "summary": "Develops control software for teleoperating the humanoid; robotics software experience is likely needed, see the posting.",
+     "title": "Software Control Teleoperation Engineer"
+    },
+    "es": {
+     "place": "Londres, Reino Unido",
+     "summary": "Desarrolla el software de control para teleoperar el humanoide; probablemente se requiera experiencia en software robótico, ver la vacante.",
+     "title": "Ingeniero de software de control y teleoperación"
+    },
+    "de": {
+     "place": "London, Vereinigtes Königreich",
+     "summary": "Entwickelt Steuerungssoftware für die Teleoperation des Humanoiden; Erfahrung mit Robotiksoftware ist vermutlich nötig, siehe Anzeige.",
+     "title": "Softwareingenieur Steuerung und Teleoperation"
+    },
+    "fr": {
+     "place": "Londres, Royaume-Uni",
+     "summary": "Développe le logiciel de commande pour la téléopération de l’humanoïde ; expérience en logiciel robotique probablement requise, voir l’annonce.",
+     "title": "Ingénieur logiciel contrôle et téléopération"
+    },
+    "pt": {
+     "place": "Londres, Reino Unido",
+     "summary": "Desenvolve o software de controle para teleoperar o humanoide; provavelmente exige experiência em software de robótica, ver a vaga.",
+     "title": "Engenheiro de software de controle e teleoperação"
+    },
+    "zh": {
+     "place": "英国伦敦",
+     "summary": "开发人形机器人遥操作控制软件；可能需要机器人软件经验，详见招聘页面。",
+     "title": "遥操作控制软件工程师"
+    }
+   },
+   "url": "https://jobs.ashbyhq.com/humanoid/1927cb7f-3096-472f-9f35-455cad261264",
+   "workplace": "onsite",
+   "country": "gb"
+  },
+  {
+   "id": "j_humanoid_bizdev",
+   "actor": "humanoid",
+   "company": "Humanoid",
+   "kind": "uzlet",
+   "place": "London, Egyesült Királyság",
+   "seen": "2026-12-13",
+   "summary": "Humanoid robotok üzleti kapcsolatait és ügyfélszerzését segíti; üzletfejlesztési tapasztalat lehet elvárás, a részletek a hirdetésben.",
+   "title": "Üzletfejlesztési szakember",
+   "tr": {
+    "en": {
+     "place": "London, United Kingdom",
+     "summary": "Helps build business relationships and win customers for humanoid robots; business development experience is likely expected, see the posting.",
+     "title": "Business Development Specialist"
+    },
+    "es": {
+     "place": "Londres, Reino Unido",
+     "summary": "Apoya las relaciones comerciales y la captación de clientes para robots humanoides; probablemente pidan experiencia comercial, ver la vacante.",
+     "title": "Especialista en desarrollo de negocios"
+    },
+    "de": {
+     "place": "London, Vereinigtes Königreich",
+     "summary": "Unterstützt Geschäftsbeziehungen und Kundengewinnung für humanoide Roboter; Vertriebserfahrung wird vermutlich erwartet, siehe Anzeige.",
+     "title": "Spezialist Business Development"
+    },
+    "fr": {
+     "place": "Londres, Royaume-Uni",
+     "summary": "Développe les relations commerciales et la clientèle pour les robots humanoïdes ; expérience commerciale probablement attendue, voir l’annonce.",
+     "title": "Spécialiste du développement commercial"
+    },
+    "pt": {
+     "place": "Londres, Reino Unido",
+     "summary": "Apoia relações comerciais e a conquista de clientes para robôs humanoides; provavelmente exige experiência comercial, ver a vaga.",
+     "title": "Especialista em desenvolvimento de negócios"
+    },
+    "zh": {
+     "place": "英国伦敦",
+     "summary": "协助拓展人形机器人的业务关系与客户；可能需要业务拓展经验，详见招聘页面。",
+     "title": "业务拓展专员"
+    }
+   },
+   "url": "https://jobs.ashbyhq.com/humanoid/1c2711b5-4286-4c8a-95b6-fd2dfe338f6b",
+   "workplace": "onsite",
+   "country": "gb"
+  },
+  {
+   "id": "j_unitree_data_ops",
+   "actor": "unitree",
+   "company": "Unitree Robotics",
+   "kind": "operator",
+   "place": "Hangcsou, Kína",
+   "seen": "2026-12-13",
+   "summary": "Robotok adatgyűjtését, az adatok minőség-ellenőrzését és kezelését viszi; a pontos követelmények a hirdetésben (kínaiul).",
+   "title": "Robotadat-üzemeltetési mérnök",
+   "tr": {
+    "en": {
+     "place": "Hangzhou, China",
+     "summary": "Runs robot data collection, data quality control and data asset management; requirements are in the posting (in Chinese).",
+     "title": "Robot Data Operations Engineer"
+    },
+    "es": {
+     "place": "Hangzhou, China",
+     "summary": "Gestiona la recolección de datos de robots, su control de calidad y administración; requisitos en la vacante (en chino).",
+     "title": "Ingeniero de operaciones de datos de robots"
+    },
+    "de": {
+     "place": "Hangzhou, China",
+     "summary": "Verantwortet Datenerfassung, Qualitätskontrolle und Datenverwaltung für Roboter; Anforderungen in der Anzeige (Chinesisch).",
+     "title": "Ingenieur Roboter-Datenbetrieb"
+    },
+    "fr": {
+     "place": "Hangzhou, Chine",
+     "summary": "Gère la collecte de données robotiques, leur contrôle qualité et leur gestion ; exigences dans l’annonce (en chinois).",
+     "title": "Ingénieur des opérations de données robotiques"
+    },
+    "pt": {
+     "place": "Hangzhou, China",
+     "summary": "Cuida da coleta de dados de robôs, do controle de qualidade e da gestão dos dados; requisitos na vaga (em chinês).",
+     "title": "Engenheiro de operações de dados de robôs"
+    },
+    "zh": {
+     "place": "中国杭州",
+     "summary": "负责机器人数据采集、质量控制和数据资产管理；具体要求见招聘页面。",
+     "title": "机器人数据运营工程师"
+    }
+   },
+   "url": "https://www.unitree.com/cn/position/2060189838933491712",
+   "workplace": "onsite",
+   "country": "cn"
+  },
+  {
+   "id": "j_unitree_tech_support",
+   "actor": "unitree",
+   "company": "Unitree Robotics",
+   "kind": "technikus",
+   "place": "Hangcsou, Kína",
+   "seen": "2026-12-13",
+   "summary": "Betanítja az ügyfeleket, hibát keres és szervizt támogat az Unitree humanoid és négylábú robotjaihoz; a követelmények a hirdetésben (kínaiul).",
+   "title": "Műszaki ügyféltámogató",
+   "tr": {
+    "en": {
+     "place": "Hangzhou, China",
+     "summary": "Trains customers, troubleshoots and gives after-sales support for Unitree’s humanoid and quadruped robots; requirements are in the posting (in Chinese).",
+     "title": "Technical Support Engineer"
+    },
+    "es": {
+     "place": "Hangzhou, China",
+     "summary": "Capacita clientes, diagnostica fallas y da soporte posventa para los robots humanoides y cuadrúpedos de Unitree; requisitos en la vacante (en chino).",
+     "title": "Ingeniero de soporte técnico"
+    },
+    "de": {
+     "place": "Hangzhou, China",
+     "summary": "Kundenschulung, Fehlersuche und After-Sales-Support für die humanoiden und vierbeinigen Roboter von Unitree; Anforderungen in der Anzeige (Chinesisch).",
+     "title": "Ingenieur technischer Support"
+    },
+    "fr": {
+     "place": "Hangzhou, Chine",
+     "summary": "Forme les clients, dépanne et assure l’après-vente des robots humanoïdes et quadrupèdes d’Unitree ; exigences dans l’annonce (en chinois).",
+     "title": "Ingénieur support technique"
+    },
+    "pt": {
+     "place": "Hangzhou, China",
+     "summary": "Treina clientes, diagnostica falhas e dá suporte pós-venda aos robôs humanoides e quadrúpedes da Unitree; requisitos na vaga (em chinês).",
+     "title": "Engenheiro de suporte técnico"
+    },
+    "zh": {
+     "place": "中国杭州",
+     "summary": "为宇树人形和四足机器人提供客户培训、故障排查和售后支持；具体要求见招聘页面。",
+     "title": "技术支持工程师"
+    }
+   },
+   "url": "https://www.unitree.com/cn/position/1554647522130001920",
+   "workplace": "onsite",
+   "country": "cn"
+  },
+  {
+   "id": "j_unitree_test_eng",
+   "actor": "unitree",
+   "company": "Unitree Robotics",
+   "kind": "technikus",
+   "place": "Hangcsou, Kína",
+   "seen": "2026-12-13",
+   "summary": "Teszttervet és automatizált tesztszkripteket készít a robotokhoz; a követelmények a hirdetésben (kínaiul).",
+   "title": "Robotteszt-mérnök",
+   "tr": {
+    "en": {
+     "place": "Hangzhou, China",
+     "summary": "Writes test plans and automated test scripts for the robots; requirements are in the posting (in Chinese).",
+     "title": "Robot Test Engineer"
+    },
+    "es": {
+     "place": "Hangzhou, China",
+     "summary": "Elabora planes y scripts automatizados de prueba para los robots; requisitos en la vacante (en chino).",
+     "title": "Ingeniero de pruebas de robots"
+    },
+    "de": {
+     "place": "Hangzhou, China",
+     "summary": "Erstellt Testpläne und automatisierte Testskripte für die Roboter; Anforderungen in der Anzeige (Chinesisch).",
+     "title": "Testingenieur Robotik"
+    },
+    "fr": {
+     "place": "Hangzhou, Chine",
+     "summary": "Rédige des plans et scripts de test automatisés pour les robots ; exigences dans l’annonce (en chinois).",
+     "title": "Ingénieur d’essais robotiques"
+    },
+    "pt": {
+     "place": "Hangzhou, China",
+     "summary": "Cria planos e scripts automatizados de teste para os robôs; requisitos na vaga (em chinês).",
+     "title": "Engenheiro de testes de robôs"
+    },
+    "zh": {
+     "place": "中国杭州",
+     "summary": "为机器人编写测试方案和自动化测试脚本；具体要求见招聘页面。",
+     "title": "机器人测试工程师"
+    }
+   },
+   "url": "https://www.unitree.com/cn/position/1968168294171017216",
+   "workplace": "onsite",
+   "country": "cn"
   }
  ],
  "meta": {

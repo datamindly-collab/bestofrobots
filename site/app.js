@@ -245,7 +245,7 @@ function renderRobots(){
   ${row(th[1],p=>esc(m[p.maker]?.name||p.maker))}${row(th[6],p=>`<span class="${+p.priceUsd===minP?'best':''}">${esc(tx(p,'price'))}</span>`)}${row(th[2],p=>`<span class="${+(p.hNum||p.heightCm)===maxH?'best':''}">${esc(tx(p,'heightCm'))} cm</span>`)}${row(th[3],p=>esc(tx(p,'weightKg'))+' kg')}${row(th[4],p=>esc(tx(p,'dof')||'–'))}${row(th[5],p=>esc(tx(p,'runtime')||'–'))}${row(th[7],p=>esc(tx(p,'useText')))}
   ${CAPS.map(k=>row(CL[k],p=>capsOf(p).has(k)?'<span class="best">✓</span>':'–')).join('')}
   ${row(th[8],p=>esc(reg(p,'avail','am')||'–'))}${row(th[9],p=>esc(reg(p,'avail','eu')||'–'))}${row(th[10],p=>esc(tx(p,'delivery')||'–'))}
-  ${row('',p=>safe(p.buy)?`<a class="btn2" href="${esc(p.buy)}" target="_blank" rel="noopener">${esc(t('rShop'))} ↗</a>`:'')}</tbody></table></div><a class="go roicmp" href="${pageHref('roi')}">${esc(t('roiLeadH'))} →</a></div>`;
+  ${row('',p=>safe(p.buy)?`<a class="btn2" href="${esc(p.buy)}" target="_blank" rel="noopener">${esc(t('rShop'))} ↗</a>`:'')}</tbody></table></div><a class="go roicmp" href="${waOffer(C)}" target="_blank" rel="noopener">${esc(t('roiLeadH'))} · WhatsApp ↗</a></div>`;
   $('rclr').onclick=()=>{CMP.clear();renderRobots()};
 }
 function renderCmp(){
@@ -452,12 +452,13 @@ function roiChips(k){
   if(k==='mode')return [['buy',t('roiM_buy')],['raas',t('roiM_raas')],['both',t('roiM_both')]];
   return [];
 }
-function roiAsk(){const k=ROI_STEPS[ROI.step];if(!k){roiFinish();return}ROI.log.push({who:'bot',text:roiQ(k),k})}
+function roiAsk(){const k=ROI_STEPS[ROI.step];if(!k){roiFinish();return}ROI.log.push({who:'bot',text:roiQ(k),tr:()=>roiQ(k),k})}
 function roiStart(){if(ROI.log.length||ROI.busy)return;roiAsk()}
 function roiAnswer(k,v,label){
-  if(k==='who'){ROI.path=v;ROI.log.push({who:'me',text:label});if(v==='home'){ROI.log.push({who:'bot',text:t('roiHomeIntro')});return}ROI.step++;if(roiAiOn()){roiAiSend('(The visitor chose: robot for a business / for work. Send the opening and continue the discovery.)',true);return}roiAsk();return}
+  const tr=()=>(roiChips(k).find(c=>String(c[0])===String(v))||[0,label])[1];
+  if(k==='who'){ROI.path=v;ROI.log.push({who:'me',text:label,tr});if(v==='home'){ROI.log.push({who:'bot',text:t('roiHomeIntro'),tr:()=>t('roiHomeIntro')});return}ROI.step++;if(roiAiOn()){roiAiSend('(The visitor chose: robot for a business / for work. Send the opening and continue the discovery.)',true);return}roiAsk();return}
   if(k==='task')ROI.task=v;else if(k==='mode')ROI.mode=v;else if(k==='wage'){ROI.wage=+v}else ROI[k]=+v;
-  ROI.log.push({who:'me',text:label});
+  ROI.log.push({who:'me',text:label,tr});
   if(k==='task'&&(v==='rendezveny'||v==='oktatas')){ROI.step=ROI_STEPS.length;roiFinish();return}
   ROI.step++;roiAsk();
 }
@@ -473,14 +474,19 @@ function roiCalc(p){const fx=RA.fx[ROI.cur]||1,share=(RA.share[ROI.task]||0)/100
   return {hoursYr,laborYr,saveYr,robots,capex,opexYr,netYr,pay,roi5,beRent}}
 function fmtC(v){if(v==null||!isFinite(v))return'—';try{return new Intl.NumberFormat(LANG==='zh'?'zh-CN':LANG==='es'?'es-MX':LANG==='pt'?'pt-BR':LANG,{style:'currency',currency:ROI.cur,maximumFractionDigits:0}).format(v)}catch(e){return Math.round(v)+' '+ROI.cur}}
 function roiFinish(){ROI.done=true;ROI.jump=ROI.log.length;const C=roiCands();
-  if(ROI.task==='rendezveny'||ROI.task==='oktatas'){ROI.log.push({who:'bot',text:t('roiNoLabor')})}
-  else if(C.length){const c=roiCalc(C[0]);ROI.log.push({who:'bot',text:t('roiSum').replace('{labor}',fmtC(c.laborYr)).replace('{save}',fmtC(c.saveYr)).replace('{n}',c.robots).replace('{rent}',fmtC(c.beRent))})}
-  ROI.log.push({who:'bot',text:t('roiNext'),res:1});
+  if(ROI.task==='rendezveny'||ROI.task==='oktatas'){ROI.log.push({who:'bot',text:t('roiNoLabor'),tr:()=>t('roiNoLabor')})}
+  else if(C.length){const c=roiCalc(C[0]),cur=ROI.cur,tr=()=>t('roiSum').replace('{labor}',fmtC(c.laborYr)).replace('{save}',fmtC(c.saveYr)).replace('{n}',c.robots).replace('{rent}',fmtC(c.beRent));ROI.log.push({who:'bot',text:tr(),tr})}
+  ROI.log.push({who:'bot',text:t('roiNext'),tr:()=>t('roiNext'),res:1});
 }
+const WA_NUMBER='523221514600';
+const WA_TEXT={hu:'Szia! Személyre szabott ajánlatot kérek ezekre a robotokra: ',en:'Hi! I would like a tailored offer for these robots: ',es:'¡Hola! Quiero una oferta a medida para estos robots: ',de:'Hallo! Ich möchte ein individuelles Angebot für diese Roboter: ',fr:'Bonjour ! Je souhaite une offre personnalisée pour ces robots : ',pt:'Olá! Quero uma oferta personalizada para estes robôs: ',zh:'你好！我想获取以下机器人的定制报价：'};
+function waOffer(C){return 'https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent((WA_TEXT[LANG]||WA_TEXT.en)+C.map(p=>p.name).join(', '))}
 function roiRes(){const C=roiCands();if(!C.length)return `<p class="meta">${esc(t('roiNoCand'))}</p>`;
   const m=byId();return `<div class="roires">${C.map(p=>{const c=roiCalc(p),labor=!(ROI.task==='rendezveny'||ROI.task==='oktatas');return `<div class="roic">${safe(p.img)?`<img src="${esc(p.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:''}<b>${esc(p.name)}</b><span class="meta">${esc((m[p.maker]||{}).name||'')} · ${fmtC(p.priceUsd*(RA.fx[ROI.cur]||1))}</span>${labor?`<span>${esc(t('roiPay'))}: <b>${c.pay?Math.round(c.pay)+' '+t('roiMo'):'—'}</b></span><span>${esc(t('roiR5'))}: <b>${c.roi5!=null?Math.round(c.roi5)+'%':'—'}</b></span>`:''}${safe(p.buy||p.source)?`<a class="linkbtn" href="${esc(p.buy||p.source)}" target="_blank" rel="noopener">${esc(t('roiMaker'))} ↗</a>`:''}</div>`}).join('')}</div><button type="button" class="go roicmp" data-roicmp="${C.map(p=>p.id).join(',')}">${esc(t('roiCmp'))} →</button>`}
 function roiLeadForm(){if(ROI.sent)return `<p class="roiok">${esc(t('roiThanks'))}</p>`;return `<form class="roilead" id="roiLead" novalidate><b>${esc(t('roiLeadH'))}</b><input id="rlName" placeholder="${esc(t('roiLName'))}" autocomplete="name"><input id="rlEmail" type="email" placeholder="E-mail" autocomplete="email"><input id="rlCo" placeholder="${esc(t('roiLCo'))}" autocomplete="organization"><label class="jacons"><input type="checkbox" id="rlOk"> <span>${esc(t('roiLOk'))}</span></label><button class="go" type="submit">${esc(t('roiLGo'))}</button><span class="meta" id="rlMsg" role="status"></span></form>`}
-function renderRoi(){roiInit();if(!ROI.curSet){ROI.cur={hu:'HUF',es:'MXN',pt:'BRL',zh:'CNY',de:'EUR',fr:'EUR'}[LANG]||'USD';ROI.curSet=1}const box=PAGE==='roi'?$('roibox2'):$('roibox');if(!box)return;roiStart();
+function renderRoi(){roiInit();if(ROI.wage==null&&!ROI.curUser){ROI.cur={hu:'HUF',es:'MXN',pt:'BRL',zh:'CNY',de:'EUR',fr:'EUR'}[LANG]||'USD'}const box=PAGE==='roi'?$('roibox2'):$('roibox');if(!box)return;roiStart();
+  ROI.log.forEach(x=>{if(x.tr)x.text=x.tr()});
+  if(roiAiOn()&&!ROI.done&&!ROI.busy&&ROI.aiLang&&ROI.aiLang!==LANG&&!ROI.log.some(x=>x.who==='me'&&!x.tr)){ROI.aiLang=LANG;ROI.aiChoices=[];ROI.log=ROI.log.filter(x=>!x.raw);roiAiSend('(The visitor chose: robot for a business / for work. Send the opening and continue the discovery.)',true);return}
   const k=ROI_STEPS[ROI.step],last=ROI.log[ROI.log.length-1];
   const chips=!ROI.done&&ROI.path!=='home'&&k&&k!=='wage'?`<div class="caps roichips">${roiChips(k).map(([v,l])=>`<button type="button" class="cap" data-roi="${k}" data-v="${v}">${esc(l)}</button>`).join('')}</div>`:'';
   const free=!ROI.done&&!ROI.path&&k==='who'&&window.BOR_AI?`<form class="roiwage" id="roiFreeF"><input id="roiFreeT" autocomplete="off" placeholder="${esc(t('roiFreePh'))}"><button class="go" type="submit">→</button></form>`:'';
@@ -509,13 +515,13 @@ document.addEventListener('input',e=>{const f=e.target.dataset&&e.target.dataset
   const el=document.activeElement,id=f;renderRoiCalc();const n=document.querySelector(`[data-rc="${id}"]`);if(n&&el&&el.dataset.rc===id){n.focus();const L=n.value.length;try{n.setSelectionRange(L,L)}catch(_){}}});
 /* AI discovery mode: active when window.BOR_AI holds the chat endpoint URL; falls back to the scripted questions on any error */
 function roiAiOn(){return !!window.BOR_AI&&ROI.ai!==false&&ROI.path==='biz'}
-async function roiAiSend(text,hidden){ROI.busy=true;if(!hidden)ROI.log.push({who:'me',text});renderRoi();
+async function roiAiSend(text,hidden){ROI.busy=true;ROI.aiLang=LANG;if(!hidden)ROI.log.push({who:'me',text});renderRoi();
   const msgs=[];ROI.log.forEach(x=>{if(x.res)return;msgs.push({role:x.who==='me'?'user':'assistant',content:x.raw||x.text})});if(hidden)msgs.push({role:'user',content:text});
   try{const r=await fetch(window.BOR_AI,{method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify({lang:LANG,messages:msgs.slice(-24),sid:ROI.sid||(ROI.sid=Math.random().toString(36).slice(2))})});
     const d=await r.json();if(!d||!d.ok||!d.text)throw new Error(d&&d.code||'bad');
     let t=d.text;ROI.aiChoices=[];
     t=t.replace(/\[CHOICES\]([\s\S]*?)(?:\[\/CHOICES\]|\[\/?C?H?O?I?C?E?S?$|$)/g,(m,c)=>{ROI.aiChoices=c.split('|').map(s=>s.trim()).filter(Boolean).slice(0,6);return''});
-    t=t.replace(/\[ROI:(\w+)=([^\]]+)\]/g,(m,k,v)=>{v=v.trim();if(k==='task'&&ROI_USE[v])ROI.task=v;else if(k==='cur'&&RA.fx[v])ROI.cur=v;else if(k==='mode')ROI.mode=v;else if(['fte','shifts','days','wage'].includes(k)&&+v>0)ROI[k]=+v;return''});
+    t=t.replace(/\[ROI:(\w+)=([^\]]+)\]/g,(m,k,v)=>{v=v.trim();if(k==='task'&&ROI_USE[v])ROI.task=v;else if(k==='cur'&&RA.fx[v]){ROI.cur=v;ROI.curUser=1}else if(k==='mode')ROI.mode=v;else if(['fte','shifts','days','wage'].includes(k)&&+v>0)ROI[k]=+v;return''});
     const ready=/\[ROI_READY\]/.test(t);t=t.replace(/\[ROI_READY\]/g,'').replace(/\n{3,}/g,'\n\n').trim();
     if(t)ROI.log.push({who:'bot',text:t,raw:d.text});if(ready&&!ROI.done)roiFinish();
   }catch(e){ROI.ai=false;if(!ROI.log.some(x=>x.k&&x.k!=='who')){roiAsk()}}

@@ -113,3 +113,8 @@ details.full{margin-top:22px}details.full summary{cursor:pointer;color:var(--mut
 .cap:hover .ic .d1,.cap[aria-pressed=true] .ic .d1{animation:blink 1.2s infinite}.cap:hover .ic .d2,.cap[aria-pressed=true] .ic .d2{animation:blink 1.2s .3s infinite}.cap:hover .ic .d3,.cap[aria-pressed=true] .ic .d3{animation:blink 1.2s .6s infinite}
 .cap:hover .ic .cur,.cap[aria-pressed=true] .ic .cur{animation:blink 1s steps(1) infinite}.cap:hover .ic .bx,.cap[aria-pressed=true] .ic .bx{animation:bob 1s ease-in-out infinite}
 @media(prefers-reduced-motion:reduce){.ic *{animation:none!important}}
+.langs{flex-wrap:nowrap;justify-content:safe flex-end!important;overflow-x:auto;min-width:0;max-width:100%;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.langs::-webkit-scrollbar{display:none}
+.langs button{flex:none;white-space:nowrap}
+@media(max-width:700px){.langs{justify-content:safe center!important;gap:3px}.langs button{padding:5px 9px}}
+@media(max-width:900px){.hub>.roibox{max-height:none;min-height:0}}

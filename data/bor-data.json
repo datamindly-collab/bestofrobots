@@ -1,5 +1,5 @@
 {
- "exportedAt": "2026-12-03T01:25:59.050Z",
+ "exportedAt": "2026-12-14T18:39:07.000Z",
  "actors": [
   {
    "id": "agibot",
@@ -4527,6 +4527,898 @@
     }
    },
    "web": "https://www.zeroth0.com"
+  },
+  {
+   "id": "blackforest",
+   "name": "Black Forest Labs",
+   "country": "Németország",
+   "city": "Freiburg",
+   "lat": 47.99,
+   "lng": 7.85,
+   "roles": [
+    "terbeli"
+   ],
+   "size": 2,
+   "desc": "Német képgeneráló MI-labor, amely a Mimic felvásárlásával robotikai részleget indított.",
+   "tr": {
+    "en": {
+     "country": "Germany",
+     "city": "Freiburg",
+     "desc": "German image-generation AI lab that started a robotics division by acquiring Mimic."
+    },
+    "es": {
+     "country": "Alemania",
+     "city": "Friburgo",
+     "desc": "Laboratorio alemán de IA generativa de imágenes que creó una división de robótica al adquirir Mimic."
+    },
+    "de": {
+     "country": "Deutschland",
+     "city": "Freiburg",
+     "desc": "Deutsches KI-Labor für Bildgenerierung, das durch die Übernahme von Mimic eine Robotiksparte gestartet hat."
+    },
+    "fr": {
+     "country": "Allemagne",
+     "city": "Fribourg-en-Brisgau",
+     "desc": "Laboratoire allemand d’IA générative d’images qui a créé une division robotique en rachetant Mimic."
+    },
+    "pt": {
+     "country": "Alemanha",
+     "city": "Friburgo",
+     "desc": "Laboratório alemão de IA generativa de imagens que criou uma divisão de robótica ao adquirir a Mimic."
+    },
+    "zh": {
+     "country": "德国",
+     "city": "弗赖堡",
+     "desc": "德国图像生成人工智能实验室，通过收购 Mimic 组建机器人部门。"
+    }
+   }
+  },
+  {
+   "id": "bme",
+   "city": "Budapest",
+   "country": "Magyarország",
+   "desc": "Lehetséges tudományos partner.",
+   "internal": true,
+   "lat": 47.48,
+   "lng": 19.06,
+   "name": "BME",
+   "roles": [
+    "oktatas"
+   ],
+   "size": 1
+  },
+  {
+   "id": "bor_bud",
+   "city": "Budapest",
+   "country": "Magyarország",
+   "desc": "Tervezett szerviz-, betanító és képzési pont.",
+   "internal": true,
+   "lat": 47.49,
+   "lng": 19.08,
+   "name": "BestOfRobots Budapest (tervezett)",
+   "roles": [
+    "bestofrobots",
+    "szerviz",
+    "oktatas"
+   ],
+   "size": 1
+  },
+  {
+   "id": "bor_gdl",
+   "city": "Guadalajara",
+   "country": "Mexikó",
+   "desc": "Tervezett szerviz-, betanító és képzési pont.",
+   "internal": true,
+   "lat": 20.67,
+   "lng": -103.35,
+   "name": "BestOfRobots Guadalajara (tervezett)",
+   "roles": [
+    "bestofrobots",
+    "szerviz",
+    "oktatas"
+   ],
+   "size": 1
+  },
+  {
+   "id": "cpr",
+   "city": "Mexikóváros",
+   "country": "Mexikó",
+   "desc": "Elektronikai javító franchise; lehetséges bolt-a-boltban partner.",
+   "internal": true,
+   "lat": 19.43,
+   "lng": -99.13,
+   "name": "CPR Cell Phone Repair",
+   "roles": [
+    "szerviz"
+   ],
+   "size": 1
+  },
+  {
+   "id": "flexion",
+   "city": "Zürich",
+   "country": "Svájc",
+   "desc": "Zürichi cég, amely más gyártók hardverére épít robotvezérlő „agyat”; szimulációban tanított készségmotorja a FUSE.",
+   "lat": 47.37,
+   "lng": 8.54,
+   "name": "Flexion Robotics",
+   "roles": [
+    "beszallito",
+    "terbeli"
+   ],
+   "size": 2,
+   "tr": {
+    "de": {
+     "city": "Zürich",
+     "country": "Schweiz",
+     "desc": "Zürcher Firma, die ein Roboter-„Gehirn“ für die Hardware anderer Hersteller entwickelt; ihre in Simulation trainierte Skill-Engine heißt FUSE."
+    },
+    "en": {
+     "city": "Zurich",
+     "country": "Switzerland",
+     "desc": "Zurich company building a robot “brain” that runs on other makers’ hardware; its simulation-trained skill engine is called FUSE."
+    },
+    "es": {
+     "city": "Zúrich",
+     "country": "Suiza",
+     "desc": "Empresa de Zúrich que desarrolla un «cerebro» de robot sobre hardware de otros fabricantes; su motor de habilidades entrenado en simulación se llama FUSE."
+    },
+    "fr": {
+     "city": "Zurich",
+     "country": "Suisse",
+     "desc": "Société zurichoise qui développe un « cerveau » de robot tournant sur le matériel d’autres fabricants ; son moteur de compétences entraîné en simulation s’appelle FUSE."
+    },
+    "pt": {
+     "city": "Zurique",
+     "country": "Suíça",
+     "desc": "Empresa de Zurique que desenvolve um “cérebro” de robô para o hardware de outros fabricantes; seu motor de habilidades treinado em simulação chama-se FUSE."
+    },
+    "zh": {
+     "city": "苏黎世",
+     "country": "瑞士",
+     "desc": "苏黎世公司，为其他厂商的硬件开发机器人“大脑”；其仿真训练的技能引擎名为 FUSE。"
+    }
+   },
+   "web": "https://flexion.ai"
+  },
+  {
+   "id": "generativebionics",
+   "name": "Generative Bionics",
+   "country": "Olaszország",
+   "city": "Genova",
+   "lat": 44.41,
+   "lng": 8.93,
+   "roles": [
+    "gyarto"
+   ],
+   "size": 2,
+   "desc": "Olasz humanoidgyártó; a GENE.01 sorozatgyártásba került.",
+   "tr": {
+    "en": {
+     "country": "Italy",
+     "city": "Genoa",
+     "desc": "Italian humanoid maker whose GENE.01 has entered batch production."
+    },
+    "es": {
+     "country": "Italia",
+     "city": "Génova",
+     "desc": "Fabricante italiano de humanoides cuyo GENE.01 ya se produce por lotes."
+    },
+    "de": {
+     "country": "Italien",
+     "city": "Genua",
+     "desc": "Italienischer Humanoidenhersteller, dessen GENE.01 in die Serienfertigung in Losen gegangen ist."
+    },
+    "fr": {
+     "country": "Italie",
+     "city": "Gênes",
+     "desc": "Fabricant italien d’humanoïdes dont le GENE.01 est produit par lots."
+    },
+    "pt": {
+     "country": "Itália",
+     "city": "Gênova",
+     "desc": "Fabricante italiano de humanoides cujo GENE.01 entrou em produção em lotes."
+    },
+    "zh": {
+     "country": "意大利",
+     "city": "热那亚",
+     "desc": "意大利人形机器人制造商，其 GENE.01 已进入批量生产。"
+    }
+   }
+  },
+  {
+   "id": "koid",
+   "name": "KOID HUB (KraneShares)",
+   "country": "USA",
+   "city": "New York",
+   "lat": 40.72,
+   "lng": -74.0,
+   "roles": [
+    "forgalmazo"
+   ],
+   "size": 1,
+   "desc": "Időszakos humanoid-bemutatóterem és üzlet a SoHóban, 2027. január 15-ig.",
+   "web": "https://koidhub.com",
+   "tr": {
+    "en": {
+     "country": "United States",
+     "city": "New York",
+     "desc": "Pop-up humanoid showroom and shop in SoHo, open until 15 January 2027."
+    },
+    "es": {
+     "country": "Estados Unidos",
+     "city": "Nueva York",
+     "desc": "Sala de exhibición y tienda temporal de humanoides en SoHo, abierta hasta el 15 de enero de 2027."
+    },
+    "de": {
+     "country": "Vereinigte Staaten",
+     "city": "New York",
+     "desc": "Temporärer Humanoiden-Showroom mit Verkauf in SoHo, bis 15. Januar 2027."
+    },
+    "fr": {
+     "country": "États-Unis",
+     "city": "New York",
+     "desc": "Showroom-boutique éphémère d’humanoïdes à SoHo, jusqu’au 15 janvier 2027."
+    },
+    "pt": {
+     "country": "Estados Unidos",
+     "city": "Nova York",
+     "desc": "Showroom e loja temporária de humanoides no SoHo, até 15 de janeiro de 2027."
+    },
+    "zh": {
+     "country": "美国",
+     "city": "纽约",
+     "desc": "位于 SoHo 的人形机器人快闪展厅兼商店，开放至 2027 年 1 月 15 日。"
+    }
+   }
+  },
+  {
+   "id": "laptophardware",
+   "city": "Budapest",
+   "country": "Magyarország",
+   "desc": "A legnagyobb márkafüggetlen laptopszerviz Magyarországon; lehetséges bolt-a-boltban partner.",
+   "internal": true,
+   "lat": 47.47,
+   "lng": 19.1,
+   "name": "Laptophardware",
+   "roles": [
+    "szerviz"
+   ],
+   "size": 1
+  },
+  {
+   "id": "lingyi",
+   "name": "Lingyi iSmart",
+   "country": "Kína",
+   "city": "Tungkuan",
+   "lat": 23.02,
+   "lng": 113.75,
+   "roles": [
+    "beszallito",
+    "ugyfel"
+   ],
+   "size": 3,
+   "desc": "Kínai szerződéses gyártó: AgiBot robotokat szerel össze és saját gyártósorán is használja őket.",
+   "tr": {
+    "en": {
+     "country": "China",
+     "city": "Dongguan",
+     "desc": "Chinese contract manufacturer that assembles AgiBot robots and also uses them on its own lines."
+    },
+    "es": {
+     "country": "China",
+     "city": "Dongguan",
+     "desc": "Fabricante por contrato chino que ensambla robots AgiBot y también los usa en sus líneas."
+    },
+    "de": {
+     "country": "China",
+     "city": "Dongguan",
+     "desc": "Chinesischer Auftragsfertiger, der AgiBot-Roboter montiert und in eigenen Linien einsetzt."
+    },
+    "fr": {
+     "country": "Chine",
+     "city": "Dongguan",
+     "desc": "Sous-traitant chinois qui assemble des robots AgiBot et les utilise aussi sur ses lignes."
+    },
+    "pt": {
+     "country": "China",
+     "city": "Dongguan",
+     "desc": "Fabricante terceirizado chinês que monta robôs AgiBot e também os usa em suas linhas."
+    },
+    "zh": {
+     "country": "中国",
+     "city": "东莞",
+     "desc": "中国代工制造商，既组装智元机器人，也在自有产线上使用。"
+    }
+   }
+  },
+  {
+   "id": "lute",
+   "city": "Varsó",
+   "country": "Lengyelország",
+   "desc": "Varsói és kaliforniai startup, amely saját tapintószenzorokkal és tapintásérzékelő robotmodellekkel dolgozik; 2026 novemberében 20 millió dollárt gyűjtött.",
+   "lat": 52.23,
+   "lng": 21.01,
+   "name": "Lute",
+   "roles": [
+    "beszallito",
+    "terbeli"
+   ],
+   "size": 1,
+   "tr": {
+    "de": {
+     "city": "Warschau",
+     "country": "Polen",
+     "desc": "Start-up aus Warschau und Kalifornien mit eigenen Tastsensoren und tastfähigen Robotermodellen; sammelte im November 2026 20 Mio. Dollar ein."
+    },
+    "en": {
+     "city": "Warsaw",
+     "country": "Poland",
+     "desc": "Warsaw and California startup working on its own tactile sensors and touch-aware robot models; raised $20 million in November 2026."
+    },
+    "es": {
+     "city": "Varsovia",
+     "country": "Polonia",
+     "desc": "Startup de Varsovia y California con sensores táctiles propios y modelos de robots con sentido del tacto; captó 20 millones de dólares en noviembre de 2026."
+    },
+    "fr": {
+     "city": "Varsovie",
+     "country": "Pologne",
+     "desc": "Startup de Varsovie et de Californie développant ses propres capteurs tactiles et modèles de robots dotés du toucher ; a levé 20 M$ en novembre 2026."
+    },
+    "pt": {
+     "city": "Varsóvia",
+     "country": "Polônia",
+     "desc": "Startup de Varsóvia e da Califórnia com sensores táteis próprios e modelos de robôs com tato; captou US$ 20 milhões em novembro de 2026."
+    },
+    "zh": {
+     "city": "华沙",
+     "country": "波兰",
+     "desc": "华沙与加州的初创公司，自研触觉传感器和具备触觉的机器人模型；2026 年 11 月融资 2000 万美元。"
+    }
+   },
+   "web": "https://lute.one"
+  },
+  {
+   "id": "lyte",
+   "name": "Lyte",
+   "country": "USA",
+   "city": "Sunnyvale",
+   "lat": 37.37,
+   "lng": -122.04,
+   "roles": [
+    "terbeli",
+    "beszallito"
+   ],
+   "size": 2,
+   "desc": "Érzékelési technológiát és valós terekből szimulációt készítő munkafolyamatot fejleszt.",
+   "web": "https://lyte.ai",
+   "tr": {
+    "en": {
+     "country": "United States",
+     "city": "Sunnyvale",
+     "desc": "Perception company that turns scans of real sites into simulation-ready environments."
+    },
+    "es": {
+     "country": "Estados Unidos",
+     "city": "Sunnyvale",
+     "desc": "Empresa de percepción que convierte escaneos de sitios reales en entornos listos para simulación."
+    },
+    "de": {
+     "country": "Vereinigte Staaten",
+     "city": "Sunnyvale",
+     "desc": "Wahrnehmungstechnik-Firma, die Scans realer Standorte in simulationsfähige Umgebungen verwandelt."
+    },
+    "fr": {
+     "country": "États-Unis",
+     "city": "Sunnyvale",
+     "desc": "Entreprise de perception qui transforme des scans de sites réels en environnements de simulation."
+    },
+    "pt": {
+     "country": "Estados Unidos",
+     "city": "Sunnyvale",
+     "desc": "Empresa de percepção que transforma escaneamentos de locais reais em ambientes de simulação."
+    },
+    "zh": {
+     "country": "美国",
+     "city": "森尼韦尔",
+     "desc": "感知技术公司，将真实场地扫描转化为可用于仿真的环境。"
+    }
+   }
+  },
+  {
+   "id": "memoriesai",
+   "name": "Memories.ai",
+   "country": "USA",
+   "city": "San Francisco",
+   "lat": 37.77,
+   "lng": -122.42,
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "desc": "Robottanításhoz használt, első személyű videókat címkéző modelleket fejleszt.",
+   "web": "https://memories.ai",
+   "tr": {
+    "en": {
+     "country": "United States",
+     "city": "San Francisco",
+     "desc": "Builds models that label first-person video used to train robots."
+    },
+    "es": {
+     "country": "Estados Unidos",
+     "city": "San Francisco",
+     "desc": "Desarrolla modelos que etiquetan video en primera persona para entrenar robots."
+    },
+    "de": {
+     "country": "Vereinigte Staaten",
+     "city": "San Francisco",
+     "desc": "Entwickelt Modelle, die Ich-Perspektiven-Videos für das Robotertraining annotieren."
+    },
+    "fr": {
+     "country": "États-Unis",
+     "city": "San Francisco",
+     "desc": "Développe des modèles qui annotent des vidéos à la première personne pour l’entraînement des robots."
+    },
+    "pt": {
+     "country": "Estados Unidos",
+     "city": "San Francisco",
+     "desc": "Desenvolve modelos que rotulam vídeos em primeira pessoa para treinar robôs."
+    },
+    "zh": {
+     "country": "美国",
+     "city": "旧金山",
+     "desc": "开发为机器人训练用第一视角视频做标注的模型。"
+    }
+   }
+  },
+  {
+   "id": "miit",
+   "name": "Kínai Ipari és Információtechnológiai Minisztérium (MIIT)",
+   "country": "Kína",
+   "city": "Peking",
+   "lat": 39.9,
+   "lng": 116.4,
+   "roles": [
+    "intezmeny"
+   ],
+   "size": 4,
+   "desc": "A kínai humanoidipar szabványait és etikai előírásait kidolgozó minisztérium.",
+   "tr": {
+    "en": {
+     "country": "China",
+     "city": "Beijing",
+     "desc": "Chinese ministry that drafts standards and ethics rules for humanoid robots."
+    },
+    "es": {
+     "country": "China",
+     "city": "Pekín",
+     "desc": "Ministerio chino que elabora normas y reglas éticas para robots humanoides."
+    },
+    "de": {
+     "country": "China",
+     "city": "Peking",
+     "desc": "Chinesisches Ministerium, das Normen und Ethikregeln für Humanoide erarbeitet."
+    },
+    "fr": {
+     "country": "Chine",
+     "city": "Pékin",
+     "desc": "Ministère chinois qui élabore les normes et règles éthiques des robots humanoïdes."
+    },
+    "pt": {
+     "country": "China",
+     "city": "Pequim",
+     "desc": "Ministério chinês que elabora normas e regras éticas para robôs humanoides."
+    },
+    "zh": {
+     "country": "中国",
+     "city": "北京",
+     "desc": "起草人形机器人标准与伦理规范的中国部委。"
+    }
+   }
+  },
+  {
+   "id": "mimic",
+   "name": "Mimic Robotics",
+   "country": "Svájc",
+   "city": "Zürich",
+   "lat": 47.37,
+   "lng": 8.54,
+   "roles": [
+    "terbeli"
+   ],
+   "size": 1,
+   "desc": "Az ETH Zürich kutatói által 2024-ben alapított startup ügyes kezes robotok betanítására; a Black Forest Labs felvásárolta.",
+   "tr": {
+    "en": {
+     "country": "Switzerland",
+     "city": "Zurich",
+     "desc": "Startup founded in 2024 by ETH Zurich researchers to train dexterous robots; acquired by Black Forest Labs."
+    },
+    "es": {
+     "country": "Suiza",
+     "city": "Zúrich",
+     "desc": "Startup fundada en 2024 por investigadores de ETH Zúrich para entrenar robots diestros; adquirida por Black Forest Labs."
+    },
+    "de": {
+     "country": "Schweiz",
+     "city": "Zürich",
+     "desc": "2024 von ETH-Forschern gegründetes Start-up für das Training geschickter Roboter; von Black Forest Labs übernommen."
+    },
+    "fr": {
+     "country": "Suisse",
+     "city": "Zurich",
+     "desc": "Start-up fondée en 2024 par des chercheurs de l’ETH Zurich pour entraîner des robots habiles ; rachetée par Black Forest Labs."
+    },
+    "pt": {
+     "country": "Suíça",
+     "city": "Zurique",
+     "desc": "Startup fundada em 2024 por pesquisadores da ETH Zurique para treinar robôs habilidosos; adquirida pela Black Forest Labs."
+    },
+    "zh": {
+     "country": "瑞士",
+     "city": "苏黎世",
+     "desc": "由苏黎世联邦理工学院研究人员于 2024 年创办、专注灵巧机器人训练的初创公司，已被 Black Forest Labs 收购。"
+    }
+   }
+  },
+  {
+   "id": "noblemachines",
+   "name": "Noble Machines",
+   "country": "USA",
+   "city": "Sunnyvale",
+   "lat": 37.37,
+   "lng": -122.04,
+   "roles": [
+    "gyarto"
+   ],
+   "size": 1,
+   "desc": "Ipari munkára szánt Moby humanoidot fejlesztő kaliforniai startup.",
+   "web": "https://noblemachines.ai",
+   "tr": {
+    "en": {
+     "country": "United States",
+     "city": "Sunnyvale",
+     "desc": "California startup developing the Moby humanoid for industrial work."
+    },
+    "es": {
+     "country": "Estados Unidos",
+     "city": "Sunnyvale",
+     "desc": "Startup californiana que desarrolla el humanoide Moby para trabajo industrial."
+    },
+    "de": {
+     "country": "Vereinigte Staaten",
+     "city": "Sunnyvale",
+     "desc": "Kalifornisches Start-up, das den Humanoiden Moby für Industriearbeit entwickelt."
+    },
+    "fr": {
+     "country": "États-Unis",
+     "city": "Sunnyvale",
+     "desc": "Start-up californienne qui développe l’humanoïde Moby pour l’industrie."
+    },
+    "pt": {
+     "country": "Estados Unidos",
+     "city": "Sunnyvale",
+     "desc": "Startup da Califórnia que desenvolve o humanoide Moby para trabalho industrial."
+    },
+    "zh": {
+     "country": "美国",
+     "city": "森尼韦尔",
+     "desc": "开发面向工业作业的 Moby 人形机器人的加州初创公司。"
+    }
+   }
+  },
+  {
+   "id": "norinco",
+   "name": "Norinco",
+   "country": "Kína",
+   "city": "Peking",
+   "lat": 39.9,
+   "lng": 116.4,
+   "roles": [
+    "gyarto"
+   ],
+   "size": 2,
+   "desc": "Kínai állami védelmi ipari vállalat, amely páncélozott humanoidot mutatott be.",
+   "tr": {
+    "en": {
+     "country": "China",
+     "city": "Beijing",
+     "desc": "Chinese state defence company that showed an armoured humanoid."
+    },
+    "es": {
+     "country": "China",
+     "city": "Pekín",
+     "desc": "Empresa estatal china de defensa que presentó un humanoide blindado."
+    },
+    "de": {
+     "country": "China",
+     "city": "Peking",
+     "desc": "Chinesischer staatlicher Rüstungskonzern, der einen gepanzerten Humanoiden vorstellte."
+    },
+    "fr": {
+     "country": "Chine",
+     "city": "Pékin",
+     "desc": "Groupe public chinois de défense qui a présenté un humanoïde blindé."
+    },
+    "pt": {
+     "country": "China",
+     "city": "Pequim",
+     "desc": "Estatal chinesa de defesa que apresentou um humanoide blindado."
+    },
+    "zh": {
+     "country": "中国",
+     "city": "北京",
+     "desc": "展示装甲人形机器人的中国国有军工企业。"
+    }
+   }
+  },
+  {
+   "id": "obuda",
+   "city": "Budapest",
+   "country": "Magyarország",
+   "desc": "Lehetséges tudományos partner.",
+   "internal": true,
+   "lat": 47.53,
+   "lng": 19.04,
+   "name": "Óbudai Egyetem",
+   "roles": [
+    "oktatas"
+   ],
+   "size": 1
+  },
+  {
+   "id": "sztaki",
+   "city": "Budapest",
+   "country": "Magyarország",
+   "desc": "Kutatóintézet, lehetséges tudományos partner.",
+   "internal": true,
+   "lat": 47.51,
+   "lng": 19.02,
+   "name": "HUN-REN SZTAKI",
+   "roles": [
+    "oktatas",
+    "intezmeny"
+   ],
+   "size": 1
+  },
+  {
+   "id": "ti5",
+   "name": "Ti5 Robot",
+   "country": "Kína",
+   "city": "Sanghaj",
+   "lat": 31.23,
+   "lng": 121.47,
+   "roles": [
+    "beszallito"
+   ],
+   "size": 2,
+   "desc": "Humanoidokhoz ízületi modulokat gyártó sanghaji beszállító.",
+   "tr": {
+    "en": {
+     "country": "China",
+     "city": "Shanghai",
+     "desc": "Shanghai supplier of joint modules for humanoids."
+    },
+    "es": {
+     "country": "China",
+     "city": "Shanghái",
+     "desc": "Proveedor de Shanghái de módulos articulares para humanoides."
+    },
+    "de": {
+     "country": "China",
+     "city": "Shanghai",
+     "desc": "Zulieferer aus Shanghai für Gelenkmodule von Humanoiden."
+    },
+    "fr": {
+     "country": "Chine",
+     "city": "Shanghai",
+     "desc": "Fournisseur shanghaïen de modules d’articulation pour humanoïdes."
+    },
+    "pt": {
+     "country": "China",
+     "city": "Xangai",
+     "desc": "Fornecedor de Xangai de módulos de junta para humanoides."
+    },
+    "zh": {
+     "country": "中国",
+     "city": "上海",
+     "desc": "上海的人形机器人关节模组供应商。"
+    }
+   }
+  },
+  {
+   "id": "udg",
+   "city": "Guadalajara",
+   "country": "Mexikó",
+   "desc": "Lehetséges tudományos partner Guadalajarában.",
+   "internal": true,
+   "lat": 20.69,
+   "lng": -103.32,
+   "name": "Universidad de Guadalajara",
+   "roles": [
+    "oktatas"
+   ],
+   "size": 1
+  },
+  {
+   "id": "uma",
+   "name": "UMA",
+   "country": "Franciaország",
+   "city": "Párizs",
+   "lat": 48.86,
+   "lng": 2.35,
+   "roles": [
+    "gyarto"
+   ],
+   "size": 1,
+   "desc": "Párizsi humanoid startup, amely saját ínhajtású kezet fejleszt ipari humanoidjához.",
+   "tr": {
+    "en": {
+     "country": "France",
+     "city": "Paris",
+     "desc": "Paris humanoid startup building its own tendon-driven hand for its industrial robot."
+    },
+    "es": {
+     "country": "Francia",
+     "city": "París",
+     "desc": "Startup parisina de humanoides que desarrolla su propia mano accionada por tendones para su robot industrial."
+    },
+    "de": {
+     "country": "Frankreich",
+     "city": "Paris",
+     "desc": "Pariser Humanoiden-Start-up mit eigener sehnengetriebener Hand für seinen Industrieroboter."
+    },
+    "fr": {
+     "country": "France",
+     "city": "Paris",
+     "desc": "Start-up parisienne d’humanoïdes qui développe sa propre main à tendons pour son robot industriel."
+    },
+    "pt": {
+     "country": "França",
+     "city": "Paris",
+     "desc": "Startup parisiense de humanoides que desenvolve sua própria mão acionada por tendões para o robô industrial."
+    },
+    "zh": {
+     "country": "法国",
+     "city": "巴黎",
+     "desc": "巴黎人形机器人初创公司，为其工业机器人自研腱驱动灵巧手。"
+    }
+   }
+  },
+  {
+   "id": "wandercraft",
+   "name": "Wandercraft",
+   "country": "Franciaország",
+   "city": "Párizs",
+   "lat": 48.86,
+   "lng": 2.35,
+   "roles": [
+    "gyarto"
+   ],
+   "size": 2,
+   "desc": "Francia robotikai cég; Calvin humanoidja a Renault douai-i gyárában dolgozik.",
+   "tr": {
+    "en": {
+     "country": "France",
+     "city": "Paris",
+     "desc": "French robotics company whose Calvin humanoid works at Renault’s Douai plant."
+    },
+    "es": {
+     "country": "Francia",
+     "city": "París",
+     "desc": "Empresa francesa de robótica cuyo humanoide Calvin trabaja en la planta de Renault en Douai."
+    },
+    "de": {
+     "country": "Frankreich",
+     "city": "Paris",
+     "desc": "Französisches Robotikunternehmen, dessen Humanoide Calvin im Renault-Werk Douai arbeitet."
+    },
+    "fr": {
+     "country": "France",
+     "city": "Paris",
+     "desc": "Entreprise française de robotique dont l’humanoïde Calvin travaille à l’usine Renault de Douai."
+    },
+    "pt": {
+     "country": "França",
+     "city": "Paris",
+     "desc": "Empresa francesa de robótica cujo humanoide Calvin trabalha na fábrica da Renault em Douai."
+    },
+    "zh": {
+     "country": "法国",
+     "city": "巴黎",
+     "desc": "法国机器人公司，其 Calvin 人形机器人在雷诺杜埃工厂工作。"
+    }
+   }
+  },
+  {
+   "id": "worldmechanics",
+   "name": "World Mechanics",
+   "country": "USA",
+   "city": "San Francisco",
+   "lat": 37.77,
+   "lng": -122.42,
+   "roles": [
+    "terbeli"
+   ],
+   "size": 1,
+   "desc": "A fizikai MI-modellek működésének megértését célzó startup, 30 millió dolláros pre-seed körrel.",
+   "tr": {
+    "en": {
+     "country": "United States",
+     "city": "San Francisco",
+     "desc": "Startup working to explain how physical AI models behave, with a $30M pre-seed."
+    },
+    "es": {
+     "country": "Estados Unidos",
+     "city": "San Francisco",
+     "desc": "Startup que busca explicar cómo actúan los modelos de IA física, con una ronda pre-seed de 30 M USD."
+    },
+    "de": {
+     "country": "Vereinigte Staaten",
+     "city": "San Francisco",
+     "desc": "Start-up, das das Verhalten physischer KI-Modelle erklärbar machen will; Pre-Seed über 30 Mio. USD."
+    },
+    "fr": {
+     "country": "États-Unis",
+     "city": "San Francisco",
+     "desc": "Start-up qui cherche à expliquer le comportement des modèles d’IA physique, avec un pré-amorçage de 30 M$."
+    },
+    "pt": {
+     "country": "Estados Unidos",
+     "city": "San Francisco",
+     "desc": "Startup que busca explicar o comportamento de modelos de IA física, com pré-seed de US$ 30 milhões."
+    },
+    "zh": {
+     "country": "美国",
+     "city": "旧金山",
+     "desc": "致力于解释物理人工智能模型行为的初创公司，完成 3000 万美元种子前融资。"
+    }
+   }
+  },
+  {
+   "id": "xsens",
+   "name": "Xsens",
+   "country": "Hollandia",
+   "city": "Enschede",
+   "lat": 52.22,
+   "lng": 6.89,
+   "roles": [
+    "beszallito"
+   ],
+   "size": 2,
+   "desc": "Mozgásrögzítő rendszerek, amelyek adatait humanoidok tanításához és távvezérléséhez használják.",
+   "tr": {
+    "en": {
+     "country": "Netherlands",
+     "city": "Enschede",
+     "desc": "Motion-capture systems whose data is used to train and teleoperate humanoids."
+    },
+    "es": {
+     "country": "Países Bajos",
+     "city": "Enschede",
+     "desc": "Sistemas de captura de movimiento cuyos datos sirven para entrenar y teleoperar humanoides."
+    },
+    "de": {
+     "country": "Niederlande",
+     "city": "Enschede",
+     "desc": "Motion-Capture-Systeme, deren Daten zum Trainieren und Fernsteuern von Humanoiden dienen."
+    },
+    "fr": {
+     "country": "Pays-Bas",
+     "city": "Enschede",
+     "desc": "Systèmes de capture de mouvement dont les données servent à entraîner et téléopérer des humanoïdes."
+    },
+    "pt": {
+     "country": "Países Baixos",
+     "city": "Enschede",
+     "desc": "Sistemas de captura de movimento cujos dados servem para treinar e teleoperar humanoides."
+    },
+    "zh": {
+     "country": "荷兰",
+     "city": "恩斯赫德",
+     "desc": "动作捕捉系统，其数据用于人形机器人训练与遥操作。"
+    }
+   }
   }
  ],
  "links": [
@@ -5256,6 +6148,325 @@
      "label": "收购"
     }
    }
+  },
+  {
+   "id": "l100",
+   "from": "agibot",
+   "to": "miit",
+   "type": "partner",
+   "label": "Részt vett az etikai szabványtervezet kidolgozásában",
+   "tr": {
+    "en": {
+     "label": "Helped draft the ethics standard"
+    },
+    "es": {
+     "label": "Participó en el proyecto de norma ética"
+    },
+    "de": {
+     "label": "Wirkte am Ethik-Normentwurf mit"
+    },
+    "fr": {
+     "label": "A contribué au projet de norme éthique"
+    },
+    "pt": {
+     "label": "Ajudou a redigir a norma ética"
+    },
+    "zh": {
+     "label": "参与起草伦理标准"
+    }
+   }
+  },
+  {
+   "id": "l101",
+   "from": "ubtech",
+   "to": "miit",
+   "type": "partner",
+   "label": "Részt vett az etikai szabványtervezet kidolgozásában",
+   "tr": {
+    "en": {
+     "label": "Helped draft the ethics standard"
+    },
+    "es": {
+     "label": "Participó en el proyecto de norma ética"
+    },
+    "de": {
+     "label": "Wirkte am Ethik-Normentwurf mit"
+    },
+    "fr": {
+     "label": "A contribué au projet de norme éthique"
+    },
+    "pt": {
+     "label": "Ajudou a redigir a norma ética"
+    },
+    "zh": {
+     "label": "参与起草伦理标准"
+    }
+   }
+  },
+  {
+   "id": "l26",
+   "from": "bor_gdl",
+   "label": "Tervezett szervizpartner",
+   "to": "syscom",
+   "type": "tervezett"
+  },
+  {
+   "id": "l27",
+   "from": "bor_bud",
+   "label": "Tervezett szervizpartner",
+   "to": "infuze",
+   "type": "tervezett"
+  },
+  {
+   "id": "l28",
+   "from": "bor_bud",
+   "label": "Tervezett bolt-a-boltban pont",
+   "to": "laptophardware",
+   "type": "tervezett"
+  },
+  {
+   "id": "l29",
+   "from": "bor_gdl",
+   "label": "Tervezett bolt-a-boltban pont",
+   "to": "cpr",
+   "type": "tervezett"
+  },
+  {
+   "id": "l30",
+   "from": "bor_gdl",
+   "label": "Tervezett tudományos partner",
+   "to": "udg",
+   "type": "tervezett"
+  },
+  {
+   "id": "l31",
+   "from": "bor_bud",
+   "label": "Tervezett tudományos partner",
+   "to": "bme",
+   "type": "tervezett"
+  },
+  {
+   "id": "l32",
+   "from": "bor_gdl",
+   "label": "Két párhuzamos piac",
+   "to": "bor_bud",
+   "type": "tervezett"
+  },
+  {
+   "id": "l92",
+   "from": "flexion",
+   "label": "Készségek betanítása Unitree H2 hardveren",
+   "to": "unitree",
+   "tr": {
+    "de": {
+     "label": "Fähigkeiten auf Unitree-H2-Hardware trainiert"
+    },
+    "en": {
+     "label": "Skills trained on Unitree H2 hardware"
+    },
+    "es": {
+     "label": "Habilidades entrenadas en hardware Unitree H2"
+    },
+    "fr": {
+     "label": "Compétences entraînées sur le matériel Unitree H2"
+    },
+    "pt": {
+     "label": "Habilidades treinadas em hardware Unitree H2"
+    },
+    "zh": {
+     "label": "在宇树 H2 硬件上训练技能"
+    }
+   },
+   "type": "partner"
+  },
+  {
+   "id": "l93",
+   "from": "blackforest",
+   "to": "mimic",
+   "type": "tulajdon",
+   "label": "Felvásárlás (2026. december)",
+   "tr": {
+    "en": {
+     "label": "Acquisition (December 2026)"
+    },
+    "es": {
+     "label": "Adquisición (diciembre 2026)"
+    },
+    "de": {
+     "label": "Übernahme (Dezember 2026)"
+    },
+    "fr": {
+     "label": "Acquisition (décembre 2026)"
+    },
+    "pt": {
+     "label": "Aquisição (dezembro de 2026)"
+    },
+    "zh": {
+     "label": "收购（2026 年 12 月）"
+    }
+   }
+  },
+  {
+   "id": "l94",
+   "from": "memoriesai",
+   "to": "onex",
+   "type": "beszallit",
+   "label": "Robottanító videóadat",
+   "tr": {
+    "en": {
+     "label": "Video data for robot training"
+    },
+    "es": {
+     "label": "Datos de video para entrenar robots"
+    },
+    "de": {
+     "label": "Videodaten fürs Robotertraining"
+    },
+    "fr": {
+     "label": "Données vidéo pour l’entraînement"
+    },
+    "pt": {
+     "label": "Dados de vídeo para treino"
+    },
+    "zh": {
+     "label": "机器人训练视频数据"
+    }
+   }
+  },
+  {
+   "id": "l95",
+   "from": "xsens",
+   "to": "nvidia",
+   "type": "partner",
+   "label": "Mozgásrögzítés az Isaac Capture-ben",
+   "tr": {
+    "en": {
+     "label": "Motion capture in Isaac Capture"
+    },
+    "es": {
+     "label": "Captura de movimiento en Isaac Capture"
+    },
+    "de": {
+     "label": "Motion Capture in Isaac Capture"
+    },
+    "fr": {
+     "label": "Capture de mouvement dans Isaac Capture"
+    },
+    "pt": {
+     "label": "Captura de movimento no Isaac Capture"
+    },
+    "zh": {
+     "label": "Isaac Capture 中的动作捕捉"
+    }
+   }
+  },
+  {
+   "id": "l96",
+   "from": "unitree",
+   "to": "koid",
+   "type": "forgalmaz",
+   "label": "Kiállított robotok",
+   "tr": {
+    "en": {
+     "label": "Robots on display"
+    },
+    "es": {
+     "label": "Robots en exhibición"
+    },
+    "de": {
+     "label": "Ausgestellte Roboter"
+    },
+    "fr": {
+     "label": "Robots exposés"
+    },
+    "pt": {
+     "label": "Robôs em exposição"
+    },
+    "zh": {
+     "label": "展出的机器人"
+    }
+   }
+  },
+  {
+   "id": "l97",
+   "from": "booster",
+   "to": "koid",
+   "type": "forgalmaz",
+   "label": "Kiállított robotok",
+   "tr": {
+    "en": {
+     "label": "Robots on display"
+    },
+    "es": {
+     "label": "Robots en exhibición"
+    },
+    "de": {
+     "label": "Ausgestellte Roboter"
+    },
+    "fr": {
+     "label": "Robots exposés"
+    },
+    "pt": {
+     "label": "Robôs em exposição"
+    },
+    "zh": {
+     "label": "展出的机器人"
+    }
+   }
+  },
+  {
+   "id": "l98",
+   "from": "agibot",
+   "to": "lingyi",
+   "type": "ugyfel",
+   "label": "Elf G2 a gyártósoron",
+   "tr": {
+    "en": {
+     "label": "Elf G2 on the production line"
+    },
+    "es": {
+     "label": "Elf G2 en la línea de producción"
+    },
+    "de": {
+     "label": "Elf G2 in der Fertigungslinie"
+    },
+    "fr": {
+     "label": "Elf G2 sur la ligne de production"
+    },
+    "pt": {
+     "label": "Elf G2 na linha de produção"
+    },
+    "zh": {
+     "label": "精灵 G2 进入产线"
+    }
+   }
+  },
+  {
+   "id": "l99",
+   "from": "unitree",
+   "to": "miit",
+   "type": "partner",
+   "label": "Részt vett az etikai szabványtervezet kidolgozásában",
+   "tr": {
+    "en": {
+     "label": "Helped draft the ethics standard"
+    },
+    "es": {
+     "label": "Participó en el proyecto de norma ética"
+    },
+    "de": {
+     "label": "Wirkte am Ethik-Normentwurf mit"
+    },
+    "fr": {
+     "label": "A contribué au projet de norme éthique"
+    },
+    "pt": {
+     "label": "Ajudou a redigir a norma ética"
+    },
+    "zh": {
+     "label": "参与起草伦理标准"
+    }
+   }
   }
  ],
  "metrics": [
@@ -5722,6 +6933,645 @@
      "chart": "2026年人形机器人风险投资（累计）"
     }
    }
+  },
+  {
+   "id": "m11",
+   "chart": "Globális humanoid-szállítás, negyedéves",
+   "label": "Globális humanoid-szállítás (legalább)",
+   "metric": "shipments_global_q3",
+   "period": "2026 3. negyedév",
+   "source": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+   "tr": {
+    "de": {
+     "chart": "Weltweite Humanoiden-Auslieferungen, quartalsweise",
+     "label": "Weltweite Humanoiden-Auslieferungen (mindestens)",
+     "period": "3. Quartal 2026",
+     "unit": "Stück"
+    },
+    "en": {
+     "chart": "Global humanoid shipments, quarterly",
+     "label": "Global humanoid shipments (at least)",
+     "period": "Q3 2026",
+     "unit": "units"
+    },
+    "es": {
+     "chart": "Envíos globales de humanoides, trimestral",
+     "label": "Envíos globales de humanoides (al menos)",
+     "period": "3T 2026",
+     "unit": "unidades"
+    },
+    "fr": {
+     "chart": "Livraisons mondiales d’humanoïdes, trimestrielles",
+     "label": "Livraisons mondiales d’humanoïdes (au moins)",
+     "period": "T3 2026",
+     "unit": "unités"
+    },
+    "pt": {
+     "chart": "Remessas globais de humanoides, trimestrais",
+     "label": "Remessas globais de humanoides (no mínimo)",
+     "period": "3º trimestre de 2026",
+     "unit": "unidades"
+    },
+    "zh": {
+     "chart": "全球人形机器人出货量（按季度）",
+     "label": "全球人形机器人出货量（不少于）",
+     "period": "2026 年第三季度",
+     "unit": "台"
+    }
+   },
+   "unit": "db",
+   "value": 16000
+  },
+  {
+   "id": "m12",
+   "chart": "Globális humanoid-szállítás, negyedéves",
+   "label": "Globális humanoid-szállítás, halmozott (legalább)",
+   "metric": "shipments_global_cum2026",
+   "period": "2026 szeptemberéig",
+   "source": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+   "tr": {
+    "de": {
+     "chart": "Weltweite Humanoiden-Auslieferungen, quartalsweise",
+     "label": "Weltweite Humanoiden-Auslieferungen, kumuliert (mindestens)",
+     "period": "bis September 2026",
+     "unit": "Stück"
+    },
+    "en": {
+     "chart": "Global humanoid shipments, quarterly",
+     "label": "Global humanoid shipments, cumulative (at least)",
+     "period": "through September 2026",
+     "unit": "units"
+    },
+    "es": {
+     "chart": "Envíos globales de humanoides, trimestral",
+     "label": "Envíos globales de humanoides, acumulados (al menos)",
+     "period": "hasta septiembre de 2026",
+     "unit": "unidades"
+    },
+    "fr": {
+     "chart": "Livraisons mondiales d’humanoïdes, trimestrielles",
+     "label": "Livraisons mondiales d’humanoïdes, cumulées (au moins)",
+     "period": "jusqu’à septembre 2026",
+     "unit": "unités"
+    },
+    "pt": {
+     "chart": "Remessas globais de humanoides, trimestrais",
+     "label": "Remessas globais de humanoides, acumuladas (no mínimo)",
+     "period": "até setembro de 2026",
+     "unit": "unidades"
+    },
+    "zh": {
+     "chart": "全球人形机器人出货量（按季度）",
+     "label": "全球人形机器人累计出货量（不少于）",
+     "period": "截至 2026 年 9 月",
+     "unit": "台"
+    }
+   },
+   "unit": "db",
+   "value": 38000
+  },
+  {
+   "id": "m13",
+   "actor": "agibot",
+   "chart": "Piaci részesedés gyártónként (%)",
+   "label": "Piaci részesedés a humanoid-szállításban",
+   "metric": "shipment_share",
+   "period": "2026 3. negyedév",
+   "source": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+   "tr": {
+    "de": {
+     "chart": "Marktanteil nach Hersteller (%)",
+     "label": "Anteil an den Humanoiden-Auslieferungen",
+     "period": "3. Quartal 2026",
+     "unit": "%"
+    },
+    "en": {
+     "chart": "Market share by maker (%)",
+     "label": "Share of humanoid shipments",
+     "period": "Q3 2026",
+     "unit": "%"
+    },
+    "es": {
+     "chart": "Cuota de mercado por fabricante (%)",
+     "label": "Cuota de los envíos de humanoides",
+     "period": "3T 2026",
+     "unit": "%"
+    },
+    "fr": {
+     "chart": "Part de marché par fabricant (%)",
+     "label": "Part des livraisons d’humanoïdes",
+     "period": "T3 2026",
+     "unit": "%"
+    },
+    "pt": {
+     "chart": "Participação de mercado por fabricante (%)",
+     "label": "Participação nas remessas de humanoides",
+     "period": "3º trimestre de 2026",
+     "unit": "%"
+    },
+    "zh": {
+     "chart": "各厂商市场份额（%）",
+     "label": "人形机器人出货份额",
+     "period": "2026 年第三季度",
+     "unit": "%"
+    }
+   },
+   "unit": "%",
+   "value": 28.8
+  },
+  {
+   "id": "m14",
+   "actor": "unitree",
+   "chart": "Piaci részesedés gyártónként (%)",
+   "label": "Piaci részesedés a humanoid-szállításban",
+   "metric": "shipment_share",
+   "period": "2026 3. negyedév",
+   "source": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+   "tr": {
+    "de": {
+     "chart": "Marktanteil nach Hersteller (%)",
+     "label": "Anteil an den Humanoiden-Auslieferungen",
+     "period": "3. Quartal 2026",
+     "unit": "%"
+    },
+    "en": {
+     "chart": "Market share by maker (%)",
+     "label": "Share of humanoid shipments",
+     "period": "Q3 2026",
+     "unit": "%"
+    },
+    "es": {
+     "chart": "Cuota de mercado por fabricante (%)",
+     "label": "Cuota de los envíos de humanoides",
+     "period": "3T 2026",
+     "unit": "%"
+    },
+    "fr": {
+     "chart": "Part de marché par fabricant (%)",
+     "label": "Part des livraisons d’humanoïdes",
+     "period": "T3 2026",
+     "unit": "%"
+    },
+    "pt": {
+     "chart": "Participação de mercado por fabricante (%)",
+     "label": "Participação nas remessas de humanoides",
+     "period": "3º trimestre de 2026",
+     "unit": "%"
+    },
+    "zh": {
+     "chart": "各厂商市场份额（%）",
+     "label": "人形机器人出货份额",
+     "period": "2026 年第三季度",
+     "unit": "%"
+    }
+   },
+   "unit": "%",
+   "value": 26.1
+  },
+  {
+   "id": "m15",
+   "actor": "ubtech",
+   "chart": "Piaci részesedés gyártónként (%)",
+   "label": "Piaci részesedés a humanoid-szállításban",
+   "metric": "shipment_share",
+   "period": "2026 3. negyedév",
+   "source": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+   "tr": {
+    "de": {
+     "chart": "Marktanteil nach Hersteller (%)",
+     "label": "Anteil an den Humanoiden-Auslieferungen",
+     "period": "3. Quartal 2026",
+     "unit": "%"
+    },
+    "en": {
+     "chart": "Market share by maker (%)",
+     "label": "Share of humanoid shipments",
+     "period": "Q3 2026",
+     "unit": "%"
+    },
+    "es": {
+     "chart": "Cuota de mercado por fabricante (%)",
+     "label": "Cuota de los envíos de humanoides",
+     "period": "3T 2026",
+     "unit": "%"
+    },
+    "fr": {
+     "chart": "Part de marché par fabricant (%)",
+     "label": "Part des livraisons d’humanoïdes",
+     "period": "T3 2026",
+     "unit": "%"
+    },
+    "pt": {
+     "chart": "Participação de mercado por fabricante (%)",
+     "label": "Participação nas remessas de humanoides",
+     "period": "3º trimestre de 2026",
+     "unit": "%"
+    },
+    "zh": {
+     "chart": "各厂商市场份额（%）",
+     "label": "人形机器人出货份额",
+     "period": "2026 年第三季度",
+     "unit": "%"
+    }
+   },
+   "unit": "%",
+   "value": 19.8
+  },
+  {
+   "id": "m16",
+   "actor": "booster",
+   "chart": "Piaci részesedés gyártónként (%)",
+   "label": "Piaci részesedés a humanoid-szállításban",
+   "metric": "shipment_share",
+   "period": "2026 3. negyedév",
+   "source": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+   "tr": {
+    "de": {
+     "chart": "Marktanteil nach Hersteller (%)",
+     "label": "Anteil an den Humanoiden-Auslieferungen",
+     "period": "3. Quartal 2026",
+     "unit": "%"
+    },
+    "en": {
+     "chart": "Market share by maker (%)",
+     "label": "Share of humanoid shipments",
+     "period": "Q3 2026",
+     "unit": "%"
+    },
+    "es": {
+     "chart": "Cuota de mercado por fabricante (%)",
+     "label": "Cuota de los envíos de humanoides",
+     "period": "3T 2026",
+     "unit": "%"
+    },
+    "fr": {
+     "chart": "Part de marché par fabricant (%)",
+     "label": "Part des livraisons d’humanoïdes",
+     "period": "T3 2026",
+     "unit": "%"
+    },
+    "pt": {
+     "chart": "Participação de mercado por fabricante (%)",
+     "label": "Participação nas remessas de humanoides",
+     "period": "3º trimestre de 2026",
+     "unit": "%"
+    },
+    "zh": {
+     "chart": "各厂商市场份额（%）",
+     "label": "人形机器人出货份额",
+     "period": "2026 年第三季度",
+     "unit": "%"
+    }
+   },
+   "unit": "%",
+   "value": 5.3
+  },
+  {
+   "id": "m17",
+   "actor": "galbot",
+   "chart": "Piaci részesedés gyártónként (%)",
+   "label": "Piaci részesedés a humanoid-szállításban",
+   "metric": "shipment_share",
+   "period": "2026 3. negyedév",
+   "source": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+   "tr": {
+    "de": {
+     "chart": "Marktanteil nach Hersteller (%)",
+     "label": "Anteil an den Humanoiden-Auslieferungen",
+     "period": "3. Quartal 2026",
+     "unit": "%"
+    },
+    "en": {
+     "chart": "Market share by maker (%)",
+     "label": "Share of humanoid shipments",
+     "period": "Q3 2026",
+     "unit": "%"
+    },
+    "es": {
+     "chart": "Cuota de mercado por fabricante (%)",
+     "label": "Cuota de los envíos de humanoides",
+     "period": "3T 2026",
+     "unit": "%"
+    },
+    "fr": {
+     "chart": "Part de marché par fabricant (%)",
+     "label": "Part des livraisons d’humanoïdes",
+     "period": "T3 2026",
+     "unit": "%"
+    },
+    "pt": {
+     "chart": "Participação de mercado por fabricante (%)",
+     "label": "Participação nas remessas de humanoides",
+     "period": "3º trimestre de 2026",
+     "unit": "%"
+    },
+    "zh": {
+     "chart": "各厂商市场份额（%）",
+     "label": "人形机器人出货份额",
+     "period": "2026 年第三季度",
+     "unit": "%"
+    }
+   },
+   "unit": "%",
+   "value": 5
+  },
+  {
+   "id": "m18",
+   "actor": "unitree",
+   "metric": "uk_price_premium_g1",
+   "label": "Unitree G1: brit felár az USA-árhoz képest",
+   "value": 41,
+   "unit": "%",
+   "period": "2026 december",
+   "source": "https://roboticsandautomationnews.com/2026/12/08/humanoid-robot-prices-up-to-78-percent-higher-in-uk-than-us-survey-finds/108328/",
+   "chart": "Brit árfelár az USA-hoz képest (áfa nélkül)",
+   "tr": {
+    "en": {
+     "label": "Unitree G1: UK premium over US price",
+     "period": "December 2026",
+     "chart": "UK price premium over US by model, ex VAT (%)"
+    },
+    "es": {
+     "label": "Unitree G1: sobreprecio en Reino Unido",
+     "period": "diciembre 2026",
+     "chart": "Sobreprecio en Reino Unido frente a EE. UU., sin IVA (%)"
+    },
+    "de": {
+     "label": "Unitree G1: UK-Aufpreis",
+     "period": "Dezember 2026",
+     "chart": "UK-Aufpreis gegenüber USA, ohne MwSt. (%)"
+    },
+    "fr": {
+     "label": "Unitree G1 : surcoût au Royaume-Uni",
+     "period": "décembre 2026",
+     "chart": "Surcoût au Royaume-Uni vs États-Unis, HT (%)"
+    },
+    "pt": {
+     "label": "Unitree G1: sobrepreço no Reino Unido",
+     "period": "dezembro de 2026",
+     "chart": "Sobrepreço no Reino Unido ante EUA, sem IVA (%)"
+    },
+    "zh": {
+     "label": "宇树 G1：英国溢价",
+     "period": "2026 年 12 月",
+     "chart": "英国相对美国的溢价（不含税，%）"
+    }
+   }
+  },
+  {
+   "id": "m19",
+   "actor": "unitree",
+   "metric": "uk_price_premium_r1",
+   "label": "Unitree R1: brit felár az USA-árhoz képest",
+   "value": 78,
+   "unit": "%",
+   "period": "2026 december",
+   "source": "https://roboticsandautomationnews.com/2026/12/08/humanoid-robot-prices-up-to-78-percent-higher-in-uk-than-us-survey-finds/108328/",
+   "chart": "Brit árfelár az USA-hoz képest (áfa nélkül)",
+   "tr": {
+    "en": {
+     "label": "Unitree R1: UK premium over US price",
+     "period": "December 2026",
+     "chart": "UK price premium over US by model, ex VAT (%)"
+    },
+    "es": {
+     "label": "Unitree R1: sobreprecio en Reino Unido",
+     "period": "diciembre 2026",
+     "chart": "Sobreprecio en Reino Unido frente a EE. UU., sin IVA (%)"
+    },
+    "de": {
+     "label": "Unitree R1: UK-Aufpreis",
+     "period": "Dezember 2026",
+     "chart": "UK-Aufpreis gegenüber USA, ohne MwSt. (%)"
+    },
+    "fr": {
+     "label": "Unitree R1 : surcoût au Royaume-Uni",
+     "period": "décembre 2026",
+     "chart": "Surcoût au Royaume-Uni vs États-Unis, HT (%)"
+    },
+    "pt": {
+     "label": "Unitree R1: sobrepreço no Reino Unido",
+     "period": "dezembro de 2026",
+     "chart": "Sobrepreço no Reino Unido ante EUA, sem IVA (%)"
+    },
+    "zh": {
+     "label": "宇树 R1：英国溢价",
+     "period": "2026 年 12 月",
+     "chart": "英国相对美国的溢价（不含税，%）"
+    }
+   }
+  },
+  {
+   "id": "m20",
+   "actor": "worldmechanics",
+   "metric": "funding_round",
+   "label": "World Mechanics: pre-seed kör",
+   "value": 30000000,
+   "unit": "USD",
+   "period": "2026-12-09",
+   "source": "https://cryptobriefing.com/world-mechanics-30m-physical-ai-interpretability/",
+   "chart": "Bejelentett befektetés (USD)",
+   "tr": {
+    "en": {
+     "label": "World Mechanics: pre-seed round",
+     "period": "2026-12-09",
+     "chart": "Announced funding (USD)"
+    },
+    "es": {
+     "label": "World Mechanics: ronda pre-seed",
+     "period": "2026-12-09",
+     "chart": "Financiamiento anunciado (USD)"
+    },
+    "de": {
+     "label": "World Mechanics: Pre-Seed-Runde",
+     "period": "2026-12-09",
+     "chart": "Bekannt gegebene Finanzierung (USD)"
+    },
+    "fr": {
+     "label": "World Mechanics : pré-amorçage",
+     "period": "2026-12-09",
+     "chart": "Financements annoncés (USD)"
+    },
+    "pt": {
+     "label": "World Mechanics: rodada pré-seed",
+     "period": "2026-12-09",
+     "chart": "Investimento anunciado (USD)"
+    },
+    "zh": {
+     "label": "World Mechanics：种子前轮",
+     "period": "2026-12-09",
+     "chart": "公开融资额（美元）"
+    }
+   }
+  },
+  {
+   "id": "m21",
+   "actor": "memoriesai",
+   "metric": "funding_total",
+   "label": "Memories.ai: eddig bevont tőke",
+   "value": 16000000,
+   "unit": "USD",
+   "period": "2026 decemberéig",
+   "source": "https://www.humanoidsdaily.com/news/memories-ai-memories-replay-egocentric-video-labeling-models",
+   "chart": "Bejelentett befektetés (USD)",
+   "tr": {
+    "en": {
+     "label": "Memories.ai: total raised",
+     "period": "through December 2026",
+     "chart": "Announced funding (USD)"
+    },
+    "es": {
+     "label": "Memories.ai: capital total recaudado",
+     "period": "hasta diciembre 2026",
+     "chart": "Financiamiento anunciado (USD)"
+    },
+    "de": {
+     "label": "Memories.ai: bisher eingeworbenes Kapital",
+     "period": "bis Dezember 2026",
+     "chart": "Bekannt gegebene Finanzierung (USD)"
+    },
+    "fr": {
+     "label": "Memories.ai : total levé",
+     "period": "jusqu’en décembre 2026",
+     "chart": "Financements annoncés (USD)"
+    },
+    "pt": {
+     "label": "Memories.ai: total captado",
+     "period": "até dezembro de 2026",
+     "chart": "Investimento anunciado (USD)"
+    },
+    "zh": {
+     "label": "Memories.ai：累计融资",
+     "period": "截至 2026 年 12 月",
+     "chart": "公开融资额（美元）"
+    }
+   }
+  },
+  {
+   "id": "m22",
+   "actor": "agibot",
+   "metric": "deployed_chimelong",
+   "label": "AgiBot robotok a hengqini Chimelong parkban (kb.)",
+   "value": 500,
+   "unit": "db",
+   "period": "2026 szeptemberétől",
+   "source": "https://humanoidroboticstechnology.com/news/agibot-signs-macao-and-hengqin-agreements-to-expand-humanoid-robot-deployment/",
+   "tr": {
+    "en": {
+     "label": "AgiBot robots at Chimelong park, Hengqin (approx.)",
+     "period": "since September 2026",
+     "unit": "units"
+    },
+    "es": {
+     "label": "Robots AgiBot en el parque Chimelong, Hengqin (aprox.)",
+     "period": "desde septiembre 2026",
+     "unit": "unidades"
+    },
+    "de": {
+     "label": "AgiBot-Roboter im Chimelong-Park, Hengqin (ca.)",
+     "period": "seit September 2026",
+     "unit": "Stück"
+    },
+    "fr": {
+     "label": "Robots AgiBot au parc Chimelong, Hengqin (env.)",
+     "period": "depuis septembre 2026",
+     "unit": "unités"
+    },
+    "pt": {
+     "label": "Robôs AgiBot no parque Chimelong, Hengqin (aprox.)",
+     "period": "desde setembro de 2026",
+     "unit": "unidades"
+    },
+    "zh": {
+     "label": "横琴长隆乐园内的智元机器人（约）",
+     "period": "2026 年 9 月起",
+     "unit": "台"
+    }
+   }
+  },
+  {
+   "id": "m23",
+   "actor": "lingyi",
+   "metric": "robot_assembly",
+   "label": "Lingyi: humanoid egységek összeszerelése (több mint)",
+   "value": 5000,
+   "unit": "db",
+   "period": "2025",
+   "source": "https://autonews.gasgoo.com/articles/icv/agibot-robots-start-working-at-lingyi-factory-2131284481893654529",
+   "tr": {
+    "en": {
+     "label": "Lingyi: humanoid units assembled (over)",
+     "period": "2025",
+     "unit": "units"
+    },
+    "es": {
+     "label": "Lingyi: unidades humanoides ensambladas (más de)",
+     "period": "2025",
+     "unit": "unidades"
+    },
+    "de": {
+     "label": "Lingyi: montierte Humanoiden-Einheiten (über)",
+     "period": "2025",
+     "unit": "Stück"
+    },
+    "fr": {
+     "label": "Lingyi : unités humanoïdes assemblées (plus de)",
+     "period": "2025",
+     "unit": "unités"
+    },
+    "pt": {
+     "label": "Lingyi: unidades humanoides montadas (mais de)",
+     "period": "2025",
+     "unit": "unidades"
+    },
+    "zh": {
+     "label": "领益：人形机器人装配量（超过）",
+     "period": "2025 年",
+     "unit": "台"
+    }
+   }
+  },
+  {
+   "id": "m24",
+   "actor": "wandercraft",
+   "metric": "committed_deployment",
+   "label": "Renault által vállalt Calvin-telepítés",
+   "value": 350,
+   "unit": "db",
+   "period": "2026 márciusi vállalás, 18 hónapra",
+   "source": "https://www.humanoidsdaily.com/news/wandercraft-calvin-two-hour-endurance-run-2000-kg",
+   "tr": {
+    "en": {
+     "label": "Calvin deployments committed by Renault",
+     "period": "committed March 2026, over 18 months",
+     "unit": "units"
+    },
+    "es": {
+     "label": "Calvin comprometidos por Renault",
+     "period": "compromiso de marzo 2026, en 18 meses",
+     "unit": "unidades"
+    },
+    "de": {
+     "label": "Von Renault zugesagte Calvin-Einsätze",
+     "period": "Zusage März 2026, über 18 Monate",
+     "unit": "Stück"
+    },
+    "fr": {
+     "label": "Calvin que Renault s’est engagé à déployer",
+     "period": "engagement de mars 2026, sur 18 mois",
+     "unit": "unités"
+    },
+    "pt": {
+     "label": "Calvin que a Renault se comprometeu a implantar",
+     "period": "compromisso de março de 2026, em 18 meses",
+     "unit": "unidades"
+    },
+    "zh": {
+     "label": "雷诺承诺部署的 Calvin 数量",
+     "period": "2026 年 3 月承诺，18 个月内",
+     "unit": "台"
+    }
+   }
   }
  ],
  "events": [
@@ -6062,31 +7912,31 @@
    ],
    "date": "2026-10-12",
    "summary": "A nyugati gyártók ellátási lánca a kínai motorokon és hajtóműveken múlik.",
-   "title": "Az FCC betiltotta a külföldi gyártású humanoidok behozatalát az USA-ba",
+   "title": "Az FCC tiltólistára tette az új, külföldi gyártású humanoid modelleket",
    "url": "https://aibusiness.com/automation/humanoid-bottlenecks-emerge",
    "tr": {
     "en": {
-     "title": "The FCC banned imports of foreign-made humanoids into the US",
+     "title": "FCC adds new foreign-made humanoid models to its banned list",
      "summary": "Western makers' supply chains depend on Chinese motors and gearboxes."
     },
     "es": {
-     "title": "La FCC prohibió la importación de humanoides fabricados en el extranjero a EE. UU.",
+     "title": "La FCC veta los nuevos modelos de humanoides fabricados en el extranjero",
      "summary": "Las cadenas de suministro de los fabricantes occidentales dependen de motores y reductores chinos."
     },
     "de": {
-     "title": "Die FCC hat den Import im Ausland hergestellter Humanoide in die USA verboten",
+     "title": "FCC setzt neue ausländische Humanoidenmodelle auf die Sperrliste",
      "summary": "Die Lieferketten westlicher Hersteller hängen von chinesischen Motoren und Getrieben ab."
     },
     "fr": {
-     "title": "La FCC a interdit l’importation aux États-Unis d’humanoïdes fabriqués à l’étranger",
+     "title": "La FCC place les nouveaux modèles humanoïdes étrangers sur sa liste d’interdiction",
      "summary": "Les chaînes d’approvisionnement des fabricants occidentaux dépendent des moteurs et réducteurs chinois."
     },
     "pt": {
-     "title": "A FCC proibiu a importação de humanoides fabricados no exterior para os EUA",
+     "title": "FCC veta novos modelos de humanoides fabricados no exterior",
      "summary": "As cadeias de suprimento dos fabricantes ocidentais dependem de motores e redutores chineses."
     },
     "zh": {
-     "title": "美国联邦通信委员会禁止进口外国制造的人形机器人",
+     "title": "FCC 将新的外国制造人形机器人型号列入禁止清单",
      "summary": "西方制造商的供应链依赖中国的电机和减速器。"
     }
    }
@@ -6165,6 +8015,1245 @@
     }
    },
    "url": "https://www.globaltimes.cn/page/202609/1370180.shtml"
+  },
+  {
+   "id": "e20261028unitree-q3",
+   "actors": [
+    "unitree"
+   ],
+   "date": "2026-10-28",
+   "summary": "A harmadik negyedéves bevétel 665 millió jüan (+70%), a nettó nyereség 112,7 millió jüan (−17,4%), a K+F költés 127 millió jüan lett.",
+   "title": "A Unitree első tőzsdei jelentése: 70%-kal nőtt a negyedéves árbevétel, az eredmény csökkent",
+   "tr": {
+    "de": {
+     "summary": "Der Umsatz im 3. Quartal lag bei 665 Mio. Yuan (+70 %), der Nettogewinn bei 112,7 Mio. Yuan (−17,4 %), die F&E-Ausgaben bei 127 Mio. Yuan.",
+     "title": "Unitrees erster Bericht als börsennotiertes Unternehmen: Quartalsumsatz +70 %, Gewinn rückläufig"
+    },
+    "en": {
+     "summary": "Q3 revenue was 665 million yuan (+70%), net profit 112.7 million yuan (−17.4%) and R&D spending 127 million yuan.",
+     "title": "Unitree’s first listed-company report: quarterly revenue up 70%, profit down"
+    },
+    "es": {
+     "summary": "Los ingresos del 3T fueron de 665 millones de yuanes (+70 %), el beneficio neto de 112,7 millones (−17,4 %) y el gasto en I+D de 127 millones.",
+     "title": "Primer informe de Unitree como empresa cotizada: ingresos trimestrales +70 % y beneficio a la baja"
+    },
+    "fr": {
+     "summary": "Le chiffre d’affaires du T3 a atteint 665 M¥ (+70 %), le bénéfice net 112,7 M¥ (−17,4 %) et les dépenses de R&D 127 M¥.",
+     "title": "Premier rapport coté d’Unitree : chiffre d’affaires trimestriel +70 %, bénéfice en baisse"
+    },
+    "pt": {
+     "summary": "A receita do 3º trimestre foi de 665 milhões de yuans (+70%), o lucro líquido de 112,7 milhões (−17,4%) e os gastos em P&D de 127 milhões.",
+     "title": "Primeiro relatório da Unitree como empresa listada: receita trimestral +70% e lucro em queda"
+    },
+    "zh": {
+     "summary": "第三季度营收 6.65 亿元（+70%），净利润 1.127 亿元（−17.4%），研发支出 1.27 亿元。",
+     "title": "宇树上市后首份财报：季度营收增长 70%，净利润下降"
+    }
+   },
+   "url": "https://www.humanoidsdaily.com/news/unitree-q3-2026-revenue-growth-rd-profit"
+  },
+  {
+   "id": "e20261119honor-mexiko-turne",
+   "actors": [
+    "honor"
+   ],
+   "date": "2026-11-19",
+   "summary": "Az Honor A1 és D1 robotjai az ünnepi szezonban fővárosi üzletekben fogadják a vásárlókat; árat, forgalmazót és szervizt nem közöltek.",
+   "title": "Az Honor humanoid robotjai mexikóvárosi üzletekbe látogatnak",
+   "tr": {
+    "de": {
+     "summary": "Honors Roboter A1 und D1 begegnen in der Weihnachtszeit Kunden in ausgewählten Läden in Mexiko-Stadt; Preis, Händler und Kundendienst wurden nicht genannt.",
+     "title": "Honors Humanoide touren durch Läden in Mexiko-Stadt"
+    },
+    "en": {
+     "summary": "Honor’s A1 and D1 robots meet shoppers in selected Mexico City stores over the holiday season; price, distributor and after-sales service were not stated.",
+     "title": "Honor’s humanoid robots tour Mexico City stores"
+    },
+    "es": {
+     "summary": "Los robots A1 y D1 de Honor reciben a los compradores en tiendas seleccionadas de la Ciudad de México durante las fiestas; no se indicaron precio, distribuidor ni servicio posventa.",
+     "title": "Los robots humanoides de Honor recorren tiendas de la Ciudad de México"
+    },
+    "fr": {
+     "summary": "Les robots A1 et D1 d’Honor accueillent les clients dans des magasins de Mexico pendant les fêtes ; prix, distributeur et service après-vente non précisés.",
+     "title": "Les robots humanoïdes d’Honor font la tournée des magasins de Mexico"
+    },
+    "pt": {
+     "summary": "Os robôs A1 e D1 da Honor recebem clientes em lojas selecionadas da Cidade do México durante as festas; preço, distribuidor e pós-venda não foram informados.",
+     "title": "Os robôs humanoides da Honor visitam lojas na Cidade do México"
+    },
+    "zh": {
+     "summary": "荣耀 A1 和 D1 机器人在节日期间于墨西哥城部分门店与顾客互动；未公布价格、经销商和售后服务。",
+     "title": "荣耀人形机器人巡展墨西哥城门店"
+    }
+   },
+   "url": "https://dplnews.com/?p=338008"
+  },
+  {
+   "id": "e20261126lute-magfinanszirozas",
+   "actors": [
+    "lute"
+   ],
+   "date": "2026-11-26",
+   "summary": "A varsói–kaliforniai startup saját tapintószenzorokat és robotmodelleket fejleszt; a pre-seed és seed körben többek között az OTB Ventures és a FORWARD.one vett részt.",
+   "title": "A Lute 20 millió dollárt gyűjtött tapintásérzékelő robotmodellekre",
+   "tr": {
+    "de": {
+     "summary": "Das Start-up aus Warschau und Kalifornien entwickelt eigene Tastsensoren und Robotermodelle; an den Pre-Seed- und Seed-Runden beteiligten sich u. a. OTB Ventures und FORWARD.one.",
+     "title": "Lute sammelt 20 Mio. Dollar für Roboter-Modelle mit Tastsinn ein"
+    },
+    "en": {
+     "summary": "The Warsaw and California startup builds its own tactile sensors and robot models; the pre-seed and seed rounds included OTB Ventures and FORWARD.one among others.",
+     "title": "Lute raises $20 million for touch-sensing robot models"
+    },
+    "es": {
+     "summary": "La startup de Varsovia y California desarrolla sus propios sensores táctiles y modelos de robots; en las rondas pre-seed y seed participaron, entre otros, OTB Ventures y FORWARD.one.",
+     "title": "Lute capta 20 millones de dólares para modelos de robots con sentido del tacto"
+    },
+    "fr": {
+     "summary": "La startup de Varsovie et de Californie conçoit ses propres capteurs tactiles et modèles de robots ; les tours pré-amorçage et amorçage ont réuni notamment OTB Ventures et FORWARD.one.",
+     "title": "Lute lève 20 millions de dollars pour des modèles de robots dotés du toucher"
+    },
+    "pt": {
+     "summary": "A startup de Varsóvia e da Califórnia desenvolve seus próprios sensores táteis e modelos de robôs; as rodadas pré-seed e seed incluíram, entre outros, OTB Ventures e FORWARD.one.",
+     "title": "A Lute capta US$ 20 milhões para modelos de robôs com tato"
+    },
+    "zh": {
+     "summary": "这家华沙与加州的初创公司自研触觉传感器和机器人模型；其 pre-seed 和种子轮投资方包括 OTB Ventures 和 FORWARD.one 等。",
+     "title": "Lute 融资 2000 万美元，研发具备触觉的机器人模型"
+    }
+   },
+   "url": "https://roboticsandautomationnews.com/2026/11/26/lute-raises-20-million-to-give-robots-a-sense-of-touch/107756/"
+  },
+  {
+   "id": "e20261129ubtech-walker-s3",
+   "actors": [
+    "ubtech"
+   ],
+   "date": "2026-11-29",
+   "summary": "A 174 cm magas, 59,3 kg-os, 51 szabadságfokú robot cserélhető akkumulátorral (30 másodperces csere) akár nyolc órás műszakot bír; árat és szállítási dátumot nem közöltek.",
+   "title": "Az UBTech bemutatta a Walker S3 ipari humanoidot",
+   "tr": {
+    "de": {
+     "summary": "Der 174 cm große, 59,3 kg schwere Roboter mit 51 Freiheitsgraden hat hot-swap-fähige Akkus (30 Sekunden Wechsel) für bis zu achtstündige Schichten; Preis und Liefertermin wurden nicht genannt.",
+     "title": "UBTech stellt den Industrie-Humanoiden Walker S3 vor"
+    },
+    "en": {
+     "summary": "The 174 cm, 59.3 kg, 51-DoF robot has hot-swappable batteries (30-second swap) for up to eight-hour shifts; no price or ship date was announced.",
+     "title": "UBTech unveils the Walker S3 industrial humanoid"
+    },
+    "es": {
+     "summary": "El robot de 174 cm, 59,3 kg y 51 grados de libertad tiene baterías intercambiables en caliente (30 segundos) para turnos de hasta ocho horas; no se anunció precio ni fecha de entrega.",
+     "title": "UBTech presenta el humanoide industrial Walker S3"
+    },
+    "fr": {
+     "summary": "Le robot de 174 cm, 59,3 kg et 51 ddl dispose de batteries échangeables à chaud (30 secondes) pour des postes jusqu’à huit heures ; ni prix ni date de livraison annoncés.",
+     "title": "UBTech dévoile l’humanoïde industriel Walker S3"
+    },
+    "pt": {
+     "summary": "O robô de 174 cm, 59,3 kg e 51 graus de liberdade tem baterias trocáveis a quente (30 segundos) para turnos de até oito horas; preço e data de entrega não foram divulgados.",
+     "title": "A UBTech apresenta o humanoide industrial Walker S3"
+    },
+    "zh": {
+     "summary": "该机器人身高 174 厘米、重 59.3 公斤、51 个自由度，配热插拔电池（30 秒换电），可支持最长八小时班次；未公布价格和交付时间。",
+     "title": "优必选发布工业人形机器人 Walker S3"
+    }
+   },
+   "url": "https://www.humanoidsdaily.com/news/ubtech-unveils-walker-s3-industrial-humanoid"
+  },
+  {
+   "id": "e20261130kina-exportkorlat",
+   "actors": [
+    "unitree"
+   ],
+   "date": "2026-11-30",
+   "summary": "A kereskedelmi minisztérium 63. számú közleménye a sebesség, hatótáv és teher alapján szabályozott lábas robotokra és a legtöbb ízületi modulra vonatkozik; a kétlábú humanoidok hardvere többnyire kívül esik, de a szoftver- és technológiai szabályok rájuk is érvényesek.",
+   "title": "Kína engedélyhez köti a nehéz lábas robotok exportját december 29-től",
+   "tr": {
+    "de": {
+     "summary": "Die MOFCOM-Bekanntmachung Nr. 63 erfasst Laufroboter über bestimmten Geschwindigkeits-, Reichweiten- und Lastgrenzen sowie schwere Gelenkmodule; die Hardware zweibeiniger Humanoider fällt meist nicht darunter, Software- und Technologiekontrollen gelten aber auch für sie.",
+     "title": "China verlangt ab 29. Dezember Ausfuhrlizenzen für schwere Laufroboter"
+    },
+    "en": {
+     "summary": "MOFCOM Announcement No. 63 covers legged robots above set speed, range and load thresholds and heavy joint modules; bipedal humanoid hardware is mostly outside, but software and technology controls apply to them too.",
+     "title": "China to license exports of heavy legged robots from December 29"
+    },
+    "es": {
+     "summary": "El anuncio n.º 63 del MOFCOM cubre robots con patas por encima de ciertos umbrales de velocidad, alcance y carga, y módulos de articulación pesados; el hardware de humanoides bípedos queda en su mayoría fuera, pero los controles de software y tecnología también les afectan.",
+     "title": "China exigirá licencia para exportar robots con patas pesados desde el 29 de diciembre"
+    },
+    "fr": {
+     "summary": "L’annonce n° 63 du MOFCOM vise les robots à pattes dépassant certains seuils de vitesse, d’autonomie et de charge, ainsi que les modules d’articulation lourds ; le matériel des humanoïdes bipèdes est le plus souvent hors champ, mais les contrôles logiciels et technologiques les concernent aussi.",
+     "title": "La Chine imposera une licence à l’export des robots à pattes lourds dès le 29 décembre"
+    },
+    "pt": {
+     "summary": "O Anúncio n.º 63 do MOFCOM abrange robôs com pernas acima de certos limites de velocidade, alcance e carga e módulos de articulação pesados; o hardware de humanoides bípedes fica em geral de fora, mas os controles de software e tecnologia também se aplicam a eles.",
+     "title": "A China exigirá licença para exportar robôs com pernas pesados a partir de 29 de dezembro"
+    },
+    "zh": {
+     "summary": "商务部第 63 号公告涉及超过速度、续航和负载阈值的足式机器人及重型关节模组；双足人形机器人的硬件大多不在范围内，但软件和技术管制同样适用。",
+     "title": "中国自 12 月 29 日起对重型足式机器人出口实行许可"
+    }
+   },
+   "url": "https://www.humanoidsdaily.com/news/china-export-controls-legged-robots-unitree"
+  },
+  {
+   "id": "e20261201samsung-lg-ces",
+   "actors": [
+    "lg"
+   ],
+   "date": "2026-12-01",
+   "summary": "Hírek szerint a Samsung első humanoidját januárban mutatja be a CES-en, az LG a kétlábú CLOiD-ot január 5-én leplezi le.",
+   "title": "Az LG január 5-én mutatja be a CLOiD robotot, a Samsung is humanoiddal készül a CES-re",
+   "tr": {
+    "de": {
+     "summary": "Berichten zufolge zeigt Samsung seinen ersten Humanoiden im Januar auf der CES, während LG den zweibeinigen CLOiD am 5. Januar enthüllt.",
+     "title": "LG zeigt CLOiD am 5. Januar; auch Samsung plant einen Humanoiden für die CES"
+    },
+    "en": {
+     "summary": "Reports say Samsung will show its first humanoid at CES in January, while LG will unveil its two-legged CLOiD on January 5.",
+     "title": "LG to reveal CLOiD on January 5; Samsung also plans a humanoid for CES"
+    },
+    "es": {
+     "summary": "Según informes, Samsung mostrará su primer humanoide en el CES de enero y LG presentará su CLOiD bípedo el 5 de enero.",
+     "title": "LG presentará CLOiD el 5 de enero; Samsung también prepara un humanoide para el CES"
+    },
+    "fr": {
+     "summary": "Selon la presse, Samsung montrera son premier humanoïde au CES en janvier, tandis que LG dévoilera son CLOiD bipède le 5 janvier.",
+     "title": "LG dévoilera CLOiD le 5 janvier ; Samsung prépare aussi un humanoïde pour le CES"
+    },
+    "pt": {
+     "summary": "Segundo relatos, a Samsung mostrará seu primeiro humanoide na CES em janeiro, enquanto a LG apresenta o CLOiD bípede em 5 de janeiro.",
+     "title": "A LG apresenta o CLOiD em 5 de janeiro; a Samsung também prepara um humanoide para a CES"
+    },
+    "zh": {
+     "summary": "据报道，三星将在 1 月的 CES 上展示其首款人形机器人，LG 将于 1 月 5 日发布双足机器人 CLOiD。",
+     "title": "LG 将于 1 月 5 日发布 CLOiD，三星也计划在 CES 展示人形机器人"
+    }
+   },
+   "url": "https://www.humanoidsdaily.com/news/weekly-newsletter-xpeng-iron-export-controls-december-1"
+  },
+  {
+   "id": "e20261201tesla-emag",
+   "actors": [
+    "tesla"
+   ],
+   "date": "2026-12-01",
+   "summary": "A Tesla bejelentette a német kartellhivatalnak az EMAG eszközeinek megvásárlását; a cég az Optimus ízületeiben használt hullámhajtómű- és görgőscsavar-gyártósorokat készít.",
+   "title": "A Tesla eszközöket vásárol az EMAG-tól az Optimus hajtóműalkatrészeihez",
+   "tr": {
+    "de": {
+     "summary": "Tesla meldete dem Bundeskartellamt den Kauf von EMAG-Vermögenswerten; EMAG baut Fertigungslinien für Wellgetriebe und Rollengewindemuttern der Optimus-Gelenke.",
+     "title": "Tesla kauft Vermögenswerte von EMAG für Optimus-Antriebsteile"
+    },
+    "en": {
+     "summary": "Tesla notified Germany’s Federal Cartel Office of an asset purchase from EMAG, which makes production lines for the strain-wave gears and roller-screw nuts used in Optimus joints.",
+     "title": "Tesla buys assets from EMAG for Optimus drivetrain parts"
+    },
+    "es": {
+     "summary": "Tesla notificó a la Oficina Federal de Cárteles de Alemania la compra de activos de EMAG, que fabrica líneas de producción para los engranajes armónicos y tuercas de husillo de rodillos de las articulaciones del Optimus.",
+     "title": "Tesla compra activos de EMAG para piezas de transmisión del Optimus"
+    },
+    "fr": {
+     "summary": "Tesla a notifié à l’Office fédéral allemand des ententes un rachat d’actifs d’EMAG, qui fabrique des lignes de production pour les réducteurs harmoniques et écrous à rouleaux des articulations d’Optimus.",
+     "title": "Tesla rachète des actifs d’EMAG pour les pièces de transmission d’Optimus"
+    },
+    "pt": {
+     "summary": "A Tesla notificou o Bundeskartellamt alemão sobre a compra de ativos da EMAG, que fabrica linhas de produção de engrenagens harmônicas e porcas de fuso de rolos usadas nas articulações do Optimus.",
+     "title": "Tesla compra ativos da EMAG para peças de transmissão do Optimus"
+    },
+    "zh": {
+     "summary": "特斯拉向德国联邦卡特尔局申报收购 EMAG 资产；EMAG 生产用于 Optimus 关节的谐波减速器和行星滚柱丝杠螺母的产线。",
+     "title": "特斯拉收购 EMAG 资产，用于 Optimus 传动部件"
+    }
+   },
+   "url": "https://www.humanoidsdaily.com/news/weekly-newsletter-xpeng-iron-export-controls-december-1"
+  },
+  {
+   "id": "e20261201xpeng-iron-gyartas",
+   "actors": [
+    "xpeng"
+   ],
+   "date": "2026-12-01",
+   "summary": "A vezetők megerősítették, hogy a színpadon látott robot kerül gyártásba: 2027 januárjától 2,5 percenként készülhet egy, az első példányok az XPENG saját üzleteibe mennek.",
+   "title": "Az XPENG januárban indítja az IRON humanoid sorozatgyártását",
+   "tr": {
+    "de": {
+     "summary": "Die Führung bestätigte, dass der gezeigte Roboter die Serienversion ist: ab Januar 2027 kann alle 2,5 Minuten einer gebaut werden, die ersten Einheiten gehen in XPENGs eigene Läden.",
+     "title": "XPENG startet im Januar die Serienfertigung des Humanoiden IRON"
+    },
+    "en": {
+     "summary": "Executives confirmed the robot shown on stage is the production version: from January 2027 one can be built every 2.5 minutes, with first units going to XPENG’s own stores.",
+     "title": "XPENG to start mass production of the IRON humanoid in January"
+    },
+    "es": {
+     "summary": "Los directivos confirmaron que el robot mostrado en el escenario es la versión de producción: desde enero de 2027 podrá fabricarse uno cada 2,5 minutos y las primeras unidades irán a las tiendas propias de XPENG.",
+     "title": "XPENG iniciará en enero la producción en serie del humanoide IRON"
+    },
+    "fr": {
+     "summary": "Les dirigeants ont confirmé que le robot présenté est la version de série : dès janvier 2027, un robot toutes les 2,5 minutes, les premiers exemplaires allant dans les magasins XPENG.",
+     "title": "XPENG lance en janvier la production en série de l’humanoïde IRON"
+    },
+    "pt": {
+     "summary": "Os executivos confirmaram que o robô mostrado no palco é a versão de produção: a partir de janeiro de 2027 poderá sair um a cada 2,5 minutos, com as primeiras unidades indo para as lojas da XPENG.",
+     "title": "XPENG inicia em janeiro a produção em série do humanoide IRON"
+    },
+    "zh": {
+     "summary": "高管确认台上展示的即量产版本：2027 年 1 月起每 2.5 分钟可下线一台，首批进入小鹏自家门店。",
+     "title": "小鹏将于 1 月启动 IRON 人形机器人量产"
+    }
+   },
+   "url": "https://www.humanoidsdaily.com/news/weekly-newsletter-xpeng-iron-export-controls-december-1"
+  },
+  {
+   "id": "e20261202enchanted-felszamolas",
+   "actors": [
+    "enchanted"
+   ],
+   "date": "2026-12-02",
+   "summary": "A párizsi cég nem tudott új tőkét bevonni; december közepéig működik, az ajánlatok határideje december 11., a Mirokaï robotok az eladás részei.",
+   "title": "Felszámolási eljárás alá került az Enchanted Tools, a Mirokaï robotok gyártója",
+   "tr": {
+    "de": {
+     "summary": "Das Pariser Start-up konnte keine neue Runde abschließen; es arbeitet bis Mitte Dezember weiter, Gebote sind bis 11. Dezember möglich, die Mirokaï-Roboter gehören zum Verkauf.",
+     "title": "Enchanted Tools, Hersteller der Mirokaï-Roboter, geht in die gerichtliche Liquidation"
+    },
+    "en": {
+     "summary": "The Paris startup failed to close a new round; it keeps operating until mid-December, bids are due December 11, and the Mirokaï robots are part of the sale.",
+     "title": "Enchanted Tools, maker of Mirokaï robots, enters judicial liquidation"
+    },
+    "es": {
+     "summary": "La startup parisina no logró cerrar una nueva ronda; sigue operando hasta mediados de diciembre, las ofertas vencen el 11 de diciembre y los robots Mirokaï forman parte de la venta.",
+     "title": "Enchanted Tools, fabricante de los robots Mirokaï, entra en liquidación judicial"
+    },
+    "fr": {
+     "summary": "La startup parisienne n’a pas bouclé de nouveau tour ; elle poursuit son activité jusqu’à mi-décembre, les offres sont attendues avant le 11 décembre et les robots Mirokaï font partie de la vente.",
+     "title": "Enchanted Tools, fabricant des robots Mirokaï, entre en liquidation judiciaire"
+    },
+    "pt": {
+     "summary": "A startup parisiense não conseguiu fechar nova rodada; segue operando até meados de dezembro, as propostas vão até 11 de dezembro e os robôs Mirokaï fazem parte da venda.",
+     "title": "Enchanted Tools, fabricante dos robôs Mirokaï, entra em liquidação judicial"
+    },
+    "zh": {
+     "summary": "这家巴黎初创公司未能完成新一轮融资；运营持续到 12 月中旬，竞标截止日为 12 月 11 日，Mirokaï 机器人包含在出售范围内。",
+     "title": "Mirokaï 机器人制造商 Enchanted Tools 进入司法清算"
+    }
+   },
+   "url": "https://www.humanoidsdaily.com/news/enchanted-tools-judicial-liquidation-mirokai-buyer"
+  },
+  {
+   "id": "e20261202kina-etika",
+   "date": "2026-12-02",
+   "title": "Kína etikai szabványtervezetet adott ki a humanoid és társrobotokra",
+   "summary": "A tervezet tiltaná az érzelmi függőség ösztönzését, és egygombos érzelmi kikapcsolót, valamint intim érintés előtt kifejezett beleegyezést írna elő.",
+   "actors": [
+    "miit",
+    "unitree",
+    "agibot",
+    "ubtech"
+   ],
+   "url": "https://keyt.com/news/money-and-business/cnn-business-consumer/2026/12/04/swipe-right-on-androids-china-proposes-rulebook-on-robot-romance/",
+   "tr": {
+    "en": {
+     "title": "China drafts ethics rules for humanoid and companion robots",
+     "summary": "The draft would bar encouraging emotional dependency and require a one-click emotion switch and explicit consent before intimate contact."
+    },
+    "es": {
+     "title": "China presenta un proyecto de normas éticas para robots humanoides y de compañía",
+     "summary": "El proyecto prohibiría fomentar la dependencia emocional y exigiría un interruptor emocional de un clic y consentimiento explícito antes del contacto íntimo."
+    },
+    "de": {
+     "title": "China legt Entwurf für Ethikregeln für humanoide und Begleitroboter vor",
+     "summary": "Der Entwurf würde die Förderung emotionaler Abhängigkeit untersagen und einen Ein-Klick-Schalter für Emotionen sowie ausdrückliche Zustimmung vor intimem Kontakt verlangen."
+    },
+    "fr": {
+     "title": "La Chine propose des règles éthiques pour les robots humanoïdes et de compagnie",
+     "summary": "Le projet interdirait d’encourager la dépendance affective et imposerait un interrupteur émotionnel et un consentement explicite avant tout contact intime."
+    },
+    "pt": {
+     "title": "China apresenta minuta de regras éticas para robôs humanoides e de companhia",
+     "summary": "A minuta proibiria estimular dependência emocional e exigiria um botão para desligar emoções e consentimento explícito antes de contato íntimo."
+    },
+    "zh": {
+     "title": "中国发布人形与陪伴机器人伦理标准草案",
+     "summary": "草案拟禁止诱导情感依赖，要求一键关闭情感模式，并在亲密接触前获得用户明确同意。"
+    }
+   }
+  },
+  {
+   "id": "e20261203asylon-digit-legiero",
+   "actors": [
+    "agility"
+   ],
+   "date": "2026-12-03",
+   "summary": "A légierő 18 hónapos szerződése a Robins légibázison drónos és négylábú ellenőrző robotok mellé állítja az Agility Digit humanoidját, akár 50%-kal rövidebb ellenőrzési időt remélve.",
+   "title": "Az amerikai légierő szerződést adott az Agility Digit repülőgép-ellenőrzési bevetésére",
+   "tr": {
+    "de": {
+     "summary": "Ein 18-monatiger Luftwaffenvertrag auf der Robins Air Force Base ergänzt Drohnen und Vierbeiner um den Humanoiden Digit; die Inspektionszeit soll um bis zu 50 % sinken.",
+     "title": "US Air Force setzt Agilitys Digit per Vertrag bei Flugzeuginspektionen ein"
+    },
+    "en": {
+     "summary": "An 18-month Air Force contract at Robins Air Force Base adds the Digit humanoid to drone and quadruped inspection robots, aiming to cut inspection times by up to 50%.",
+     "title": "US Air Force contract puts Agility’s Digit into aircraft inspections"
+    },
+    "es": {
+     "summary": "Un contrato de 18 meses de la Fuerza Aérea en la base de Robins suma el humanoide Digit a los robots de inspección con drones y cuadrúpedos, con el objetivo de reducir hasta un 50 % el tiempo de inspección.",
+     "title": "Contrato de la Fuerza Aérea de EE. UU. lleva el Digit de Agility a la inspección de aeronaves"
+    },
+    "fr": {
+     "summary": "Un contrat de 18 mois de l’Air Force sur la base de Robins ajoute l’humanoïde Digit aux robots d’inspection à drones et quadrupèdes, avec l’objectif de réduire jusqu’à 50 % le temps d’inspection.",
+     "title": "Un contrat de l’US Air Force intègre le Digit d’Agility à l’inspection d’aéronefs"
+    },
+    "pt": {
+     "summary": "Um contrato de 18 meses da Força Aérea na base de Robins soma o humanoide Digit aos robôs de inspeção com drones e quadrúpedes, com meta de reduzir em até 50% o tempo de inspeção.",
+     "title": "Contrato da Força Aérea dos EUA leva o Digit da Agility à inspeção de aeronaves"
+    },
+    "zh": {
+     "summary": "空军在罗宾斯空军基地的 18 个月合同，将 Digit 人形机器人加入无人机和四足检查机器人，目标是把检查时间最多缩短 50%。",
+     "title": "美国空军合同将 Agility 的 Digit 用于飞机检查"
+    }
+   },
+   "url": "https://www.humanoidsdaily.com/news/asylon-agility-digit-air-force-robins-aircraft-inspections"
+  },
+  {
+   "id": "e20261203counterpoint-q3",
+   "actors": [
+    "agibot",
+    "unitree",
+    "ubtech",
+    "booster",
+    "galbot"
+   ],
+   "date": "2026-12-03",
+   "summary": "A 2026-os halmozott szállítás meghaladta a 38 000 darabot; a negyedévben az AgiBot 28,8%, a Unitree 26,1%, az UBTech 19,8% részesedést kapott.",
+   "title": "Counterpoint: a harmadik negyedévben 16 000 fölé nőtt a humanoid-szállítás",
+   "tr": {
+    "de": {
+     "summary": "Die kumulierten Auslieferungen 2026 überschritten 38.000 Stück; im Quartal hielten AgiBot 28,8 %, Unitree 26,1 % und UBTech 19,8 %, getrieben vor allem von Service-Einsätzen.",
+     "title": "Counterpoint: Humanoiden-Auslieferungen übersteigen im 3. Quartal 16.000"
+    },
+    "en": {
+     "summary": "Cumulative 2026 shipments passed 38,000 units; in the quarter AgiBot held 28.8%, Unitree 26.1% and UBTech 19.8%, with service deployments driving most of the growth.",
+     "title": "Counterpoint: humanoid shipments top 16,000 in Q3"
+    },
+    "es": {
+     "summary": "Los envíos acumulados de 2026 superaron las 38.000 unidades; en el trimestre AgiBot tuvo el 28,8 %, Unitree el 26,1 % y UBTech el 19,8 %, con los despliegues de servicio impulsando la mayor parte del crecimiento.",
+     "title": "Counterpoint: los envíos de humanoides superan las 16.000 unidades en el 3T"
+    },
+    "fr": {
+     "summary": "Les livraisons cumulées de 2026 ont dépassé 38 000 unités ; au trimestre, AgiBot détenait 28,8 %, Unitree 26,1 % et UBTech 19,8 %, la croissance venant surtout des déploiements de services.",
+     "title": "Counterpoint : les livraisons d’humanoïdes dépassent 16 000 au T3"
+    },
+    "pt": {
+     "summary": "As remessas acumuladas de 2026 passaram de 38 mil unidades; no trimestre, AgiBot teve 28,8%, Unitree 26,1% e UBTech 19,8%, com implantações de serviços puxando o crescimento.",
+     "title": "Counterpoint: remessas de humanoides passam de 16 mil no 3º trimestre"
+    },
+    "zh": {
+     "summary": "2026 年累计出货量已超过 3.8 万台；本季度智元占 28.8%、宇树占 26.1%、优必选占 19.8%，增量主要来自服务类部署。",
+     "title": "Counterpoint：第三季度人形机器人出货量突破 1.6 万台"
+    }
+   },
+   "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service"
+  },
+  {
+   "id": "e20261203flexion-fuse",
+   "actors": [
+    "flexion"
+   ],
+   "date": "2026-12-03",
+   "summary": "A svájci cég szimulációban tanított robotkészség-motorja idén 91 készséget termelt, ebből 30-at az utolsó hónapban; 800 valódi próbán 98%-os sikert mért.",
+   "title": "A Flexion bemutatta a FUSE szimulációs „készséggyárat”",
+   "tr": {
+    "de": {
+     "summary": "Die in Simulation trainierte Skill-Engine der Schweizer Firma erzeugte dieses Jahr 91 Roboterfähigkeiten, 30 davon im letzten Monat, mit 98 % Erfolg in 800 Realtests.",
+     "title": "Flexion stellt die Simulations-„Skill-Fabrik“ FUSE vor"
+    },
+    "en": {
+     "summary": "The Swiss company’s simulation-trained skill engine produced 91 robot skills this year, 30 of them in the last month, with 98% success in 800 real-robot trials.",
+     "title": "Flexion unveils FUSE simulation “skill factory”"
+    },
+    "es": {
+     "summary": "El motor de habilidades entrenado en simulación de la empresa suiza generó 91 habilidades este año, 30 de ellas en el último mes, con un 98 % de éxito en 800 pruebas con robots reales.",
+     "title": "Flexion presenta FUSE, una «fábrica de habilidades» en simulación"
+    },
+    "fr": {
+     "summary": "Le moteur de compétences entraîné en simulation de la société suisse a produit 91 compétences cette année, dont 30 le mois dernier, avec 98 % de réussite sur 800 essais réels.",
+     "title": "Flexion dévoile FUSE, une « usine à compétences » en simulation"
+    },
+    "pt": {
+     "summary": "O motor de habilidades treinado em simulação da empresa suíça gerou 91 habilidades este ano, 30 delas no último mês, com 98% de sucesso em 800 testes com robôs reais.",
+     "title": "Flexion apresenta o FUSE, uma “fábrica de habilidades” em simulação"
+    },
+    "zh": {
+     "summary": "这家瑞士公司的仿真训练技能引擎今年已产出 91 项技能（最近一个月 30 项），在 800 次真机测试中成功率达 98%。",
+     "title": "Flexion 发布仿真“技能工厂”FUSE"
+    }
+   },
+   "url": "https://www.humanoidsdaily.com/news/flexion-fuse-skill-engine-robot-post-training"
+  },
+  {
+   "id": "e20261203mitsubishi-agibot",
+   "actors": [
+    "agibot"
+   ],
+   "date": "2026-12-03",
+   "summary": "Az AGIBOT A3 Ultra és G2 robotok februárig árut szállítanak és kocsikat tolnak az irodai dolgozók között, a raktári próbák előtti első lépésként.",
+   "title": "A Mitsubishi Estate AGIBOT humanoidokat próbál ki tokiói székházában",
+   "tr": {
+    "de": {
+     "summary": "AGIBOT A3 Ultra und G2 transportieren bis Februar Waren und schieben Wagen zwischen den Büromitarbeitern, als erster Schritt vor Lagertests.",
+     "title": "Mitsubishi Estate testet AGIBOT-Humanoide in der Tokioter Zentrale"
+    },
+    "en": {
+     "summary": "AGIBOT A3 Ultra and G2 robots carry goods and push carts among office staff until February, as a first step before warehouse trials.",
+     "title": "Mitsubishi Estate tests AGIBOT humanoids in its Tokyo head office"
+    },
+    "es": {
+     "summary": "Los robots AGIBOT A3 Ultra y G2 transportan mercancías y empujan carros entre el personal de oficina hasta febrero, como primer paso antes de las pruebas en almacén.",
+     "title": "Mitsubishi Estate prueba humanoides de AGIBOT en su sede de Tokio"
+    },
+    "fr": {
+     "summary": "Les robots AGIBOT A3 Ultra et G2 transportent des marchandises et poussent des chariots parmi les employés jusqu’en février, avant les essais en entrepôt.",
+     "title": "Mitsubishi Estate teste des humanoïdes AGIBOT dans son siège de Tokyo"
+    },
+    "pt": {
+     "summary": "Os robôs AGIBOT A3 Ultra e G2 carregam mercadorias e empurram carrinhos entre os funcionários até fevereiro, como primeiro passo antes dos testes em armazém.",
+     "title": "Mitsubishi Estate testa humanoides da AGIBOT em sua sede em Tóquio"
+    },
+    "zh": {
+     "summary": "智元 A3 Ultra 和 G2 机器人在办公人员之间搬运物品、推送推车，测试持续到 2 月，为后续仓库试验做铺垫。",
+     "title": "三菱地所在东京总部测试智元人形机器人"
+    }
+   },
+   "url": "https://www.humanoidsdaily.com/news/mitsubishi-estate-agibot-humanoids-logistics-trial"
+  },
+  {
+   "id": "e20261203sunday-beta",
+   "actors": [
+    "sunday"
+   ],
+   "date": "2026-12-03",
+   "summary": "A cég 20 háztartásban 1860 ruhadarabot hajtogattató Memo tesztjei után több otthonra nyitja a béta programot; a távirányítás a feladatidő 0,2%-ában kellett.",
+   "title": "A Sunday bővíti a Memo háztartási robot béta programját",
+   "tr": {
+    "de": {
+     "summary": "Nachdem Memo in 20 Haushalten 1.860 Kleidungsstücke gefaltet hat, öffnet die Firma die Beta für mehr Haushalte; Fernsteuerung war nur in 0,2 % der Aufgabenzeit nötig.",
+     "title": "Sunday erweitert die Beta des Haushaltsroboters Memo"
+    },
+    "en": {
+     "summary": "After Memo folded 1,860 garments in 20 homes, the company opens its beta to more households; teleoperation was needed for 0.2% of task time.",
+     "title": "Sunday expands Memo household robot beta"
+    },
+    "es": {
+     "summary": "Tras doblar Memo 1.860 prendas en 20 hogares, la empresa abre la beta a más casas; la teleoperación se usó en el 0,2 % del tiempo de tarea.",
+     "title": "Sunday amplía la beta del robot doméstico Memo"
+    },
+    "fr": {
+     "summary": "Après que Memo a plié 1 860 vêtements dans 20 foyers, l’entreprise ouvre la bêta à davantage de foyers ; la téléopération n’a servi que 0,2 % du temps.",
+     "title": "Sunday élargit la bêta du robot domestique Memo"
+    },
+    "pt": {
+     "summary": "Depois de Memo dobrar 1.860 peças em 20 casas, a empresa abre o beta para mais lares; a teleoperação foi necessária em 0,2% do tempo das tarefas.",
+     "title": "Sunday amplia o beta do robô doméstico Memo"
+    },
+    "zh": {
+     "summary": "Memo 在 20 户家庭叠了 1860 件衣物后，公司向更多家庭开放测试；远程操控仅占任务时间的 0.2%。",
+     "title": "Sunday 扩大家用机器人 Memo 的测试计划"
+    }
+   },
+   "url": "https://www.humanoidsdaily.com/news/sunday-memo-beta-expansion-20-homes-laundry"
+  },
+  {
+   "id": "e20261203tesla-optimus-q4-2027",
+   "actors": [
+    "tesla"
+   ],
+   "date": "2026-12-03",
+   "summary": "A Tesla közgyűlésén Musk szerint a fremonti sor végső célja évi egymillió robot, a skálázás pedig legalább tízszer nehezebb, mint a tervezés.",
+   "title": "Musk: az Optimus nagy volumenben 2027 negyedik negyedévére lehet hasznos",
+   "tr": {
+    "de": {
+     "summary": "Auf der Tesla-Hauptversammlung sagte Musk, die Linie in Fremont solle letztlich eine Million Roboter pro Jahr bauen; das Hochskalieren sei mindestens zehnmal schwieriger als die Entwicklung.",
+     "title": "Musk: Optimus soll bis zum vierten Quartal 2027 in großer Stückzahl nutzbar sein"
+    },
+    "en": {
+     "summary": "At Tesla’s shareholder meeting Musk said the Fremont line is ultimately meant for one million robots a year and that scaling is at least ten times harder than designing the robot.",
+     "title": "Musk: Optimus to be useful at scale by Q4 2027"
+    },
+    "es": {
+     "summary": "En la junta de accionistas de Tesla, Musk dijo que la línea de Fremont apunta a un millón de robots al año y que escalar es al menos diez veces más difícil que diseñar el robot.",
+     "title": "Musk: Optimus será útil a escala hacia el cuarto trimestre de 2027"
+    },
+    "fr": {
+     "summary": "À l’assemblée des actionnaires de Tesla, Musk a déclaré que la ligne de Fremont vise à terme un million de robots par an et que la montée en cadence est au moins dix fois plus difficile que la conception.",
+     "title": "Musk : Optimus utile à grande échelle d’ici le T4 2027"
+    },
+    "pt": {
+     "summary": "Na assembleia de acionistas da Tesla, Musk disse que a linha de Fremont visa um milhão de robôs por ano e que escalar é pelo menos dez vezes mais difícil do que projetar o robô.",
+     "title": "Musk: Optimus deve ser útil em escala até o 4º trimestre de 2027"
+    },
+    "zh": {
+     "summary": "在特斯拉股东大会上，马斯克表示弗里蒙特产线的最终目标是年产一百万台，规模化量产的难度至少是设计的十倍。",
+     "title": "马斯克：Optimus 将在 2027 年第四季度前实现规模化应用"
+    }
+   },
+   "url": "https://www.humanoidsdaily.com/news/musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026"
+  },
+  {
+   "id": "e20261204foundation-alapitotars",
+   "actors": [
+    "foundation"
+   ],
+   "date": "2026-12-04",
+   "summary": "A vezérigazgató elbocsátotta az alapítótársat, miután az a 4,6 millió dolláros céges kölcsön visszafizetését sürgette; az alapítótárs pert indított.",
+   "title": "A Foundation vezérigazgatója elbocsátotta az alapítótársat, aki pert indított egy 4,6 millió dolláros kölcsön miatt",
+   "tr": {
+    "de": {
+     "summary": "Der CEO entließ einen Mitgründer, nachdem dieser die Rückzahlung eines Firmendarlehens über 4,6 Mio. USD verlangt hatte; der Mitgründer hat Klage eingereicht.",
+     "title": "Foundation-CEO entlässt Mitgründer, der wegen eines 4,6-Millionen-Dollar-Darlehens klagt"
+    },
+    "en": {
+     "summary": "The CEO fired a co-founder after the co-founder pushed for repayment of a $4.6 million company loan; the co-founder has filed a lawsuit.",
+     "title": "Foundation CEO fires co-founder, who sues over a $4.6 million loan"
+    },
+    "es": {
+     "summary": "El CEO despidió a un cofundador después de que este exigiera la devolución de un préstamo de la empresa de 4,6 millones de dólares; el cofundador presentó una demanda.",
+     "title": "El CEO de Foundation despide al cofundador, que demanda por un préstamo de 4,6 millones de dólares"
+    },
+    "fr": {
+     "summary": "Le PDG a licencié un cofondateur après que celui-ci eut réclamé le remboursement d’un prêt de l’entreprise de 4,6 M$ ; le cofondateur a porté plainte.",
+     "title": "Le PDG de Foundation licencie un cofondateur, qui porte plainte au sujet d’un prêt de 4,6 millions de dollars"
+    },
+    "pt": {
+     "summary": "O CEO demitiu um cofundador depois que ele cobrou a devolução de um empréstimo da empresa de US$ 4,6 milhões; o cofundador entrou com uma ação.",
+     "title": "CEO da Foundation demite cofundador, que processa a empresa por um empréstimo de US$ 4,6 milhões"
+    },
+    "zh": {
+     "summary": "首席执行官在联合创始人要求偿还公司 460 万美元贷款后将其解雇，该联合创始人已提起诉讼。",
+     "title": "Foundation 首席执行官解雇联合创始人，后者因 460 万美元贷款起诉公司"
+    }
+   },
+   "url": "https://www.humanoidsdaily.com/news/foundation-pathak-fires-mike-leblanc-lawsuit"
+  },
+  {
+   "id": "e20261207agibot-makao",
+   "date": "2026-12-07",
+   "title": "Az AgiBot szerviz- és telepítési egységet tervez Makaóban",
+   "summary": "A makaói és hengqini megállapodások helyi integrációt, karbantartást és utószervizt hoznának, a portugál nyelvű piacok felé is.",
+   "actors": [
+    "agibot"
+   ],
+   "url": "https://humanoidroboticstechnology.com/news/agibot-signs-macao-and-hengqin-agreements-to-expand-humanoid-robot-deployment/",
+   "tr": {
+    "en": {
+     "title": "AgiBot plans a deployment and service entity in Macao",
+     "summary": "Agreements with Macao and Hengqin cover local integration, maintenance and after-sales, with Portuguese-speaking markets as a target."
+    },
+    "es": {
+     "title": "AgiBot planea una entidad de despliegue y servicio en Macao",
+     "summary": "Los acuerdos con Macao y Hengqin incluyen integración, mantenimiento y posventa locales, con la mira en mercados de habla portuguesa."
+    },
+    "de": {
+     "title": "AgiBot plant eine Einsatz- und Serviceeinheit in Macau",
+     "summary": "Vereinbarungen mit Macau und Hengqin umfassen Integration, Wartung und After-Sales vor Ort, mit Blick auf portugiesischsprachige Märkte."
+    },
+    "fr": {
+     "title": "AgiBot prévoit une entité de déploiement et de service à Macao",
+     "summary": "Les accords avec Macao et Hengqin couvrent l’intégration, la maintenance et l’après-vente, avec les marchés lusophones en ligne de mire."
+    },
+    "pt": {
+     "title": "AgiBot planeja uma unidade de implantação e serviço em Macau",
+     "summary": "Os acordos com Macau e Hengqin abrangem integração, manutenção e pós-venda locais, mirando mercados de língua portuguesa."
+    },
+    "zh": {
+     "title": "智元计划在澳门设立部署与服务实体",
+     "summary": "与澳门和横琴的协议涵盖本地集成、维护和售后，并瞄准葡语市场。"
+    }
+   }
+  },
+  {
+   "id": "e20261208memories-ai",
+   "date": "2026-12-08",
+   "title": "A Memories.ai robottanító videókat címkéző modelleket adott ki",
+   "summary": "Az öt Memories Replay modell első személyű videókat címkéz; az adatok vásárlói közt van az 1X.",
+   "actors": [
+    "memoriesai",
+    "onex"
+   ],
+   "url": "https://www.humanoidsdaily.com/news/memories-ai-memories-replay-egocentric-video-labeling-models",
+   "tr": {
+    "en": {
+     "title": "Memories.ai releases models that label robot training video",
+     "summary": "Five Memories Replay models label first-person video; humanoid maker 1X is among the data buyers."
+    },
+    "es": {
+     "title": "Memories.ai lanza modelos para etiquetar videos de entrenamiento robótico",
+     "summary": "Cinco modelos Memories Replay etiquetan video en primera persona; 1X está entre los compradores de datos."
+    },
+    "de": {
+     "title": "Memories.ai veröffentlicht Modelle zur Annotation von Robotertrainingsvideos",
+     "summary": "Fünf Memories-Replay-Modelle annotieren Ich-Perspektiven-Videos; 1X gehört zu den Datenkunden."
+    },
+    "fr": {
+     "title": "Memories.ai lance des modèles pour annoter les vidéos d’entraînement robotique",
+     "summary": "Cinq modèles Memories Replay annotent des vidéos à la première personne ; 1X figure parmi les acheteurs de données."
+    },
+    "pt": {
+     "title": "Memories.ai lança modelos que rotulam vídeos de treino de robôs",
+     "summary": "Cinco modelos Memories Replay rotulam vídeos em primeira pessoa; a 1X está entre os compradores dos dados."
+    },
+    "zh": {
+     "title": "Memories.ai 发布机器人训练视频标注模型",
+     "summary": "五款 Memories Replay 模型为第一视角视频做标注，1X 是其数据买家之一。"
+    }
+   }
+  },
+  {
+   "id": "e20261208uk-arak",
+   "date": "2026-12-08",
+   "title": "Felmérés: a humanoidok akár 78%-kal drágábbak Nagy-Britanniában, mint az USA-ban",
+   "summary": "A Jaemi Robot Guide áfa nélküli összevetése szerint a Unitree R1 78%-kal, a G1 egy szezonális árengedmény után 41%-kal drágább a brit piacon.",
+   "actors": [
+    "unitree"
+   ],
+   "url": "https://roboticsandautomationnews.com/2026/12/08/humanoid-robot-prices-up-to-78-percent-higher-in-uk-than-us-survey-finds/108328/",
+   "tr": {
+    "en": {
+     "title": "Survey: humanoids cost up to 78% more in the UK than in the US",
+     "summary": "Jaemi Robot Guide found, excluding VAT, that the Unitree R1 costs 78% more in the UK and the G1 41% more after a seasonal discount."
+    },
+    "es": {
+     "title": "Estudio: los humanoides cuestan hasta 78 % más en el Reino Unido que en EE. UU.",
+     "summary": "Según Jaemi Robot Guide, sin IVA, el Unitree R1 cuesta 78 % más en el Reino Unido y el G1 41 % más tras un descuento de temporada."
+    },
+    "de": {
+     "title": "Erhebung: Humanoide in Großbritannien bis zu 78 % teurer als in den USA",
+     "summary": "Laut Jaemi Robot Guide kostet der Unitree R1 ohne MwSt. in Großbritannien 78 % mehr, der G1 nach einem Saisonrabatt 41 % mehr."
+    },
+    "fr": {
+     "title": "Étude : les humanoïdes jusqu’à 78 % plus chers au Royaume-Uni qu’aux États-Unis",
+     "summary": "Selon Jaemi Robot Guide, hors TVA, le Unitree R1 coûte 78 % plus cher au Royaume-Uni et le G1 41 % après une remise saisonnière."
+    },
+    "pt": {
+     "title": "Pesquisa: humanoides custam até 78% mais no Reino Unido que nos EUA",
+     "summary": "Segundo o Jaemi Robot Guide, sem IVA, o Unitree R1 custa 78% mais no Reino Unido e o G1 41% mais após um desconto sazonal."
+    },
+    "zh": {
+     "title": "调查：人形机器人在英国比美国最多贵 78%",
+     "summary": "Jaemi Robot Guide 按不含增值税价格比较：宇树 R1 在英国贵 78%，G1 在季节性折扣后仍贵 41%。"
+    }
+   }
+  },
+  {
+   "id": "e20261208xsens-nvidia",
+   "date": "2026-12-08",
+   "title": "Az Xsens mozgásrögzítése beépült az NVIDIA Isaac Capture-be",
+   "summary": "A mozgásadat egyedi szoftverhíd nélkül kerül az Isaac Lab és Isaac Sim környezetbe, offline tanításhoz és valós idejű távvezérléshez is.",
+   "actors": [
+    "xsens",
+    "nvidia"
+   ],
+   "url": "https://humanoidroboticstechnology.com/news/xsens-integrates-with-nvidia-isaac-capture-to-speed-up-humanoid-robot-training/",
+   "tr": {
+    "en": {
+     "title": "Xsens motion capture integrates with NVIDIA Isaac Capture",
+     "summary": "Motion data now flows into Isaac Lab and Isaac Sim without custom bridges, for offline training and real-time teleoperation."
+    },
+    "es": {
+     "title": "La captura de movimiento de Xsens se integra en NVIDIA Isaac Capture",
+     "summary": "Los datos de movimiento llegan a Isaac Lab e Isaac Sim sin puentes a medida, para entrenamiento y teleoperación en tiempo real."
+    },
+    "de": {
+     "title": "Xsens-Motion-Capture in NVIDIA Isaac Capture integriert",
+     "summary": "Bewegungsdaten fließen ohne eigene Schnittstellen in Isaac Lab und Isaac Sim, für Training und Echtzeit-Teleoperation."
+    },
+    "fr": {
+     "title": "La capture de mouvement Xsens s’intègre à NVIDIA Isaac Capture",
+     "summary": "Les données de mouvement arrivent dans Isaac Lab et Isaac Sim sans passerelle sur mesure, pour l’entraînement et la téléopération."
+    },
+    "pt": {
+     "title": "Captura de movimento da Xsens integrada ao NVIDIA Isaac Capture",
+     "summary": "Os dados de movimento chegam ao Isaac Lab e Isaac Sim sem pontes sob medida, para treino e teleoperação em tempo real."
+    },
+    "zh": {
+     "title": "Xsens 动作捕捉接入 NVIDIA Isaac Capture",
+     "summary": "动作数据无需定制接口即可进入 Isaac Lab 和 Isaac Sim，支持离线训练和实时遥操作。"
+    }
+   }
+  },
+  {
+   "id": "e20261209noble-moby",
+   "date": "2026-12-09",
+   "title": "A Noble Machines előrendelést nyitott az új Moby humanoidra",
+   "summary": "Ár még nincs; a szállítás 2027 második negyedévében indul.",
+   "actors": [
+    "noblemachines"
+   ],
+   "url": "https://www.humanoidsdaily.com/news/noble-machines-moby-pre-orders-q2-2027",
+   "tr": {
+    "en": {
+     "title": "Noble Machines opens pre-orders for the new Moby humanoid",
+     "summary": "No price yet; shipments start in Q2 2027."
+    },
+    "es": {
+     "title": "Noble Machines abre preventa del nuevo humanoide Moby",
+     "summary": "Aún sin precio; las entregas empiezan en el 2T de 2027."
+    },
+    "de": {
+     "title": "Noble Machines öffnet Vorbestellungen für den neuen Humanoiden Moby",
+     "summary": "Noch kein Preis; Auslieferung ab dem 2. Quartal 2027."
+    },
+    "fr": {
+     "title": "Noble Machines ouvre les précommandes du nouvel humanoïde Moby",
+     "summary": "Pas encore de prix ; livraisons à partir du T2 2027."
+    },
+    "pt": {
+     "title": "Noble Machines abre pré-venda do novo humanoide Moby",
+     "summary": "Ainda sem preço; entregas a partir do 2º tri de 2027."
+    },
+    "zh": {
+     "title": "Noble Machines 开启新一代 Moby 人形机器人预订",
+     "summary": "尚未公布价格，2027 年第二季度开始发货。"
+    }
+   }
+  },
+  {
+   "id": "e20261209pudu-d9",
+   "date": "2026-12-09",
+   "title": "A Pudu Dubajban mutatta be a megújított D9 humanoidot",
+   "summary": "A GITEX kiállítás a D9 első Kínán kívüli bemutatkozása volt; árat és szállítási időt nem közöltek.",
+   "actors": [
+    "pudu"
+   ],
+   "url": "https://www.humanoidsdaily.com/news/pudu-d9-upgraded-humanoid-gitex-dubai-smart-mall",
+   "tr": {
+    "en": {
+     "title": "Pudu shows the upgraded D9 humanoid in Dubai",
+     "summary": "GITEX was the D9’s first appearance outside China; no price or delivery date was given."
+    },
+    "es": {
+     "title": "Pudu presenta en Dubái el humanoide D9 renovado",
+     "summary": "GITEX fue la primera aparición del D9 fuera de China; sin precio ni fecha de entrega."
+    },
+    "de": {
+     "title": "Pudu zeigt den überarbeiteten Humanoiden D9 in Dubai",
+     "summary": "Die GITEX war der erste Auftritt des D9 außerhalb Chinas; ohne Preis und Liefertermin."
+    },
+    "fr": {
+     "title": "Pudu présente à Dubaï son humanoïde D9 amélioré",
+     "summary": "Le GITEX marquait la première sortie du D9 hors de Chine ; ni prix ni date de livraison."
+    },
+    "pt": {
+     "title": "Pudu apresenta o humanoide D9 atualizado em Dubai",
+     "summary": "A GITEX foi a primeira aparição do D9 fora da China; sem preço nem prazo."
+    },
+    "zh": {
+     "title": "普渡在迪拜展示升级版 D9 人形机器人",
+     "summary": "GITEX 是 D9 首次在中国以外亮相，未公布价格和交付时间。"
+    }
+   }
+  },
+  {
+   "id": "e20261209worldmechanics",
+   "date": "2026-12-09",
+   "title": "A World Mechanics 30 millió dollárral indult a fizikai MI megértésére",
+   "summary": "A pre-seed kört az Andreessen Horowitz vezette.",
+   "actors": [
+    "worldmechanics"
+   ],
+   "url": "https://cryptobriefing.com/world-mechanics-30m-physical-ai-interpretability/",
+   "tr": {
+    "en": {
+     "title": "World Mechanics launches with $30M to explain physical AI",
+     "summary": "Andreessen Horowitz led the pre-seed round."
+    },
+    "es": {
+     "title": "World Mechanics arranca con 30 M USD para explicar la IA física",
+     "summary": "Andreessen Horowitz lideró la ronda pre-seed."
+    },
+    "de": {
+     "title": "World Mechanics startet mit 30 Mio. USD, um physische KI zu erklären",
+     "summary": "Andreessen Horowitz führte die Pre-Seed-Runde an."
+    },
+    "fr": {
+     "title": "World Mechanics se lance avec 30 M$ pour expliquer l’IA physique",
+     "summary": "Andreessen Horowitz a mené le tour de pré-amorçage."
+    },
+    "pt": {
+     "title": "World Mechanics estreia com US$ 30 mi para explicar a IA física",
+     "summary": "A rodada pré-seed foi liderada pela Andreessen Horowitz."
+    },
+    "zh": {
+     "title": "World Mechanics 获 3000 万美元启动，研究物理 AI 可解释性",
+     "summary": "本轮种子前融资由 Andreessen Horowitz 领投。"
+    }
+   }
+  },
+  {
+   "id": "e20261210blackforest-mimic",
+   "date": "2026-12-10",
+   "title": "A Black Forest Labs felvásárolta a zürichi Mimic Roboticsot",
+   "summary": "A Mimic a német MI-labor robotikai részlege lesz; a vételárat nem közölték.",
+   "actors": [
+    "blackforest",
+    "mimic"
+   ],
+   "url": "https://www.humanoidsdaily.com/news/black-forest-labs-acquires-mimic-robotics",
+   "tr": {
+    "en": {
+     "title": "Black Forest Labs acquires Zurich’s Mimic Robotics",
+     "summary": "Mimic becomes the German AI lab’s robotics division; no price was disclosed."
+    },
+    "es": {
+     "title": "Black Forest Labs adquiere Mimic Robotics de Zúrich",
+     "summary": "Mimic pasa a ser la división de robótica del laboratorio alemán; no se reveló el precio."
+    },
+    "de": {
+     "title": "Black Forest Labs übernimmt Mimic Robotics aus Zürich",
+     "summary": "Mimic wird zur Robotiksparte des deutschen KI-Labors; der Preis wurde nicht genannt."
+    },
+    "fr": {
+     "title": "Black Forest Labs rachète la zurichoise Mimic Robotics",
+     "summary": "Mimic devient la division robotique du laboratoire allemand ; montant non communiqué."
+    },
+    "pt": {
+     "title": "Black Forest Labs adquire a Mimic Robotics, de Zurique",
+     "summary": "A Mimic vira a divisão de robótica do laboratório alemão; o valor não foi divulgado."
+    },
+    "zh": {
+     "title": "Black Forest Labs 收购苏黎世 Mimic Robotics",
+     "summary": "Mimic 成为这家德国 AI 实验室的机器人部门，交易金额未披露。"
+    }
+   }
+  },
+  {
+   "id": "e20261210koid-hub",
+   "date": "2026-12-10",
+   "title": "Humanoid-bemutatóterem és üzlet nyílt New York SoHo negyedében",
+   "summary": "A KraneShares KOID HUB nevű helyén 2027. január 15-ig élő bemutatók, távvezérlési játékok és vásárolható okoseszközök várják a látogatókat.",
+   "actors": [
+    "koid",
+    "unitree",
+    "booster",
+    "engineeredarts",
+    "pudu"
+   ],
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419149/0/en/koid-hub-now-open-in-soho-nyc-where-humans-meet-robots.html",
+   "tr": {
+    "en": {
+     "title": "Humanoid showroom and shop opens in New York’s SoHo",
+     "summary": "KraneShares’ KOID HUB offers live demos, teleoperation games and consumer robots for sale until 15 January 2027."
+    },
+    "es": {
+     "title": "Abre en SoHo, Nueva York, una sala y tienda de humanoides",
+     "summary": "El KOID HUB de KraneShares ofrece demostraciones, juegos de teleoperación y robots de consumo a la venta hasta el 15 de enero de 2027."
+    },
+    "de": {
+     "title": "Humanoiden-Showroom mit Shop in New Yorks SoHo eröffnet",
+     "summary": "Der KOID HUB von KraneShares bietet bis 15. Januar 2027 Vorführungen, Teleoperationsspiele und Consumer-Roboter zum Kauf."
+    },
+    "fr": {
+     "title": "Un showroom-boutique d’humanoïdes ouvre à SoHo, New York",
+     "summary": "Le KOID HUB de KraneShares propose démonstrations, jeux de téléopération et robots grand public à la vente jusqu’au 15 janvier 2027."
+    },
+    "pt": {
+     "title": "Showroom e loja de humanoides abre no SoHo, em Nova York",
+     "summary": "O KOID HUB da KraneShares tem demonstrações, jogos de teleoperação e robôs de consumo à venda até 15 de janeiro de 2027."
+    },
+    "zh": {
+     "title": "纽约 SoHo 开设人形机器人展厅兼商店",
+     "summary": "KraneShares 的 KOID HUB 提供现场演示、遥操作体验和消费级机器人销售，开放至 2027 年 1 月 15 日。"
+    }
+   }
+  },
+  {
+   "id": "e20261210lyte-real2sim",
+   "date": "2026-12-10",
+   "title": "A Lyte valós terekből készít szimulációt, és az OpenAI-tól hozott operatív vezetőt",
+   "summary": "Valós raktárak és gyárak szkenjeiből szimulációra kész környezet készül; Morgan Teachworth lett a cég első COO-ja.",
+   "actors": [
+    "lyte"
+   ],
+   "url": "https://www.humanoidsdaily.com/news/lyte-real-to-sim-workflow-openai-morgan-teachworth-coo",
+   "tr": {
+    "en": {
+     "title": "Lyte launches a real-to-sim workflow and hires an OpenAI robotics leader as COO",
+     "summary": "Scans of real warehouses and factories become simulation-ready; Morgan Teachworth joins as the first COO."
+    },
+    "es": {
+     "title": "Lyte lanza un flujo real-a-simulación y ficha a un directivo de OpenAI como COO",
+     "summary": "Los escaneos de almacenes y fábricas reales se vuelven entornos de simulación; Morgan Teachworth es el primer COO."
+    },
+    "de": {
+     "title": "Lyte startet Real-to-Sim-Workflow und holt OpenAI-Manager als COO",
+     "summary": "Scans realer Lager und Fabriken werden simulationsfähig; Morgan Teachworth wird erster COO."
+    },
+    "fr": {
+     "title": "Lyte lance un flux réel-vers-simulation et recrute un responsable d’OpenAI comme COO",
+     "summary": "Des scans d’entrepôts et d’usines deviennent des environnements de simulation ; Morgan Teachworth devient le premier COO."
+    },
+    "pt": {
+     "title": "Lyte lança fluxo do real para a simulação e contrata líder da OpenAI como COO",
+     "summary": "Escaneamentos de armazéns e fábricas viram ambientes de simulação; Morgan Teachworth é o primeiro COO."
+    },
+    "zh": {
+     "title": "Lyte 推出“实景到仿真”流程并聘请 OpenAI 机器人运营负责人任 COO",
+     "summary": "真实仓库与工厂扫描可转为仿真环境；Morgan Teachworth 出任首位首席运营官。"
+    }
+   }
+  },
+  {
+   "id": "e20261210wandercraft",
+   "date": "2026-12-10",
+   "title": "A Wandercraft Calvin humanoidja két óra alatt 2000 kg-ot mozgatott meg",
+   "summary": "A cég videója és adatai szerint; nem derül ki, hogy a futás teljesen önálló volt-e.",
+   "actors": [
+    "wandercraft"
+   ],
+   "url": "https://www.humanoidsdaily.com/news/wandercraft-calvin-two-hour-endurance-run-2000-kg",
+   "tr": {
+    "en": {
+     "title": "Wandercraft’s Calvin moves 2,000 kg in a two-hour run",
+     "summary": "Per the company’s own video and figures; it does not say whether the run was fully autonomous."
+    },
+    "es": {
+     "title": "El Calvin de Wandercraft mueve 2000 kg en dos horas",
+     "summary": "Según el video y cifras de la empresa; no se aclara si fue totalmente autónomo."
+    },
+    "de": {
+     "title": "Wandercrafts Calvin bewegt 2.000 kg in zwei Stunden",
+     "summary": "Laut Video und Angaben der Firma; ob der Lauf voll autonom war, bleibt offen."
+    },
+    "fr": {
+     "title": "Calvin de Wandercraft déplace 2 000 kg en deux heures",
+     "summary": "Selon la vidéo et les chiffres de l’entreprise ; l’autonomie complète n’est pas précisée."
+    },
+    "pt": {
+     "title": "Calvin, da Wandercraft, move 2.000 kg em duas horas",
+     "summary": "Segundo vídeo e dados da empresa; não informa se foi totalmente autônomo."
+    },
+    "zh": {
+     "title": "Wandercraft 的 Calvin 两小时搬运 2000 公斤",
+     "summary": "数据来自公司视频，未说明是否全程自主。"
+    }
+   }
+  },
+  {
+   "id": "e20261211agibot-lingyi",
+   "date": "2026-12-11",
+   "title": "AgiBot Elf G2 robotok álltak munkába a Lingyi gyárában",
+   "summary": "A méretellenőrző sorra kb. egy hét alatt álltak be, a telepítést a Lingyi saját csapata végezte.",
+   "actors": [
+    "agibot",
+    "lingyi"
+   ],
+   "url": "https://autonews.gasgoo.com/articles/icv/agibot-robots-start-working-at-lingyi-factory-2131284481893654529",
+   "tr": {
+    "en": {
+     "title": "AgiBot Elf G2 robots start work at a Lingyi factory",
+     "summary": "They joined an inspection line in about a week, deployed by Lingyi’s own team."
+    },
+    "es": {
+     "title": "Robots AgiBot Elf G2 empiezan a trabajar en una fábrica de Lingyi",
+     "summary": "Se integraron a una línea de inspección en una semana, desplegados por el propio equipo de Lingyi."
+    },
+    "de": {
+     "title": "AgiBot-Elf-G2-Roboter nehmen Arbeit in Lingyi-Werk auf",
+     "summary": "In etwa einer Woche in eine Prüflinie integriert, vom eigenen Lingyi-Team."
+    },
+    "fr": {
+     "title": "Des robots AgiBot Elf G2 au travail dans une usine Lingyi",
+     "summary": "Intégrés à une ligne de contrôle en une semaine environ, par l’équipe de Lingyi."
+    },
+    "pt": {
+     "title": "Robôs AgiBot Elf G2 começam a trabalhar em fábrica da Lingyi",
+     "summary": "Entraram numa linha de inspeção em cerca de uma semana, implantados pela equipe da própria Lingyi."
+    },
+    "zh": {
+     "title": "智元精灵 G2 在领益智造工厂上岗",
+     "summary": "约一周即接入尺寸检测产线，由领益自有团队完成部署。"
+    }
+   }
+  },
+  {
+   "id": "e20261211gene01",
+   "date": "2026-12-11",
+   "title": "Sorozatgyártásba került a Generative Bionics GENE.01 humanoidja",
+   "summary": "Az olasz cég kültéri futást és digitális iker alapú útvonaltervezést mutatott; darabszámot és árat nem közölt.",
+   "actors": [
+    "generativebionics"
+   ],
+   "url": "https://www.humanoidsdaily.com/news/generative-bionics-gene-01-batch-production-digital-twin-running",
+   "tr": {
+    "en": {
+     "title": "Generative Bionics puts GENE.01 into batch production",
+     "summary": "The Italian firm showed outdoor running and digital-twin route planning; no batch size or price was given."
+    },
+    "es": {
+     "title": "Generative Bionics inicia la producción por lotes del GENE.01",
+     "summary": "La firma italiana mostró carrera al aire libre y planificación con gemelo digital; sin cifras ni precio."
+    },
+    "de": {
+     "title": "Generative Bionics startet die Losfertigung des GENE.01",
+     "summary": "Die italienische Firma zeigte Laufen im Freien und Routenplanung per digitalem Zwilling; ohne Stückzahl und Preis."
+    },
+    "fr": {
+     "title": "Generative Bionics lance la production par lots du GENE.01",
+     "summary": "La société italienne montre course en extérieur et planification par jumeau numérique ; ni volume ni prix."
+    },
+    "pt": {
+     "title": "Generative Bionics inicia a produção em lotes do GENE.01",
+     "summary": "A empresa italiana mostrou corrida ao ar livre e planejamento com gêmeo digital; sem volume nem preço."
+    },
+    "zh": {
+     "title": "Generative Bionics 的 GENE.01 进入批量生产",
+     "summary": "这家意大利公司展示了户外奔跑和基于数字孪生的路径规划，未公布批量与价格。"
+    }
+   }
+  },
+  {
+   "id": "e20261211norinco",
+   "date": "2026-12-11",
+   "title": "Kína páncélozott humanoidot mutatott be a zhuhai légikiállításon",
+   "summary": "A Norinco képviselője szerint a robot még nem harcképes.",
+   "actors": [
+    "norinco"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow",
+   "tr": {
+    "en": {
+     "title": "China shows an armoured humanoid at Airshow China in Zhuhai",
+     "summary": "A Norinco representative said the robot is not yet ready for the battlefield."
+    },
+    "es": {
+     "title": "China muestra un humanoide blindado en el Airshow de Zhuhai",
+     "summary": "Un representante de Norinco dijo que aún no está listo para el combate."
+    },
+    "de": {
+     "title": "China zeigt gepanzerten Humanoiden auf der Airshow in Zhuhai",
+     "summary": "Laut einem Norinco-Vertreter ist der Roboter noch nicht einsatzreif."
+    },
+    "fr": {
+     "title": "La Chine présente un humanoïde blindé au salon de Zhuhai",
+     "summary": "Selon un représentant de Norinco, le robot n’est pas encore prêt au combat."
+    },
+    "pt": {
+     "title": "China mostra humanoide blindado no Airshow de Zhuhai",
+     "summary": "Um representante da Norinco disse que o robô ainda não está pronto para o combate."
+    },
+    "zh": {
+     "title": "中国在珠海航展展示装甲人形机器人",
+     "summary": "兵器工业集团代表称该机器人尚未具备实战条件。"
+    }
+   }
+  },
+  {
+   "id": "e20261211uma-kez",
+   "date": "2026-12-11",
+   "title": "Az UMA saját ínhajtású kezet épített ipari humanoidjához",
+   "summary": "A cserélhető ujjú kéz a videókon 32 kg-os kettlebellt emel.",
+   "actors": [
+    "uma"
+   ],
+   "url": "https://www.humanoidsdaily.com/news/uma-tendon-driven-hand-astro-humanoid",
+   "tr": {
+    "en": {
+     "title": "UMA builds its own tendon-driven hand for industrial humanoids",
+     "summary": "The hand, with swappable fingers, lifts a 32 kg kettlebell in company videos."
+    },
+    "es": {
+     "title": "UMA crea su propia mano de tendones para humanoides industriales",
+     "summary": "La mano, con dedos intercambiables, levanta una pesa rusa de 32 kg en videos de la empresa."
+    },
+    "de": {
+     "title": "UMA baut eigene sehnengetriebene Hand für Industrie-Humanoide",
+     "summary": "Die Hand mit tauschbaren Fingern hebt in Firmenvideos eine 32-kg-Kettlebell."
+    },
+    "fr": {
+     "title": "UMA conçoit sa propre main à tendons pour humanoïdes industriels",
+     "summary": "La main aux doigts remplaçables soulève un kettlebell de 32 kg dans les vidéos."
+    },
+    "pt": {
+     "title": "UMA cria sua própria mão por tendões para humanoides industriais",
+     "summary": "A mão, com dedos substituíveis, levanta um kettlebell de 32 kg nos vídeos."
+    },
+    "zh": {
+     "title": "UMA 为工业人形机器人自研腱驱动灵巧手",
+     "summary": "该手指可更换的灵巧手在公司视频中提起 32 公斤壶铃。"
+    }
+   }
+  },
+  {
+   "id": "e20261214lg-display",
+   "date": "2026-12-14",
+   "title": "Az LG Display arcot adó kijelzőt mutat be humanoidokhoz a CES-en",
+   "summary": "A Real-Face Display követi a néző szemét, arckifejezést mutat, és szöveges módra is vált.",
+   "actors": [
+    "lg"
+   ],
+   "url": "https://humanoidroboticstechnology.com/news/lg-display-to-unveil-real-face-display-for-humanoid-robots-at-ces-2027/",
+   "tr": {
+    "en": {
+     "title": "LG Display to show a face display for humanoids at CES 2027",
+     "summary": "The Real-Face Display tracks the viewer’s eyes, shows expressions and can switch to a text mode."
+    },
+    "es": {
+     "title": "LG Display mostrará una pantalla-rostro para humanoides en el CES 2027",
+     "summary": "La Real-Face Display sigue la mirada, muestra expresiones y cambia a modo texto."
+    },
+    "de": {
+     "title": "LG Display zeigt Gesichtsdisplay für Humanoide auf der CES 2027",
+     "summary": "Das Real-Face-Display folgt den Augen, zeigt Mimik und wechselt in einen Textmodus."
+    },
+    "fr": {
+     "title": "LG Display présentera un écran-visage pour humanoïdes au CES 2027",
+     "summary": "Le Real-Face Display suit le regard, affiche des expressions et passe en mode texte."
+    },
+    "pt": {
+     "title": "LG Display mostrará tela-rosto para humanoides na CES 2027",
+     "summary": "A Real-Face Display acompanha o olhar, mostra expressões e muda para modo de texto."
+    },
+    "zh": {
+     "title": "LG Display 将在 CES 2027 展示人形机器人面部显示屏",
+     "summary": "该屏幕可追踪视线、显示表情，并切换到文字模式。"
+    }
+   }
+  },
+  {
+   "id": "e20261214ti5",
+   "date": "2026-12-14",
+   "title": "A Ti5 tíz automata ízületimodul-gyártósort indított el",
+   "summary": "Soronként kb. 90 másodpercenként készül egy modul; a cég szerint a teljes modul költsége több mint 60%-kal csökkent.",
+   "actors": [
+    "ti5"
+   ],
+   "url": "https://humanoidroboticstechnology.com/news/ti5-robot-puts-10-automated-joint-module-lines-into-production-for-humanoid-robots/",
+   "tr": {
+    "en": {
+     "title": "Ti5 Robot starts 10 automated joint-module lines",
+     "summary": "Each line finishes a module about every 90 seconds; the company says module cost fell by more than 60%."
+    },
+    "es": {
+     "title": "Ti5 pone en marcha 10 líneas automatizadas de módulos articulares",
+     "summary": "Cada línea termina un módulo cada 90 segundos; la empresa dice que el costo bajó más de 60 %."
+    },
+    "de": {
+     "title": "Ti5 nimmt 10 automatisierte Linien für Gelenkmodule in Betrieb",
+     "summary": "Jede Linie fertigt etwa alle 90 Sekunden ein Modul; laut Firma sanken die Kosten um über 60 %."
+    },
+    "fr": {
+     "title": "Ti5 met en service 10 lignes automatisées de modules d’articulation",
+     "summary": "Chaque ligne produit un module toutes les 90 secondes environ ; le coût aurait baissé de plus de 60 %."
+    },
+    "pt": {
+     "title": "Ti5 coloca em produção 10 linhas automatizadas de módulos de junta",
+     "summary": "Cada linha conclui um módulo a cada 90 segundos; a empresa diz que o custo caiu mais de 60%."
+    },
+    "zh": {
+     "title": "钛虎机器人投产 10 条自动化关节模组产线",
+     "summary": "每条产线约 90 秒下线一个模组，公司称模组成本降低超过 60%。"
+    }
+   }
   }
  ],
  "glossary": [
@@ -8815,6 +11904,120 @@
      "cat": "运营与商业"
     }
    }
+  },
+  {
+   "id": "dualuse",
+   "long": "Kína 2026 végétől a nagy sebességű, nagy teherbírású lábas robotokat és a hozzájuk tartozó szoftvert, technológiát és erős ízületi modulokat engedélyhez köti. A vámáru-nyilatkozaton a szállítmányt kettős felhasználásúként kell jelölni, ezért a beszerzés és a szerviz tervezésekor számolni kell az átfutási idővel.",
+   "short": "Polgári és katonai célra is használható áru, amelynek exportjához engedély kell.",
+   "term": "Kettős felhasználású termék (dual-use)",
+   "tr": {
+    "de": {
+     "long": "Ab Ende 2026 verlangt China Lizenzen für den Export schneller, schwerer Laufroboter sowie zugehöriger Software, Technologie und starker Gelenkmodule. Sendungen müssen in der Zollanmeldung als Dual-Use gekennzeichnet werden, daher sind Vorlaufzeiten bei Einkauf und Service einzuplanen.",
+     "short": "Güter für zivile und militärische Zwecke, deren Ausfuhr eine Genehmigung erfordert.",
+     "term": "Dual-Use-Gut"
+    },
+    "en": {
+     "long": "From the end of 2026 China licenses exports of fast, heavy legged robots and the related software, technology and strong joint modules. Shipments must be marked as dual-use on the customs declaration, so lead times need to be planned into purchasing and servicing.",
+     "short": "Goods usable for civilian and military purposes whose export requires a licence.",
+     "term": "Dual-use item"
+    },
+    "es": {
+     "long": "Desde finales de 2026 China exige licencia para exportar robots con patas rápidos y pesados, además de su software, tecnología y módulos de articulación potentes. Los envíos deben marcarse como de doble uso en la declaración aduanera, así que hay que prever plazos en compras y servicio.",
+     "short": "Bienes utilizables con fines civiles y militares cuya exportación requiere licencia.",
+     "term": "Producto de doble uso"
+    },
+    "fr": {
+     "long": "À partir de fin 2026, la Chine soumet à licence l’export des robots à pattes rapides et lourds ainsi que des logiciels, technologies et modules d’articulation puissants associés. Les envois doivent être déclarés comme à double usage en douane ; il faut donc prévoir des délais pour les achats et le service.",
+     "short": "Biens utilisables à des fins civiles et militaires dont l’exportation exige une licence.",
+     "term": "Bien à double usage"
+    },
+    "pt": {
+     "long": "A partir do fim de 2026, a China exige licença para exportar robôs com pernas rápidos e pesados, além de software, tecnologia e módulos de articulação potentes. As remessas devem ser marcadas como de uso duplo na declaração aduaneira, então é preciso prever prazos em compras e manutenção.",
+     "short": "Bens utilizáveis para fins civis e militares cuja exportação exige licença.",
+     "term": "Bem de uso duplo"
+    },
+    "zh": {
+     "long": "自 2026 年底起，中国对高速、重型足式机器人及相关软件、技术和高扭矩关节模组的出口实行许可。货物在报关单上须标注为两用物项，因此采购和售后需预留周期。",
+     "short": "可民用也可军用、出口需许可的物项。",
+     "term": "两用物项"
+    }
+   }
+  },
+  {
+   "id": "inhajtas",
+   "term": "Ínhajtású kéz",
+   "short": "Olyan robotkéz, amelynek ujjait zsinórok mozgatják, a motorok távolabb ülnek.",
+   "long": "A motorok a tenyérben vagy az alkarban vannak, így az ujjak könnyebbek és cserélhetők. Szervizszempontból a feszítés és a kopó zsinórok karbantartást igényelnek.",
+   "tr": {
+    "en": {
+     "term": "Tendon-driven hand",
+     "short": "A robot hand whose fingers are pulled by cables, with motors placed farther back.",
+     "long": "Motors sit in the palm or forearm, so fingers are lighter and swappable. For service, cable tension and wear need maintenance."
+    },
+    "es": {
+     "term": "Mano accionada por tendones",
+     "short": "Mano robótica cuyos dedos se mueven con cables, con los motores más atrás.",
+     "long": "Los motores van en la palma o el antebrazo, así los dedos son ligeros e intercambiables. En servicio, hay que ajustar la tensión y revisar el desgaste."
+    },
+    "de": {
+     "term": "Sehnengetriebene Hand",
+     "short": "Roboterhand, deren Finger per Seilzug bewegt werden; die Motoren sitzen weiter hinten.",
+     "long": "Die Motoren sitzen in Handfläche oder Unterarm; Finger werden leichter und tauschbar. Im Service müssen Spannung und Verschleiß gewartet werden."
+    },
+    "fr": {
+     "term": "Main à tendons",
+     "short": "Main robotique dont les doigts sont tirés par des câbles, les moteurs étant placés en retrait.",
+     "long": "Les moteurs sont dans la paume ou l’avant-bras, les doigts sont plus légers et remplaçables. La maintenance porte sur la tension et l’usure."
+    },
+    "pt": {
+     "term": "Mão acionada por tendões",
+     "short": "Mão robótica cujos dedos são puxados por cabos, com motores mais afastados.",
+     "long": "Os motores ficam na palma ou no antebraço, deixando os dedos leves e substituíveis. Na assistência, tensão e desgaste exigem manutenção."
+    },
+    "zh": {
+     "term": "腱驱动灵巧手",
+     "short": "手指由线缆牵引、电机后置的机器人手。",
+     "long": "电机位于手掌或前臂，手指更轻且可更换；维护时需关注线缆张力与磨损。"
+    }
+   }
+  },
+  {
+   "id": "real2sim",
+   "term": "Valóságból szimulációba (real-to-sim)",
+   "short": "Egy valós helyszín beszkennelése és gyakorlópályává alakítása.",
+   "long": "Az ügyfél raktárát vagy gyárát digitálisan lemásolják, így a robot még a kiszállítás előtt begyakorolhatja a feladatot. Kevesebb helyszíni betanítási időt és kockázatot jelent.",
+   "tr": {
+    "en": {
+     "term": "Real-to-sim",
+     "short": "Scanning a real site and turning it into a practice environment.",
+     "long": "A customer’s warehouse or factory is copied digitally so the robot can rehearse before arriving, cutting on-site setup time and risk."
+    },
+    "es": {
+     "term": "Real-a-simulación",
+     "short": "Escanear un sitio real y convertirlo en entorno de práctica.",
+     "long": "Se copia digitalmente el almacén o la fábrica del cliente para que el robot ensaye antes de llegar, con menos tiempo y riesgo en sitio."
+    },
+    "de": {
+     "term": "Real-to-Sim",
+     "short": "Einen realen Ort scannen und in eine Übungsumgebung verwandeln.",
+     "long": "Lager oder Werk des Kunden werden digital nachgebildet, damit der Roboter vorab üben kann; das senkt Einrichtzeit und Risiko vor Ort."
+    },
+    "fr": {
+     "term": "Réel-vers-simulation",
+     "short": "Scanner un lieu réel pour en faire un terrain d’entraînement.",
+     "long": "L’entrepôt ou l’usine du client est copié numériquement pour que le robot répète avant d’arriver, ce qui réduit le temps et le risque sur site."
+    },
+    "pt": {
+     "term": "Real para simulação",
+     "short": "Escanear um local real e transformá-lo em ambiente de treino.",
+     "long": "O armazém ou a fábrica do cliente é copiado digitalmente para o robô ensaiar antes de chegar, reduzindo tempo e risco no local."
+    },
+    "zh": {
+     "term": "实景到仿真",
+     "short": "扫描真实场地并将其变为训练环境。",
+     "long": "将客户仓库或工厂数字化复制，让机器人到场前先行演练，减少现场部署时间与风险。"
+    }
+   }
   }
  ],
  "sources": [
@@ -8844,7 +12047,8 @@
     "zh": {
      "lang": "英语"
     }
-   }
+   },
+   "lastChecked": "2026-12-07"
   },
   {
    "id": "s02",
@@ -8900,7 +12104,8 @@
     "zh": {
      "lang": "英语"
     }
-   }
+   },
+   "lastChecked": "2026-12-07"
   },
   {
    "id": "s04",
@@ -8934,7 +12139,8 @@
      "cat": "机构",
      "lang": "英语"
     }
-   }
+   },
+   "lastChecked": "2026-12-14"
   },
   {
    "id": "s05",
@@ -8962,7 +12168,8 @@
     "zh": {
      "lang": "英语"
     }
-   }
+   },
+   "lastChecked": "2026-12-14"
   },
   {
    "id": "s06",
@@ -9034,7 +12241,8 @@
     "zh": {
      "lang": "英语"
     }
-   }
+   },
+   "lastChecked": "2026-12-14"
   },
   {
    "id": "s09",
@@ -9134,7 +12342,8 @@
     "zh": {
      "cat": "交易所披露文件"
     }
-   }
+   },
+   "lastChecked": "2026-12-07"
   },
   {
    "id": "s13",
@@ -9150,7 +12359,8 @@
     "fr": {},
     "pt": {},
     "zh": {}
-   }
+   },
+   "lastChecked": "2026-12-07"
   },
   {
    "id": "s14",
@@ -9238,7 +12448,8 @@
     "fr": {},
     "pt": {},
     "zh": {}
-   }
+   },
+   "lastChecked": "2026-12-14"
   },
   {
    "id": "s18",
@@ -9302,7 +12513,8 @@
    "lang": "angol",
    "name": "TechNode",
    "url": "https://technode.com",
-   "why": "Kínai technológiai piac és piaci részesedések"
+   "why": "Kínai technológiai piac és piaci részesedések",
+   "lastChecked": "2026-12-14"
   },
   {
    "id": "s00",
@@ -9341,6 +12553,491 @@
      "cat": "市场研究",
      "lang": "英语",
      "why": "按制造商划分的季度人形机器人出货数据"
+    }
+   }
+  },
+  {
+   "id": "s21",
+   "cat": "Katalógus és adatbázis",
+   "lang": "angol",
+   "name": "Robotico",
+   "tr": {
+    "de": {
+     "cat": "Katalog und Datenbank",
+     "lang": "Englisch",
+     "why": "Katalog humanoider Roboter mit Herstellern und Modellen; zum Entdecken und Gegenprüfen."
+    },
+    "en": {
+     "cat": "Catalog and database",
+     "lang": "English",
+     "why": "Humanoid robot catalog with makers and models; for discovery and cross-checking."
+    },
+    "es": {
+     "cat": "Catálogo y base de datos",
+     "lang": "inglés",
+     "why": "Catálogo de robots humanoides con fabricantes y modelos; para descubrir y contrastar datos."
+    },
+    "fr": {
+     "cat": "Catalogue et base de données",
+     "lang": "anglais",
+     "why": "Catalogue de robots humanoïdes avec fabricants et modèles ; pour la découverte et le recoupement."
+    },
+    "pt": {
+     "cat": "Catálogo e base de dados",
+     "lang": "inglês",
+     "why": "Catálogo de robôs humanoides com fabricantes e modelos; para descoberta e conferência."
+    },
+    "zh": {
+     "cat": "目录与数据库",
+     "lang": "英语",
+     "why": "人形机器人目录，含厂商与型号；用于发现线索和交叉核对。"
+    }
+   },
+   "url": "https://robotico.market/humanoids",
+   "why": "Humanoid robot katalógus gyártókkal és modellekkel; felfedezésre és ellenőrzésre"
+  },
+  {
+   "id": "s22",
+   "cat": "Katalógus és adatbázis",
+   "lang": "angol",
+   "name": "Humanoid-robots.io",
+   "tr": {
+    "de": {
+     "cat": "Katalog und Datenbank",
+     "lang": "Englisch",
+     "why": "Roboterdatenbank mit Spezifikationen; zum Entdecken und Gegenprüfen."
+    },
+    "en": {
+     "cat": "Catalog and database",
+     "lang": "English",
+     "why": "Robot database with specifications; for discovery and cross-checking."
+    },
+    "es": {
+     "cat": "Catálogo y base de datos",
+     "lang": "inglés",
+     "why": "Base de datos de robots con especificaciones; para descubrir y contrastar datos."
+    },
+    "fr": {
+     "cat": "Catalogue et base de données",
+     "lang": "anglais",
+     "why": "Base de données de robots avec spécifications ; pour la découverte et le recoupement."
+    },
+    "pt": {
+     "cat": "Catálogo e base de dados",
+     "lang": "inglês",
+     "why": "Base de dados de robôs com especificações; para descoberta e conferência."
+    },
+    "zh": {
+     "cat": "目录与数据库",
+     "lang": "英语",
+     "why": "带规格参数的机器人数据库；用于发现线索和交叉核对。"
+    }
+   },
+   "url": "https://www.humanoid-robots.io/robots",
+   "why": "Robotadatbázis műszaki adatokkal; felfedezésre és ellenőrzésre"
+  },
+  {
+   "id": "s23",
+   "cat": "Katalógus és adatbázis",
+   "lang": "angol",
+   "name": "RoboHuman",
+   "tr": {
+    "de": {
+     "cat": "Katalog und Datenbank",
+     "lang": "Englisch",
+     "why": "Übersichtsseite zu humanoiden Robotern; zum Entdecken und Gegenprüfen."
+    },
+    "en": {
+     "cat": "Catalog and database",
+     "lang": "English",
+     "why": "Humanoid robot overview site; for discovery and cross-checking."
+    },
+    "es": {
+     "cat": "Catálogo y base de datos",
+     "lang": "inglés",
+     "why": "Sitio de referencia sobre robots humanoides; para descubrir y contrastar datos."
+    },
+    "fr": {
+     "cat": "Catalogue et base de données",
+     "lang": "anglais",
+     "why": "Site de référence sur les robots humanoïdes ; pour la découverte et le recoupement."
+    },
+    "pt": {
+     "cat": "Catálogo e base de dados",
+     "lang": "inglês",
+     "why": "Site de referência sobre robôs humanoides; para descoberta e conferência."
+    },
+    "zh": {
+     "cat": "目录与数据库",
+     "lang": "英语",
+     "why": "人形机器人综合介绍网站；用于发现线索和交叉核对。"
+    }
+   },
+   "url": "https://robohuman.org/",
+   "why": "Humanoid robotos áttekintő oldal; felfedezésre és ellenőrzésre"
+  },
+  {
+   "id": "s24",
+   "cat": "Katalógus és adatbázis",
+   "lang": "angol",
+   "name": "Humanoid Robot List",
+   "tr": {
+    "de": {
+     "cat": "Katalog und Datenbank",
+     "lang": "Englisch",
+     "why": "Liste humanoider Roboter und Hersteller; zum Entdecken und Gegenprüfen."
+    },
+    "en": {
+     "cat": "Catalog and database",
+     "lang": "English",
+     "why": "List of humanoid robots and makers; for discovery and cross-checking."
+    },
+    "es": {
+     "cat": "Catálogo y base de datos",
+     "lang": "inglés",
+     "why": "Lista de robots humanoides y fabricantes; para descubrir y contrastar datos."
+    },
+    "fr": {
+     "cat": "Catalogue et base de données",
+     "lang": "anglais",
+     "why": "Liste de robots humanoïdes et de fabricants ; pour la découverte et le recoupement."
+    },
+    "pt": {
+     "cat": "Catálogo e base de dados",
+     "lang": "inglês",
+     "why": "Lista de robôs humanoides e fabricantes; para descoberta e conferência."
+    },
+    "zh": {
+     "cat": "目录与数据库",
+     "lang": "英语",
+     "why": "人形机器人与厂商清单；用于发现线索和交叉核对。"
+    }
+   },
+   "url": "https://www.humanoidrobotlist.com/",
+   "why": "Humanoid robotok és gyártók listája; felfedezésre és ellenőrzésre"
+  },
+  {
+   "id": "s25",
+   "cat": "Katalógus és adatbázis",
+   "lang": "angol",
+   "name": "RobotHub",
+   "tr": {
+    "de": {
+     "cat": "Katalog und Datenbank",
+     "lang": "Englisch",
+     "why": "Verzeichnis von Robotikunternehmen; zum Entdecken und Gegenprüfen."
+    },
+    "en": {
+     "cat": "Catalog and database",
+     "lang": "English",
+     "why": "Robotics company directory; for discovery and cross-checking."
+    },
+    "es": {
+     "cat": "Catálogo y base de datos",
+     "lang": "inglés",
+     "why": "Directorio de empresas de robótica; para descubrir y contrastar datos."
+    },
+    "fr": {
+     "cat": "Catalogue et base de données",
+     "lang": "anglais",
+     "why": "Annuaire d’entreprises de robotique ; pour la découverte et le recoupement."
+    },
+    "pt": {
+     "cat": "Catálogo e base de dados",
+     "lang": "inglês",
+     "why": "Diretório de empresas de robótica; para descoberta e conferência."
+    },
+    "zh": {
+     "cat": "目录与数据库",
+     "lang": "英语",
+     "why": "机器人企业名录；用于发现线索和交叉核对。"
+    }
+   },
+   "url": "https://www.robothub.app/en/companies",
+   "why": "Robotikai cégek jegyzéke; felfedezésre és ellenőrzésre"
+  },
+  {
+   "id": "s26",
+   "cat": "Befektetés",
+   "lang": "angol",
+   "name": "Humanoid Index – funding",
+   "tr": {
+    "de": {
+     "cat": "Investitionen",
+     "lang": "Englisch",
+     "why": "Tracker für Finanzierungsrunden bei Humanoiden; zum Entdecken und Gegenprüfen."
+    },
+    "en": {
+     "cat": "Investment",
+     "lang": "English",
+     "why": "Humanoid funding rounds tracker; for discovery and cross-checking."
+    },
+    "es": {
+     "cat": "Inversión",
+     "lang": "inglés",
+     "why": "Seguimiento de rondas de financiación de humanoides; para descubrir y contrastar datos."
+    },
+    "fr": {
+     "cat": "Investissement",
+     "lang": "anglais",
+     "why": "Suivi des levées de fonds dans les humanoïdes ; pour la découverte et le recoupement."
+    },
+    "pt": {
+     "cat": "Investimento",
+     "lang": "inglês",
+     "why": "Monitor de rodadas de investimento em humanoides; para descoberta e conferência."
+    },
+    "zh": {
+     "cat": "投资",
+     "lang": "英语",
+     "why": "人形机器人融资轮次追踪；用于发现线索和交叉核对。"
+    }
+   },
+   "url": "https://humanoidindex.org/funding",
+   "why": "Humanoid befektetési körök követése; felfedezésre és ellenőrzésre",
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "id": "s27",
+   "cat": "Szakhírek",
+   "lang": "angol",
+   "lastChecked": "2026-12-07",
+   "name": "Humanoids Daily",
+   "tr": {
+    "de": {
+     "cat": "Fachnachrichten",
+     "lang": "Englisch",
+     "why": "Tägliche Humanoiden-News mit Firmenseiten und Eventkalender; stark für den wöchentlichen Nachrichtenüberblick."
+    },
+    "en": {
+     "cat": "Trade news",
+     "lang": "English",
+     "why": "Daily humanoid news with company pages and an events calendar; strong for weekly news scans."
+    },
+    "es": {
+     "cat": "Noticias del sector",
+     "lang": "inglés",
+     "why": "Noticias diarias de humanoides con fichas de empresas y calendario de eventos; muy útil para el rastreo semanal."
+    },
+    "fr": {
+     "cat": "Presse spécialisée",
+     "lang": "anglais",
+     "why": "Actualité quotidienne des humanoïdes avec fiches d’entreprises et calendrier d’événements ; très utile pour la veille hebdomadaire."
+    },
+    "pt": {
+     "cat": "Notícias do setor",
+     "lang": "inglês",
+     "why": "Notícias diárias de humanoides com páginas de empresas e calendário de eventos; ótimo para a varredura semanal."
+    },
+    "zh": {
+     "cat": "行业新闻",
+     "lang": "英语",
+     "why": "每日人形机器人新闻，含公司页面和活动日历；适合每周新闻扫描。"
+    }
+   },
+   "url": "https://www.humanoidsdaily.com/companies",
+   "why": "Napi humanoid hírek, cégoldalak és eseménynaptár; heti hírgyűjtésre kiváló"
+  },
+  {
+   "id": "s28",
+   "cat": "Szakhírek",
+   "lang": "angol",
+   "name": "Humanoid Robotics Technology",
+   "tr": {
+    "de": {
+     "cat": "Fachnachrichten",
+     "lang": "Englisch",
+     "why": "Branchennachrichten zu Humanoiden; zum Entdecken und Gegenprüfen."
+    },
+    "en": {
+     "cat": "Trade news",
+     "lang": "English",
+     "why": "Humanoid industry news; for discovery and cross-checking."
+    },
+    "es": {
+     "cat": "Noticias del sector",
+     "lang": "inglés",
+     "why": "Noticias de la industria humanoide; para descubrir y contrastar datos."
+    },
+    "fr": {
+     "cat": "Presse spécialisée",
+     "lang": "anglais",
+     "why": "Actualités de l’industrie des humanoïdes ; pour la découverte et le recoupement."
+    },
+    "pt": {
+     "cat": "Notícias do setor",
+     "lang": "inglês",
+     "why": "Notícias do setor de humanoides; para descoberta e conferência."
+    },
+    "zh": {
+     "cat": "行业新闻",
+     "lang": "英语",
+     "why": "人形机器人行业新闻；用于发现线索和交叉核对。"
+    }
+   },
+   "url": "https://humanoidroboticstechnology.com/category/news/",
+   "why": "Humanoid ipari hírek; felfedezésre és ellenőrzésre",
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "id": "s29",
+   "cat": "Szakhírek",
+   "lang": "angol",
+   "name": "RoboZaps Blog",
+   "tr": {
+    "de": {
+     "cat": "Fachnachrichten",
+     "lang": "Englisch",
+     "why": "Blog mit regelmäßigen Humanoiden-News-Rückblicken; zum Entdecken und Gegenprüfen."
+    },
+    "en": {
+     "cat": "Trade news",
+     "lang": "English",
+     "why": "Blog with periodic humanoid news roundups; for discovery and cross-checking."
+    },
+    "es": {
+     "cat": "Noticias del sector",
+     "lang": "inglés",
+     "why": "Blog con resúmenes periódicos de noticias de humanoides; para descubrir y contrastar datos."
+    },
+    "fr": {
+     "cat": "Presse spécialisée",
+     "lang": "anglais",
+     "why": "Blog avec synthèses périodiques de l’actualité des humanoïdes ; pour la découverte et le recoupement."
+    },
+    "pt": {
+     "cat": "Notícias do setor",
+     "lang": "inglês",
+     "why": "Blog com resumos periódicos de notícias de humanoides; para descoberta e conferência."
+    },
+    "zh": {
+     "cat": "行业新闻",
+     "lang": "英语",
+     "why": "定期汇总人形机器人新闻的博客；用于发现线索和交叉核对。"
+    }
+   },
+   "url": "https://blog.robozaps.com/",
+   "why": "Blog időszakos humanoid hírösszefoglalókkal; felfedezésre és ellenőrzésre",
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "id": "s30",
+   "cat": "Katalógus és adatbázis",
+   "lang": "magyar",
+   "name": "MERA Robotics",
+   "tr": {
+    "de": {
+     "cat": "Katalog und Datenbank",
+     "lang": "Ungarisch",
+     "why": "Ungarischsprachiger Humanoiden-Katalog; zum Entdecken und Gegenprüfen."
+    },
+    "en": {
+     "cat": "Catalog and database",
+     "lang": "Hungarian",
+     "why": "Hungarian-language humanoid catalog; for discovery and cross-checking."
+    },
+    "es": {
+     "cat": "Catálogo y base de datos",
+     "lang": "húngaro",
+     "why": "Catálogo de humanoides en húngaro; para descubrir y contrastar datos."
+    },
+    "fr": {
+     "cat": "Catalogue et base de données",
+     "lang": "hongrois",
+     "why": "Catalogue de humanoïdes en hongrois ; pour la découverte et le recoupement."
+    },
+    "pt": {
+     "cat": "Catálogo e base de dados",
+     "lang": "húngaro",
+     "why": "Catálogo de humanoides em húngaro; para descoberta e conferência."
+    },
+    "zh": {
+     "cat": "目录与数据库",
+     "lang": "匈牙利语",
+     "why": "匈牙利语人形机器人目录；用于发现线索和交叉核对。"
+    }
+   },
+   "url": "https://merarobotics.com/hu/humanoids/",
+   "why": "Magyar nyelvű humanoid katalógus; felfedezésre és ellenőrzésre"
+  },
+  {
+   "id": "s31",
+   "cat": "Katalógus és adatbázis",
+   "lang": "magyar",
+   "name": "Humanoidrobotok.hu",
+   "tr": {
+    "de": {
+     "cat": "Katalog und Datenbank",
+     "lang": "Ungarisch",
+     "why": "Ungarischsprachige Roboterdatenbank; zum Entdecken und Gegenprüfen."
+    },
+    "en": {
+     "cat": "Catalog and database",
+     "lang": "Hungarian",
+     "why": "Hungarian-language robot database; for discovery and cross-checking."
+    },
+    "es": {
+     "cat": "Catálogo y base de datos",
+     "lang": "húngaro",
+     "why": "Base de datos de robots en húngaro; para descubrir y contrastar datos."
+    },
+    "fr": {
+     "cat": "Catalogue et base de données",
+     "lang": "hongrois",
+     "why": "Base de données de robots en hongrois ; pour la découverte et le recoupement."
+    },
+    "pt": {
+     "cat": "Catálogo e base de dados",
+     "lang": "húngaro",
+     "why": "Base de dados de robôs em húngaro; para descoberta e conferência."
+    },
+    "zh": {
+     "cat": "目录与数据库",
+     "lang": "匈牙利语",
+     "why": "匈牙利语机器人数据库；用于发现线索和交叉核对。"
+    }
+   },
+   "url": "https://humanoidrobotok.hu/robot-adatbazis/",
+   "why": "Magyar nyelvű robotadatbázis; felfedezésre és ellenőrzésre"
+  },
+  {
+   "id": "s32",
+   "name": "HumanoidMegaHub – funding",
+   "url": "https://www.humanoidmegahub.com/reports/funding",
+   "cat": "Befektetési adatok",
+   "lang": "angol",
+   "why": "Heti befektetésikör-összesítő; felfedezésre és ellenőrzésre",
+   "lastChecked": "2026-12-14",
+   "tr": {
+    "en": {
+     "cat": "Funding data",
+     "lang": "English",
+     "why": "Weekly round-up of funding rounds; for discovery and checking."
+    },
+    "es": {
+     "cat": "Datos de inversión",
+     "lang": "inglés",
+     "why": "Resumen semanal de rondas; para descubrir y verificar."
+    },
+    "de": {
+     "cat": "Finanzierungsdaten",
+     "lang": "Englisch",
+     "why": "Wöchentliche Übersicht der Finanzierungsrunden; zum Entdecken und Prüfen."
+    },
+    "fr": {
+     "cat": "Données de financement",
+     "lang": "anglais",
+     "why": "Récapitulatif hebdomadaire des levées ; pour repérer et vérifier."
+    },
+    "pt": {
+     "cat": "Dados de investimento",
+     "lang": "inglês",
+     "why": "Resumo semanal de rodadas; para descobrir e conferir."
+    },
+    "zh": {
+     "cat": "融资数据",
+     "lang": "英语",
+     "why": "每周融资汇总，用于发现线索与核对。"
     }
    }
   }
@@ -19670,6 +23367,46 @@
    "period": "2025",
    "source": "https://finance.biggo.com/news/2374a872-1444-4702-8a21-476cd2b54403",
    "value": 1710
+  },
+  {
+   "id": "f_unitree_9m2026_np",
+   "co": "unitree",
+   "metric": "np",
+   "period": "Jan–Sep 2026",
+   "source": "https://www.humanoidsdaily.com/news/unitree-q3-2026-revenue-growth-rd-profit",
+   "value": 386.7
+  },
+  {
+   "id": "f_unitree_9m2026_rev",
+   "co": "unitree",
+   "metric": "rev",
+   "period": "Jan–Sep 2026",
+   "source": "https://www.humanoidsdaily.com/news/unitree-q3-2026-revenue-growth-rd-profit",
+   "value": 1820
+  },
+  {
+   "id": "f_unitree_q32026_np",
+   "co": "unitree",
+   "metric": "np",
+   "period": "Q3 2026",
+   "source": "https://www.humanoidsdaily.com/news/unitree-q3-2026-revenue-growth-rd-profit",
+   "value": 112.7
+  },
+  {
+   "id": "f_unitree_q32026_rd",
+   "co": "unitree",
+   "metric": "rd",
+   "period": "Q3 2026",
+   "source": "https://www.humanoidsdaily.com/news/unitree-q3-2026-revenue-growth-rd-profit",
+   "value": 127
+  },
+  {
+   "id": "f_unitree_q32026_rev",
+   "co": "unitree",
+   "metric": "rev",
+   "period": "Q3 2026",
+   "source": "https://www.humanoidsdaily.com/news/unitree-q3-2026-revenue-growth-rd-profit",
+   "value": 665
   }
  ],
  "csemege": [
@@ -20175,6 +23912,282 @@
     }
    },
    "url": "https://e.vnexpress.net/news/tech/tech-news/china-humanoid-robot-makers-offer-rentals-for-weddings-galas-and-kung-fu-shows-5039897.html",
+   "verdict": "igaz"
+  },
+  {
+   "id": "t_gene01_run",
+   "date": "2026-12-11",
+   "kind": "video",
+   "verdict": "igaz",
+   "place": "Olaszország",
+   "title": "Olasz humanoid fut a szabadban",
+   "summary": "A Generative Bionics 68 másodperces videóján három GENE.01 térképez, önállóan sétál és szabadban fut.",
+   "url": "https://www.humanoidsdaily.com/news/generative-bionics-gene-01-batch-production-digital-twin-running",
+   "actors": [
+    "generativebionics"
+   ],
+   "tr": {
+    "en": {
+     "title": "An Italian humanoid goes running outdoors",
+     "summary": "In Generative Bionics’ 68-second video, three GENE.01 robots map, walk autonomously and run outdoors.",
+     "place": "Italy"
+    },
+    "es": {
+     "title": "Un humanoide italiano sale a correr",
+     "summary": "En un video de 68 segundos, tres GENE.01 mapean, caminan solos y corren al aire libre.",
+     "place": "Italia"
+    },
+    "de": {
+     "title": "Italienischer Humanoide läuft im Freien",
+     "summary": "Im 68-Sekunden-Video kartieren drei GENE.01, gehen autonom und laufen im Freien.",
+     "place": "Italien"
+    },
+    "fr": {
+     "title": "Un humanoïde italien court en plein air",
+     "summary": "Dans une vidéo de 68 secondes, trois GENE.01 cartographient, marchent seuls et courent dehors.",
+     "place": "Italie"
+    },
+    "pt": {
+     "title": "Humanoide italiano corre ao ar livre",
+     "summary": "Em vídeo de 68 segundos, três GENE.01 mapeiam, andam sozinhos e correm ao ar livre.",
+     "place": "Itália"
+    },
+    "zh": {
+     "title": "意大利人形机器人户外奔跑",
+     "summary": "68 秒视频中，三台 GENE.01 进行建图、自主行走和户外奔跑。",
+     "place": "意大利"
+    }
+   },
+   "platform": "maker"
+  },
+  {
+   "id": "t_koid_soho",
+   "date": "2026-12-10",
+   "kind": "hely",
+   "verdict": "igaz",
+   "place": "New York, USA",
+   "title": "Humanoidot vezethetsz egy SoHo-i üzletben",
+   "summary": "A New York-i KOID HUB-ban a látogatók robotkart távvezérelhetnek, humanoidos versenyt vívhatnak, és okosrobotokat is vehetnek.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419149/0/en/koid-hub-now-open-in-soho-nyc-where-humans-meet-robots.html",
+   "actors": [
+    "koid",
+    "unitree",
+    "booster",
+    "engineeredarts",
+    "pudu"
+   ],
+   "tr": {
+    "en": {
+     "title": "Pilot a humanoid in a SoHo shop",
+     "summary": "At New York’s KOID HUB visitors teleoperate a robot arm, compete with humanoids and can buy consumer robots.",
+     "place": "New York, United States"
+    },
+    "es": {
+     "title": "Maneja un humanoide en una tienda de SoHo",
+     "summary": "En el KOID HUB de Nueva York se teleopera un brazo robótico, se compite con humanoides y se compran robots de consumo.",
+     "place": "Nueva York, Estados Unidos"
+    },
+    "de": {
+     "title": "Einen Humanoiden steuern im Laden in SoHo",
+     "summary": "Im New Yorker KOID HUB steuert man einen Roboterarm, tritt mit Humanoiden an und kann Roboter kaufen.",
+     "place": "New York, USA"
+    },
+    "fr": {
+     "title": "Piloter un humanoïde dans une boutique de SoHo",
+     "summary": "Au KOID HUB de New York, on téléopère un bras, on s’affronte avec des humanoïdes et on achète des robots.",
+     "place": "New York, États-Unis"
+    },
+    "pt": {
+     "title": "Pilote um humanoide numa loja no SoHo",
+     "summary": "No KOID HUB de Nova York o visitante teleopera um braço, compete com humanoides e pode comprar robôs.",
+     "place": "Nova York, Estados Unidos"
+    },
+    "zh": {
+     "title": "在 SoHo 商店里操控人形机器人",
+     "summary": "在纽约 KOID HUB，访客可遥操作机械臂、用人形机器人比赛，还能购买消费级机器人。",
+     "place": "美国纽约"
+    }
+   }
+  },
+  {
+   "id": "t_mitsubishi_tokyo",
+   "actors": [
+    "agibot"
+   ],
+   "date": "2026-12-03",
+   "kind": "hely",
+   "place": "Tokió, Japán",
+   "summary": "Az AGIBOT A3 Ultra és G2 robotok februárig árut és kocsikat mozgatnak az irodai dolgozók között, a raktári próbák előtti első lépésként.",
+   "title": "Humanoidok az irodában: AGIBOT robotok egy tokiói székházban",
+   "tr": {
+    "de": {
+     "place": "Tokio, Japan",
+     "summary": "AGIBOT A3 Ultra und G2 bewegen bis Februar Waren und Wagen zwischen den Büromitarbeitern, als erster Schritt vor Lagertests.",
+     "title": "Humanoide im Büro: AGIBOT-Roboter in einer Tokioter Zentrale"
+    },
+    "en": {
+     "place": "Tokyo, Japan",
+     "summary": "AGIBOT A3 Ultra and G2 robots move goods and carts among office staff until February, a first step before warehouse trials.",
+     "title": "Humanoids in the office: AGIBOT robots at a Tokyo head office"
+    },
+    "es": {
+     "place": "Tokio, Japón",
+     "summary": "Los robots AGIBOT A3 Ultra y G2 mueven mercancías y carros entre el personal de oficina hasta febrero, un primer paso antes de las pruebas en almacén.",
+     "title": "Humanoides en la oficina: robots AGIBOT en una sede de Tokio"
+    },
+    "fr": {
+     "place": "Tokyo, Japon",
+     "summary": "Les robots AGIBOT A3 Ultra et G2 déplacent marchandises et chariots parmi les employés jusqu’en février, première étape avant les essais en entrepôt.",
+     "title": "Des humanoïdes au bureau : robots AGIBOT dans un siège à Tokyo"
+    },
+    "pt": {
+     "place": "Tóquio, Japão",
+     "summary": "Os robôs AGIBOT A3 Ultra e G2 movem mercadorias e carrinhos entre os funcionários até fevereiro, primeiro passo antes dos testes em armazém.",
+     "title": "Humanoides no escritório: robôs AGIBOT numa sede em Tóquio"
+    },
+    "zh": {
+     "place": "日本东京",
+     "summary": "智元 A3 Ultra 和 G2 机器人到 2 月前在办公人员之间搬运物品和推车，是仓库试验前的第一步。",
+     "title": "办公室里的人形机器人：东京总部的智元机器人"
+    }
+   },
+   "url": "https://www.humanoidsdaily.com/news/mitsubishi-estate-agibot-humanoids-logistics-trial",
+   "verdict": "igaz"
+  },
+  {
+   "id": "t_neo_backflip",
+   "actors": [
+    "onex"
+   ],
+   "date": "2026-12-03",
+   "kind": "video",
+   "place": "Egyesült Államok",
+   "summary": "A cég vezetője fejkamerás felvételt tett közzé arról, ahogy a NEO hátraszaltózik és guggolásban érkezik, miközben a robotot a biztonságára építve árulják.",
+   "title": "Hátraszaltót ugrott az 1X NEO háztartási robot",
+   "tr": {
+    "de": {
+     "place": "USA",
+     "summary": "Der Firmenchef veröffentlichte Kopfkamera-Aufnahmen, in denen NEO einen Rückwärtssalto schlägt und in der Hocke landet, obwohl der Roboter über Sicherheit verkauft wird.",
+     "title": "1X’ NEO-Haushaltsroboter schlägt einen Rückwärtssalto"
+    },
+    "en": {
+     "place": "United States",
+     "summary": "The company’s CEO posted head-camera footage of NEO flipping backward and landing in a squat, even though the robot is sold on safety.",
+     "title": "1X’s NEO home robot does a backflip"
+    },
+    "es": {
+     "place": "Estados Unidos",
+     "summary": "El director de la empresa publicó imágenes de cámara frontal de NEO dando una voltereta hacia atrás y aterrizando en cuclillas, aunque el robot se vende por su seguridad.",
+     "title": "El robot doméstico NEO de 1X hace una voltereta hacia atrás"
+    },
+    "fr": {
+     "place": "États-Unis",
+     "summary": "Le patron de l’entreprise a publié des images de caméra frontale de NEO faisant un salto arrière et atterrissant accroupi, alors que le robot est vendu sur sa sécurité.",
+     "title": "Le robot domestique NEO de 1X fait un salto arrière"
+    },
+    "pt": {
+     "place": "Estados Unidos",
+     "summary": "O CEO da empresa publicou imagens de câmera na cabeça de NEO fazendo um mortal para trás e aterrissando agachado, embora o robô seja vendido pela segurança.",
+     "title": "O robô doméstico NEO da 1X faz um mortal para trás"
+    },
+    "zh": {
+     "place": "美国",
+     "summary": "公司负责人发布了头戴摄像头视角的视频：NEO 后空翻并以下蹲姿势落地，而该机器人的卖点是安全。",
+     "title": "1X 家用机器人 NEO 完成后空翻"
+    }
+   },
+   "url": "https://www.humanoidsdaily.com/news/1x-neo-backflip-bornich-safe-does-not-mean-less-capable",
+   "verdict": "igaz"
+  },
+  {
+   "id": "t_uma_kettlebell",
+   "date": "2026-12-11",
+   "kind": "video",
+   "verdict": "igaz",
+   "place": "Párizs, Franciaország",
+   "title": "Robotkéz emel 32 kg-os kettlebellt",
+   "summary": "A párizsi UMA saját videóján az ínhajtású kéz 20, majd 32 kg-ot is megemel.",
+   "url": "https://www.humanoidsdaily.com/news/uma-tendon-driven-hand-astro-humanoid",
+   "actors": [
+    "uma"
+   ],
+   "tr": {
+    "en": {
+     "title": "A robot hand lifts a 32 kg kettlebell",
+     "summary": "In Paris-based UMA’s own video, its tendon-driven hand lifts 20 kg and then 32 kg.",
+     "place": "Paris, France"
+    },
+    "es": {
+     "title": "Una mano robótica levanta una pesa de 32 kg",
+     "summary": "En su propio video, la mano de tendones de la parisina UMA levanta 20 y luego 32 kg.",
+     "place": "París, Francia"
+    },
+    "de": {
+     "title": "Roboterhand hebt 32-kg-Kettlebell",
+     "summary": "Im eigenen Video hebt die Seilzughand der Pariser Firma UMA 20 und dann 32 kg.",
+     "place": "Paris, Frankreich"
+    },
+    "fr": {
+     "title": "Une main robotique soulève 32 kg",
+     "summary": "Dans sa vidéo, la main à tendons de la parisienne UMA soulève 20 puis 32 kg.",
+     "place": "Paris, France"
+    },
+    "pt": {
+     "title": "Mão robótica levanta kettlebell de 32 kg",
+     "summary": "No vídeo da própria UMA, de Paris, a mão por tendões levanta 20 e depois 32 kg.",
+     "place": "Paris, França"
+    },
+    "zh": {
+     "title": "机器人手提起 32 公斤壶铃",
+     "summary": "巴黎公司 UMA 自家视频中，腱驱动手先后提起 20 公斤和 32 公斤。",
+     "place": "法国巴黎"
+    }
+   },
+   "platform": "maker"
+  },
+  {
+   "id": "t_xpeng_autoshow",
+   "actors": [
+    "xpeng"
+   ],
+   "date": "2026-12-01",
+   "kind": "esemeny",
+   "place": "Kanton, Kína",
+   "summary": "Az XPENG IRON robotjai a kiállítási standon fogadták a látogatókat, töltéskor lecserélték egymást; a beszélgetés és a kézfogás még lassú volt.",
+   "title": "Humanoid vendéglátók a guangzhoui autókiállításon",
+   "tr": {
+    "de": {
+     "place": "Guangzhou, China",
+     "summary": "XPENGs IRON-Roboter empfingen Besucher am Stand und wechselten sich beim Laden ab; Gespräch und Handschlag waren noch langsam.",
+     "title": "Humanoide Gastgeber auf der Automesse in Guangzhou"
+    },
+    "en": {
+     "place": "Guangzhou, China",
+     "summary": "XPENG’s IRON robots greeted visitors at the booth and swapped out when they needed charging; conversation and handshakes were still slow.",
+     "title": "Humanoid hosts at the Guangzhou auto show"
+    },
+    "es": {
+     "place": "Guangzhou, China",
+     "summary": "Los robots IRON de XPENG recibieron a los visitantes en el stand y se turnaban para cargar; la conversación y los apretones de manos aún eran lentos.",
+     "title": "Humanoides anfitriones en el salón del automóvil de Guangzhou"
+    },
+    "fr": {
+     "place": "Canton, Chine",
+     "summary": "Les robots IRON de XPENG accueillaient les visiteurs sur le stand et se relayaient pour la recharge ; la conversation et la poignée de main restaient lentes.",
+     "title": "Des humanoïdes hôtes au salon auto de Canton"
+    },
+    "pt": {
+     "place": "Guangzhou, China",
+     "summary": "Os robôs IRON da XPENG recebiam os visitantes no estande e se revezavam para carregar; a conversa e o aperto de mão ainda eram lentos.",
+     "title": "Humanoides recepcionistas no salão do automóvel de Guangzhou"
+    },
+    "zh": {
+     "place": "中国广州",
+     "summary": "小鹏 IRON 机器人在展台迎接参观者，需要充电时轮换上岗；对话和握手仍显迟缓。",
+     "title": "广州车展上的人形机器人接待员"
+    }
+   },
+   "url": "https://www.humanoidsdaily.com/news/weekly-newsletter-xpeng-iron-export-controls-december-1",
    "verdict": "igaz"
   }
  ],
@@ -22964,28 +26977,28 @@
   }
  ],
  "meta": {
-  "note": "Robotkatalógus bővítése (2026. december 2., harmadik kör): 28 új humanoid robot és 13 új gyártó, így 122 robot szerepel a katalógusban. 28 robotnál és 20 szereplőnél már hivatalos kép, illetve logó is látható. Az adatok gyártói oldalakról, hivatalos forgalmazóktól és szakhírekből származnak.",
+  "note": "Heti frissítés (2026. december 14.): 18 új hír (köztük a Black Forest Labs–Mimic felvásárlás, Kína társrobot-etikai tervezete, a GENE.01 sorozatgyártása és a brit árfelmérés), 15 új szereplő, 9 új kapcsolat, 7 új mérőszám, 3 Csemege-tétel és 2 új szakkifejezés.",
   "tr": {
-   "de": {
-    "note": "Erweiterung des Roboterkatalogs (2. Dezember 2026, dritte Runde): 28 neue humanoide Roboter und 13 neue Hersteller – der Katalog umfasst nun 122 Roboter. 28 Roboter und 20 Unternehmen zeigen bereits ein offizielles Bild bzw. Logo. Die Daten stammen von Herstellerseiten, offiziellen Händlern und Fachnachrichten."
-   },
    "en": {
-    "note": "Robot catalog expansion (2 December 2026, third round): 28 new humanoid robots and 13 new manufacturers, bringing the catalog to 122 robots. 28 robots and 20 companies now show an official image or logo. Data comes from manufacturer sites, official distributors and trade news."
+    "note": "Weekly update (14 December 2026): 18 new news items (including Black Forest Labs acquiring Mimic, China’s draft ethics rules for companion robots, GENE.01 batch production and a UK price survey), 15 new actors, 9 new links, 7 new metrics, 3 Csemege items and 2 new glossary terms."
    },
    "es": {
-    "note": "Ampliación del catálogo de robots (2 de diciembre de 2026, tercera ronda): 28 nuevos robots humanoides y 13 nuevos fabricantes; el catálogo ya incluye 122 robots. 28 robots y 20 empresas ya muestran una imagen o un logotipo oficial. Los datos provienen de sitios de fabricantes, distribuidores oficiales y noticias especializadas."
+    "note": "Actualización semanal (14 de diciembre de 2026): 18 noticias nuevas (entre ellas la compra de Mimic por Black Forest Labs, el proyecto chino de ética para robots de compañía, la producción del GENE.01 y un estudio de precios en el Reino Unido), 15 actores nuevos, 9 vínculos, 7 métricas, 3 elementos de Csemege y 2 términos del glosario."
+   },
+   "de": {
+    "note": "Wöchentliches Update (14. Dezember 2026): 18 neue Meldungen (u. a. Übernahme von Mimic durch Black Forest Labs, Chinas Ethikentwurf für Begleitroboter, Fertigungsstart des GENE.01 und eine britische Preisstudie), 15 neue Akteure, 9 Verbindungen, 7 Kennzahlen, 3 Csemege-Einträge und 2 Glossarbegriffe."
    },
    "fr": {
-    "note": "Extension du catalogue de robots (2 décembre 2026, troisième vague) : 28 nouveaux robots humanoïdes et 13 nouveaux fabricants, soit 122 robots au catalogue. 28 robots et 20 entreprises affichent désormais une image ou un logo officiel. Les données proviennent des sites des fabricants, de distributeurs officiels et de la presse spécialisée."
+    "note": "Mise à jour hebdomadaire (14 décembre 2026) : 18 actualités (dont le rachat de Mimic par Black Forest Labs, le projet chinois d’éthique des robots de compagnie, la production du GENE.01 et une étude de prix au Royaume-Uni), 15 nouveaux acteurs, 9 liens, 7 indicateurs, 3 éléments Csemege et 2 termes du glossaire."
    },
    "pt": {
-    "note": "Ampliação do catálogo de robôs (2 de dezembro de 2026, terceira rodada): 28 novos robôs humanoides e 13 novos fabricantes, totalizando 122 robôs no catálogo. 28 robôs e 20 empresas já exibem imagem ou logotipo oficial. Os dados vêm de sites dos fabricantes, distribuidores oficiais e notícias especializadas."
+    "note": "Atualização semanal (14 de dezembro de 2026): 18 notícias (entre elas a compra da Mimic pela Black Forest Labs, a minuta chinesa de ética para robôs de companhia, a produção do GENE.01 e uma pesquisa de preços no Reino Unido), 15 novos atores, 9 vínculos, 7 métricas, 3 itens do Csemege e 2 termos do glossário."
    },
    "zh": {
-    "note": "机器人目录扩充（2026年12月2日，第三轮）：新增28款人形机器人和13家制造商，目录现共收录122款机器人。已有28款机器人和20家企业展示官方图片或标志。数据来自制造商官网、官方经销商和行业新闻。"
+    "note": "每周更新（2026 年 12 月 14 日）：新增 18 条新闻（包括 Black Forest Labs 收购 Mimic、中国陪伴机器人伦理草案、GENE.01 批量生产和英国价格调查）、15 个参与者、9 条关联、7 项指标、3 条 Csemege 内容和 2 个术语。"
    }
   },
-  "updatedAt": "2026-12-02"
+  "updatedAt": "2026-12-14"
  },
  "funding": [
   {

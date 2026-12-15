@@ -295,7 +295,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-prof]');if
 $('prof').addEventListener('click',e=>{if(e.target.id==='prof'||e.target.closest('#profClose'))$('prof').close();if(e.target.closest('[data-pick]'))$('prof').close()});
 
 /* ---------- collapsible sections + show more ---------- */
-const COLL=new Set(['kalibral','forrasok']),MORE=new Set();var MOBC=false,OPENS=new Set();try{MOBC=matchMedia('(max-width:700px)').matches&&!(window.BOR_PAGE||new URLSearchParams(location.search).get('page'))}catch(e){}
+const COLL=new Set(['kalibral','forrasok']),MORE=new Set();var MOBC=false,OPENS=new Set();try{MOBC=!(window.BOR_PAGE||new URLSearchParams(location.search).get('page'))}catch(e){}
 {const _d=COLL.delete.bind(COLL),_a=COLL.add.bind(COLL),_h=COLL.has.bind(COLL);COLL.delete=id=>{OPENS.add(id);return _d(id)};COLL.add=id=>{OPENS.delete(id);return _a(id)};COLL.has=id=>MOBC?!OPENS.has(id):_h(id)}
 function applyColl(){document.querySelectorAll('section.sec').forEach(sec=>{const h=sec.querySelector('h2');if(!h)return;let b=h.querySelector('.tog');if(!b){b=document.createElement('button');b.type='button';b.className='tog';h.append(b);b.addEventListener('click',()=>{COLL.has(sec.id)?COLL.delete(sec.id):COLL.add(sec.id);applyColl()})}
   const c=COLL.has(sec.id);sec.classList.toggle('collapsed',c);b.setAttribute('aria-expanded',!c);b.setAttribute('aria-label',t(c?'open':'close'));b.textContent=c?'▾':'▴'})}
@@ -538,6 +538,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-roicmp]');
 
 document.addEventListener('click',e=>{if(!e.target.closest('#rolesTog'))return;const r=$('roles');r.classList.toggle('open');$('rolesTog').setAttribute('aria-expanded',r.classList.contains('open'))});
 
+// a link like /#robotok opens that section once the page has rendered
+{const openHash=d=>{const id=location.hash.slice(1);if(!/^[a-z]+$/.test(id))return;setTimeout(()=>{const el=$(id);if(el&&el.matches('section.sec')){COLL.delete(id);applyColl();el.scrollIntoView({block:'start'})}},d)};openHash(900);addEventListener('hashchange',()=>openHash(0))}
 document.addEventListener('click',e=>{const m=e.target.closest('a.more');if(!m)return;const f=document.querySelector('#tilegrid [data-tile]');if(!f)return;e.preventDefault();f.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})});
 
 }

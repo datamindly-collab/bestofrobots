@@ -541,5 +541,40 @@ document.addEventListener('click',e=>{if(!e.target.closest('#rolesTog'))return;c
 // a link like /#robotok opens that section once the page has rendered
 {const openHash=d=>{const id=location.hash.slice(1);if(!/^[a-z]+$/.test(id))return;setTimeout(()=>{const el=$(id);if(el&&el.matches('section.sec')){COLL.delete(id);applyColl();el.scrollIntoView({block:'start'})}},d)};openHash(900);addEventListener('hashchange',()=>openHash(0))}
 document.addEventListener('click',e=>{const m=e.target.closest('a.more');if(!m)return;const f=document.querySelector('#tilegrid [data-tile]');if(!f)return;e.preventDefault();f.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})});
+/* ===== Newsletter popup: mobile bottom sheet, desktop centred; double opt-in through the newsletter worker ===== */
+{const NLK='bor_nl',NLURL=()=>window.BOR_NL||'https://nl.bestofrobots.io';
+const nlGet=()=>{try{return JSON.parse(localStorage.getItem(NLK)||'{}')}catch(e){return {}}};
+const nlSet=o=>{try{localStorage.setItem(NLK,JSON.stringify(Object.assign(nlGet(),o)))}catch(e){}};
+const NLLIVE=false; /* set to true on launch; until then the popup shows only for visitors who opened the site once with ?nlpreview=1 (?nlpreview=0 turns it off) */
+const NLON=(()=>{try{const v=new URLSearchParams(location.search).get('nlpreview');if(v==='1')localStorage.setItem('bor_nl_on','1');if(v==='0')localStorage.removeItem('bor_nl_on');return NLLIVE||localStorage.getItem('bor_nl_on')==='1'}catch(e){return NLLIVE}})();
+let nlShown=false,nlBack=null;
+const nlPost=(path,body)=>fetch(NLURL()+path,{method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify(body)}).then(r=>r.json());
+function nlToast(html){let b=$('nlToast');if(!b){b=document.createElement('div');b.id='nlToast';b.className='nlt';b.setAttribute('role','status');document.body.appendChild(b)}b.innerHTML=html+`<button type="button" class="nlx" aria-label="${esc(t('nlClose'))}">✕</button>`;b.hidden=false;b.querySelector('.nlx').onclick=()=>{b.hidden=true}}
+function nlClose(remember){const p=$('nlp');if(!p)return;p.classList.remove('in');setTimeout(()=>p.remove(),reduce?0:260);document.removeEventListener('keydown',nlKey);if(remember)nlSet({closed:Date.now()});if(nlBack&&nlBack.focus)try{nlBack.focus()}catch(e){}}
+function nlKey(e){const p=$('nlp');if(!p)return;if(e.key==='Escape'){nlClose(true);return}if(e.key!=='Tab')return;const f=[...p.querySelectorAll('input,button,a[href]')].filter(x=>!x.disabled&&x.offsetParent!==null);if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
+function nlOpen(force){if(nlShown&&!force)return;if(!force&&!NLON)return;const s=nlGet();if(!force&&(s.done||(s.closed&&Date.now()-s.closed<14*864e5)||PAGE==='roi'||$('nlp')))return;nlShown=true;nlBack=document.activeElement;
+  const p=document.createElement('div');p.id='nlp';p.className='nlp';p.setAttribute('role','dialog');p.setAttribute('aria-modal','true');p.setAttribute('aria-labelledby','nlH');
+  p.innerHTML=`<div class="nlb" data-nlc="1"></div><form class="nlc" id="nlF" novalidate><button type="button" class="nlx" data-nlc="1" aria-label="${esc(t('nlClose'))}">✕</button><span class="nlgrab" aria-hidden="true"></span><p class="eyebrow">${esc(t('nlEye'))}</p><h2 id="nlH">${esc(t('nlH'))}</h2><p class="lead">${esc(t('nlLead'))}</p><label class="jaf"><span>${esc(t('nlEmail'))}</span><input type="email" id="nlE" name="email" autocomplete="email" inputmode="email" required></label><input type="text" id="nlHp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="nlhp"><label class="jacons"><input type="checkbox" id="nlC"><span>${esc(t('nlConsent'))}</span></label><button class="go" type="submit">${esc(t('nlBtn'))}</button><p id="nlM" class="nlm" role="status"></p></form>`;
+  document.body.appendChild(p);requestAnimationFrame(()=>p.classList.add('in'));document.addEventListener('keydown',nlKey);setTimeout(()=>{const e=$('nlE');if(e&&!matchMedia('(max-width:700px)').matches)e.focus()},reduce?0:300)}
+document.addEventListener('click',e=>{if(e.target.closest('[data-nlc]'))nlClose(true);const o=e.target.closest('[data-nlopen]');if(o){e.preventDefault();nlOpen(true)}});
+document.addEventListener('submit',async e=>{if(e.target.id!=='nlF')return;e.preventDefault();const m=$('nlM'),email=$('nlE').value.trim();
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){m.textContent=t('nlBad');return}
+  if(!$('nlC').checked){m.textContent=t('nlNoCons');return}
+  const btn=e.target.querySelector('.go');btn.disabled=true;m.textContent='…';
+  try{const r=await nlPost('/subscribe',{email,lang:LANG,consentText:t('nlConsent'),hp:$('nlHp').value});if(!r||!r.ok)throw new Error('x');nlSet({done:Date.now()});e.target.innerHTML=`<button type="button" class="nlx" data-nlc="1" aria-label="${esc(t('nlClose'))}">✕</button><h2 id="nlH">✓</h2><p class="lead">${esc(t('nlSent'))}</p>`}
+  catch(x){btn.disabled=false;m.textContent=t('nlErr')}});
+/* triggers: 30 s, half-way down the page, or (desktop) the mouse leaving through the top; never before 8 s */
+const t0=Date.now(),go=()=>{if(Date.now()-t0>=8000)nlOpen(false)};
+setTimeout(()=>nlOpen(false),30000);
+addEventListener('scroll',()=>{const h=document.documentElement;if(scrollY+innerHeight>=h.scrollHeight*.5)go()},{passive:true});
+document.addEventListener('mouseout',e=>{if(e.clientY<=0&&!e.relatedTarget&&matchMedia('(hover:hover)').matches)go()});
+/* links from the confirmation / unsubscribe emails: ?nl=<token> or ?unsub=<token> */
+const q=new URLSearchParams(location.search),ct=q.get('nl'),ut=q.get('unsub');
+if(ct||ut){history.replaceState(null,'',location.pathname+location.hash);nlSet({done:Date.now()});
+  (async()=>{try{if(ct){const r=await nlPost('/confirm',{token:ct});if(!r.ok)throw 0;
+      try{if(typeof window.borSubscribe==='function')await window.borSubscribe({email:r.email,country:'',workplace:[],kinds:['newsletter'],lang:r.lang||LANG,consent:true,consentText:t('nlConsent')})}catch(x){}
+      nlToast(`<b>${esc(t('nlOkH'))}</b> ${esc(t('nlOkP'))} <a href="${esc(r.report||'/reports')}">${esc(t('nlRep'))} →</a>`)}
+    else{const r=await nlPost('/unsub',{token:ut});if(!r.ok)throw 0;nlToast(esc(t('nlUn')))}}
+  catch(x){nlToast(esc(t('nlBadTok')))}})()}}
 
 }

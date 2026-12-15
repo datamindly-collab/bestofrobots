@@ -351,7 +351,7 @@ $('expBtn').addEventListener('click',borExport);
 document.addEventListener('click',e=>{const g=e.target.closest('[data-gc]');if(g){GF.cat=g.dataset.gc;renderRest();return}
   const w=e.target.closest('[data-jw]');if(w){const k=w.dataset.jw;JF.work.has(k)?JF.work.delete(k):JF.work.add(k);renderJobs();limitAll();return}
   const k=e.target.closest('[data-jk]');if(k){const v=k.dataset.jk;JF.kind.has(v)?JF.kind.delete(v):JF.kind.add(v);renderJobs();limitAll();return}
-  const tl=e.target.closest('[data-tile]');if(tl){const id=tl.dataset.tile;if(id==='anatomia'||id==='kepzesek'||id==='roi'){location.href=pageHref(id);return}if(id==='reports'){location.href='/reports';return}COLL.delete(id);applyColl();const el=$(id);if(el)el.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})}});
+  const tl=e.target.closest('[data-tile]');if(tl){const id=tl.dataset.tile;if(id==='anatomia'||id==='kepzesek'||id==='roi'){location.href=pageHref(id);return}if(id==='reports'){location.href='/reports'+(LANG==='hu'?'':'-'+LANG);return}COLL.delete(id);applyColl();const el=$(id);if(el)el.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})}});
 document.addEventListener('input',e=>{if(e.target.id==='gq'){GF.q=e.target.value.trim().toLowerCase();renderRest()}});
 document.addEventListener('change',e=>{if(e.target.id==='jcountry'){JF.country=e.target.value;renderJobs();limitAll()}});
 function renderTiles(){const box=$('tilegrid');if(!box)return;const N=t('nav');const P=S.products||[];
@@ -546,7 +546,7 @@ document.addEventListener('click',e=>{const m=e.target.closest('a.more');if(!m)r
 {const NLK='bor_nl',NLURL=()=>window.BOR_NL||'https://nl.bestofrobots.io';
 const nlGet=()=>{try{return JSON.parse(localStorage.getItem(NLK)||'{}')}catch(e){return {}}};
 const nlSet=o=>{try{localStorage.setItem(NLK,JSON.stringify(Object.assign(nlGet(),o)))}catch(e){}};
-const NLLIVE=false; /* set to true on launch; until then the popup shows only for visitors who opened the site once with ?nlpreview=1 (?nlpreview=0 turns it off) */
+const NLLIVE=true; /* set to true on launch; until then the popup shows only for visitors who opened the site once with ?nlpreview=1 (?nlpreview=0 turns it off) */
 const NLON=(()=>{try{const v=new URLSearchParams(location.search).get('nlpreview');if(v==='1')localStorage.setItem('bor_nl_on','1');if(v==='0')localStorage.removeItem('bor_nl_on');return NLLIVE||localStorage.getItem('bor_nl_on')==='1'}catch(e){return NLLIVE}})();
 let nlShown=false,nlBack=null;
 const nlPost=(path,body)=>fetch(NLURL()+path,{method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify(body)}).then(r=>r.json());

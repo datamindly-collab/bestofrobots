@@ -351,7 +351,7 @@ $('expBtn').addEventListener('click',borExport);
 document.addEventListener('click',e=>{const g=e.target.closest('[data-gc]');if(g){GF.cat=g.dataset.gc;renderRest();return}
   const w=e.target.closest('[data-jw]');if(w){const k=w.dataset.jw;JF.work.has(k)?JF.work.delete(k):JF.work.add(k);renderJobs();limitAll();return}
   const k=e.target.closest('[data-jk]');if(k){const v=k.dataset.jk;JF.kind.has(v)?JF.kind.delete(v):JF.kind.add(v);renderJobs();limitAll();return}
-  const tl=e.target.closest('[data-tile]');if(tl){const id=tl.dataset.tile;if(id==='anatomia'||id==='kepzesek'||id==='roi'){location.href=pageHref(id);return}if(id==='reports'){location.href='/reports'+(LANG==='hu'?'':'-'+LANG);return}COLL.delete(id);applyColl();const el=$(id);if(el)el.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})}});
+  const tl=e.target.closest('[data-tile]');if(tl){const id=tl.dataset.tile;if(id==='anatomia'||id==='kepzesek'||id==='roi'){location.href=pageHref(id);return}if(id==='reports'){location.href='/reports'+(LANG==='hu'?'':'-'+LANG);return}if(id==='videos'){location.href='/videos?l='+LANG;return}COLL.delete(id);applyColl();const el=$(id);if(el)el.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})}});
 document.addEventListener('input',e=>{if(e.target.id==='gq'){GF.q=e.target.value.trim().toLowerCase();renderRest()}});
 document.addEventListener('change',e=>{if(e.target.id==='jcountry'){JF.country=e.target.value;renderJobs();limitAll()}});
 function renderTiles(){const box=$('tilegrid');if(!box)return;const N=t('nav');const P=S.products||[];
@@ -361,6 +361,7 @@ function renderTiles(){const box=$('tilegrid');if(!box)return;const N=t('nav');c
   const T2=[
    ['roi',t('roiTileT'),t('roiSub'),'','hot'],
    ['reports',t('rpT'),t('rpS'),'','hot'],
+   ['videos',t('vdT'),t('vdS'),'','hot'],
    ['karrier',t('jbNav'),t('tJobs').replace('{n}',(S.careers||[]).length),jb?tx(jb,'title')+' · '+(jb.company||''):'','hot'],
    ['robotok',N.robotok,t('tRobots').replace('{n}',P.length).replace('{k}',P.filter(p=>(p.status||'kaphato')==='kaphato').length),'',''],
    ['csemege',t('csNav'),cs?t('v'+cap1(cs.verdict))+':':'',cs?tx(cs,'title'):'','hot'],

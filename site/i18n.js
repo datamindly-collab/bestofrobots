@@ -449,3 +449,10 @@ Object.assign(T.de,{"rpT":"Report 2026","rpS":"Das Jahr in einem interaktiven Ba
 Object.assign(T.fr,{"rpT":"Rapport 2026","rpS":"L'année dans un arbre interactif, et l'étude complète (pour l'instant en hongrois)"});
 Object.assign(T.pt,{"rpT":"Relatório 2026","rpS":"O ano em uma árvore interativa e o estudo completo (por enquanto em húngaro)"});
 Object.assign(T.zh,{"rpT":"2026报告","rpS":"一棵互动树看全年，附完整研究（目前为匈牙利语）"});
+Object.assign(T.hu,{"vdT":"Videók","vdS":"A legfrissebb humanoid robotos videók, thumbnaillel"});
+Object.assign(T.en,{"vdT":"Videos","vdS":"The latest humanoid robot videos, with thumbnails"});
+Object.assign(T.es,{"vdT":"Videos","vdS":"Los últimos videos de robots humanoides, con miniaturas"});
+Object.assign(T.de,{"vdT":"Videos","vdS":"Die neuesten Videos zu humanoiden Robotern, mit Vorschaubildern"});
+Object.assign(T.fr,{"vdT":"Vidéos","vdS":"Les dernières vidéos de robots humanoïdes, avec miniatures"});
+Object.assign(T.pt,{"vdT":"Vídeos","vdS":"Os vídeos mais recentes de robôs humanoides, com miniaturas"});
+Object.assign(T.zh,{"vdT":"视频","vdS":"最新人形机器人视频，附缩略图"});

@@ -5419,6 +5419,53 @@
      "desc": "动作捕捉系统，其数据用于人形机器人训练与遥操作。"
     }
    }
+  },
+  {
+   "id": "unideb",
+   "name": "Debreceni Egyetem",
+   "city": "Debrecen",
+   "country": "Magyarország",
+   "desc": "2026 decemberében a kormánnyal és a BMW-vel Humanoid Robotika Kompetencia Központot hoz létre; a SZTAKI is partner. Kutatás, oktatás és ipari pilotprojektek egy helyen.",
+   "lat": 47.53,
+   "lng": 21.63,
+   "roles": [
+    "intezmeny",
+    "oktatas"
+   ],
+   "size": 2,
+   "web": "https://unideb.hu",
+   "tr": {
+    "en": {
+     "country": "Hungary",
+     "city": "Debrecen",
+     "desc": "In December 2026 it is setting up a Humanoid Robotics Competence Center with the government and BMW; SZTAKI is a partner. Research, education and industrial pilots in one place."
+    },
+    "es": {
+     "country": "Hungría",
+     "city": "Debrecen",
+     "desc": "En diciembre de 2026 crea con el gobierno y BMW un Centro de Competencia en Robótica Humanoide; SZTAKI es socio. Investigación, formación y pilotos industriales en un solo lugar."
+    },
+    "de": {
+     "country": "Ungarn",
+     "city": "Debrecen",
+     "desc": "Im Dezember 2026 richtet sie mit der Regierung und BMW ein Kompetenzzentrum für humanoide Robotik ein; SZTAKI ist Partner. Forschung, Lehre und Industriepilotprojekte an einem Ort."
+    },
+    "fr": {
+     "country": "Hongrie",
+     "city": "Debrecen",
+     "desc": "En décembre 2026, elle crée avec le gouvernement et BMW un centre de compétences en robotique humanoïde ; SZTAKI est partenaire. Recherche, formation et pilotes industriels au même endroit."
+    },
+    "pt": {
+     "country": "Hungria",
+     "city": "Debrecen",
+     "desc": "Em dezembro de 2026 cria com o governo e a BMW um Centro de Competência em Robótica Humanoide; o SZTAKI é parceiro. Pesquisa, ensino e pilotos industriais num só lugar."
+    },
+    "zh": {
+     "country": "匈牙利",
+     "city": "德布勒森",
+     "desc": "2026年12月与政府和宝马共同设立人形机器人能力中心，SZTAKI为合作伙伴。研究、教育和工业试点集于一处。"
+    }
+   }
   }
  ],
  "links": [
@@ -9252,6 +9299,44 @@
     "zh": {
      "title": "钛虎机器人投产 10 条自动化关节模组产线",
      "summary": "每条产线约 90 秒下线一个模组，公司称模组成本降低超过 60%。"
+    }
+   }
+  },
+  {
+   "id": "e20261215unideb-hrkk",
+   "date": "2026-12-15",
+   "title": "Humanoid Robotika Kompetencia Központ jön létre a Debreceni Egyetemen",
+   "summary": "A kormány, a Debreceni Egyetem és a BMW Manufacturing Hungary megállapodást írt alá; a SZTAKI partner. A központ kutatási és ipari pilotprojekteket koordinál, hallgatók és doktoranduszok bevonásával.",
+   "actors": [
+    "unideb",
+    "bmw",
+    "sztaki"
+   ],
+   "url": "https://hirek.unideb.hu/robotikai-tudaskozpont-debreceni-egyetemen",
+   "tr": {
+    "en": {
+     "title": "Humanoid Robotics Competence Center to be set up at the University of Debrecen",
+     "summary": "The Hungarian government, the University of Debrecen and BMW Manufacturing Hungary signed an agreement; SZTAKI is a partner. The center will coordinate research and industrial pilots, involving students and doctoral researchers."
+    },
+    "es": {
+     "title": "La Universidad de Debrecen creará un Centro de Competencia en Robótica Humanoide",
+     "summary": "El gobierno húngaro, la Universidad de Debrecen y BMW Manufacturing Hungary firmaron un acuerdo; SZTAKI es socio. El centro coordinará investigación y pilotos industriales con estudiantes y doctorandos."
+    },
+    "de": {
+     "title": "Universität Debrecen richtet Kompetenzzentrum für humanoide Robotik ein",
+     "summary": "Die ungarische Regierung, die Universität Debrecen und BMW Manufacturing Hungary haben eine Vereinbarung unterzeichnet; SZTAKI ist Partner. Das Zentrum koordiniert Forschung und Industriepilotprojekte unter Einbindung von Studierenden und Doktoranden."
+    },
+    "fr": {
+     "title": "L’université de Debrecen crée un centre de compétences en robotique humanoïde",
+     "summary": "Le gouvernement hongrois, l’université de Debrecen et BMW Manufacturing Hungary ont signé un accord ; SZTAKI est partenaire. Le centre coordonnera recherche et pilotes industriels, avec des étudiants et des doctorants."
+    },
+    "pt": {
+     "title": "Universidade de Debrecen cria Centro de Competência em Robótica Humanoide",
+     "summary": "O governo húngaro, a Universidade de Debrecen e a BMW Manufacturing Hungary assinaram um acordo; o SZTAKI é parceiro. O centro coordenará pesquisa e pilotos industriais, com estudantes e doutorandos."
+    },
+    "zh": {
+     "title": "德布勒森大学将设立人形机器人能力中心",
+     "summary": "匈牙利政府、德布勒森大学和宝马匈牙利制造公司签署协议，SZTAKI为合作伙伴。中心将协调研究和工业试点，并吸收学生和博士生参与。"
     }
    }
   }

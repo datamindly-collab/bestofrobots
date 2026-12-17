@@ -456,3 +456,11 @@ Object.assign(T.de,{"vdT":"Videos","vdS":"Die neuesten Videos zu humanoiden Robo
 Object.assign(T.fr,{"vdT":"Vidéos","vdS":"Les dernières vidéos de robots humanoïdes, avec miniatures"});
 Object.assign(T.pt,{"vdT":"Vídeos","vdS":"Os vídeos mais recentes de robôs humanoides, com miniaturas"});
 Object.assign(T.zh,{"vdT":"视频","vdS":"最新人形机器人视频，附缩略图"});
+
+Object.assign(T.hu,{"paT":"Partnereknek","paS":"Egyetemeknek, cégeknek, tanácsadóknak és tartalomkészítőknek: kerülj fel a térképre"});
+Object.assign(T.en,{"paT":"For partners","paS":"For universities, companies, consultants and creators: get onto the map"});
+Object.assign(T.es,{"paT":"Para socios","paS":"Para universidades, empresas, consultores y creadores: entra en el mapa"});
+Object.assign(T.de,{"paT":"Für Partner","paS":"Für Universitäten, Unternehmen, Berater und Creator: auf die Karte"});
+Object.assign(T.fr,{"paT":"Partenaires","paS":"Pour universités, entreprises, consultants et créateurs : entrez sur la carte"});
+Object.assign(T.pt,{"paT":"Para parceiros","paS":"Para universidades, empresas, consultores e criadores: entre no mapa"});
+Object.assign(T.zh,{"paT":"合作伙伴","paS":"面向高校、企业、顾问和创作者：登上地图"});

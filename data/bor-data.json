@@ -24329,7 +24329,7 @@
    "kind": "operator",
    "pay": "~28 USD/h",
    "place": "San Jose, CA, USA",
-   "seen": "2026-12-05",
+   "seen": "2026-12-17",
    "summary": "Egész nap futtatja a robotot az ügyfél feladatán, hibákat azonosít és jelez a mérnököknek; robotos tapasztalat előny, diploma nem feltétel.",
    "title": "Humanoid robotkezelő (operátor)",
    "tr": {
@@ -24365,52 +24365,6 @@
     }
    },
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4406268006",
-   "workplace": "onsite",
-   "country": "us"
-  },
-  {
-   "id": "j_persona_tech",
-   "actor": "",
-   "company": "Persona AI",
-   "kind": "technikus",
-   "pay": "",
-   "place": "Houston, TX, USA",
-   "seen": "2026-12-11",
-   "summary": "Elektromechanikus rendszerek összeszerelése, tesztelése és finomítása egy ipari humanoid robotnál.",
-   "title": "Senior robottechnikus",
-   "tr": {
-    "de": {
-     "place": "Houston, TX, USA",
-     "summary": "Montage, Test und Feinschliff elektromechanischer Systeme für einen Industrie-Humanoiden.",
-     "title": "Senior-Robotiktechniker"
-    },
-    "en": {
-     "place": "Houston, TX, USA",
-     "summary": "Assembly, testing and refinement of electromechanical systems for an industrial humanoid.",
-     "title": "Senior Robotics Technician"
-    },
-    "es": {
-     "place": "Houston, TX, EE. UU.",
-     "summary": "Ensamble, pruebas y ajuste de sistemas electromecánicos para un humanoide industrial.",
-     "title": "Técnico sénior en robótica"
-    },
-    "fr": {
-     "place": "Houston, TX, États-Unis",
-     "summary": "Assemblage, test et mise au point de systèmes électromécaniques pour un humanoïde industriel.",
-     "title": "Technicien robotique senior"
-    },
-    "pt": {
-     "place": "Houston, TX, EUA",
-     "summary": "Montagem, testes e ajuste de sistemas eletromecânicos para um humanoide industrial.",
-     "title": "Técnico sênior de robótica"
-    },
-    "zh": {
-     "place": "美国得州休斯敦",
-     "summary": "为工业人形机器人组装、测试和优化机电系统。",
-     "title": "高级机器人技术员"
-    }
-   },
-   "url": "https://www.monster.com/job-openings/senior-robotics-technician-houston-tx--cea1246f-41c5-4559-aa6f-9bfb0d53e310",
    "workplace": "onsite",
    "country": "us"
   },
@@ -24794,7 +24748,7 @@
    "kind": "operator",
    "pay": "32 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4369739006",
-   "seen": "2026-12-11",
+   "seen": "2026-12-17",
    "tr": {
     "en": {
      "title": "Humanoid Robot Pilot",
@@ -24840,7 +24794,7 @@
    "kind": "operator",
    "pay": "26–30 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4698238006",
-   "seen": "2026-12-11",
+   "seen": "2026-12-17",
    "tr": {
     "en": {
      "title": "Robot Operator, customer site",
@@ -24886,7 +24840,7 @@
    "kind": "operator",
    "pay": "26–30 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4674402006",
-   "seen": "2026-12-11",
+   "seen": "2026-12-17",
    "tr": {
     "en": {
      "title": "Robot Operator, customer site",
@@ -25346,7 +25300,7 @@
    "workplace": "onsite",
    "kind": "technikus",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4726034006",
-   "seen": "2026-12-13",
+   "seen": "2026-12-17",
    "pay": "35–65 USD/h",
    "tr": {
     "en": {
@@ -25392,7 +25346,7 @@
    "workplace": "onsite",
    "kind": "operator",
    "url": "https://jobs.neura-robotics.com/offer/robot-operator-human/e3c61495-ef97-4141-8799-319541a7a59c",
-   "seen": "2026-12-13",
+   "seen": "2026-12-17",
    "tr": {
     "en": {
      "title": "Robot Operator (teleoperation)",
@@ -25437,7 +25391,7 @@
    "workplace": "onsite",
    "kind": "operator",
    "url": "https://jobs.neura-robotics.com/offer/data-operator-human/284fde6a-1767-460b-b95a-8c13dbccc908",
-   "seen": "2026-12-13",
+   "seen": "2026-12-17",
    "tr": {
     "en": {
      "title": "Data Operator",
@@ -25482,7 +25436,7 @@
    "workplace": "onsite",
    "kind": "mernok",
    "url": "https://jobs.neura-robotics.com/offer/senior-robotics-commissioning-servi/0deb45fe-45bb-4ea6-aa91-02806f434326",
-   "seen": "2026-12-03",
+   "seen": "2026-12-17",
    "tr": {
     "en": {
      "title": "Robotics Commissioning & Service Engineer",
@@ -25700,97 +25654,6 @@
    }
   },
   {
-   "id": "j_persona_field_ops",
-   "actor": "",
-   "company": "Persona AI",
-   "title": "Terepi robotüzemeltetési szakember",
-   "summary": "Robotok telepítése és üzemeltetése ügyfeleknél, akár 25% utazással; 3+ év tapasztalat, Python, Bash, Linux és hálózati alapok kellenek.",
-   "place": "Houston, TX, USA",
-   "country": "us",
-   "workplace": "onsite",
-   "kind": "technikus",
-   "url": "https://freehire.me/jobs/senior-technician-robot-operations-persona-ai-inc-nn5fixfa",
-   "seen": "2026-12-03",
-   "posted": "2026-11-05",
-   "tr": {
-    "en": {
-     "title": "Field Operations Specialist, Robotics",
-     "summary": "Deploy and run robots at customer sites with up to 25% travel; needs 3+ years, Python, Bash, Linux and networking basics.",
-     "place": "Houston, TX, USA"
-    },
-    "es": {
-     "title": "Especialista de operaciones en campo, robótica",
-     "summary": "Desplegar y operar robots en clientes, con hasta 25 % de viajes; 3 años o más, Python, Bash, Linux y redes básicas.",
-     "place": "Houston, TX, EE. UU."
-    },
-    "de": {
-     "title": "Field Operations Specialist Robotik",
-     "summary": "Roboter beim Kunden in Betrieb nehmen und betreiben, bis 25 % Reisen; 3+ Jahre, Python, Bash, Linux und Netzwerkgrundlagen.",
-     "place": "Houston, TX, USA"
-    },
-    "fr": {
-     "title": "Spécialiste opérations terrain en robotique",
-     "summary": "Déployer et exploiter des robots chez les clients, jusqu’à 25 % de déplacements ; 3 ans, Python, Bash, Linux et réseaux.",
-     "place": "Houston, TX, États-Unis"
-    },
-    "pt": {
-     "title": "Especialista em operações de campo (robótica)",
-     "summary": "Implantar e operar robôs em clientes, com até 25% de viagens; 3+ anos, Python, Bash, Linux e redes básicas.",
-     "place": "Houston, TX, EUA"
-    },
-    "zh": {
-     "title": "机器人现场运营专员",
-     "summary": "在客户现场部署和运行机器人，出差最多25%；需3年以上经验、Python、Bash、Linux和网络基础。",
-     "place": "美国得州休斯敦"
-    }
-   }
-  },
-  {
-   "id": "j_persona_ml",
-   "actor": "",
-   "company": "Persona AI",
-   "title": "Robotikai gépi tanulási mérnök",
-   "summary": "Tanuláson alapuló robotvezérlés fejlesztése és élesítése; legalább 3 év robotikai gépi tanulás és PyTorch, JAX vagy TensorFlow kell.",
-   "place": "Pensacola, FL vagy Houston, TX, USA",
-   "country": "us",
-   "workplace": "onsite",
-   "kind": "ai",
-   "url": "https://jobs.ashbyhq.com/persona.ai/b211bb98-0522-4d48-8f05-5df4b164dee2",
-   "seen": "2026-12-03",
-   "tr": {
-    "en": {
-     "title": "Robotics Machine Learning Engineer",
-     "summary": "Develop and deploy learning-based robot control; needs 3+ years of ML for robotics and PyTorch, JAX or TensorFlow.",
-     "place": "Pensacola, FL or Houston, TX, USA"
-    },
-    "es": {
-     "title": "Ingeniero de aprendizaje automático en robótica",
-     "summary": "Desarrollar y desplegar control de robots basado en aprendizaje; 3 años o más en ML aplicado a robótica y PyTorch, JAX o TensorFlow.",
-     "place": "Pensacola, FL, o Houston, TX, EE. UU."
-    },
-    "de": {
-     "title": "Machine-Learning-Ingenieur Robotik",
-     "summary": "Lernbasierte Robotersteuerung entwickeln und einsetzen; 3+ Jahre ML in der Robotik sowie PyTorch, JAX oder TensorFlow.",
-     "place": "Pensacola, FL oder Houston, TX, USA"
-    },
-    "fr": {
-     "title": "Ingénieur machine learning en robotique",
-     "summary": "Développer et déployer un contrôle robotique par apprentissage ; 3 ans de ML appliqué à la robotique et PyTorch, JAX ou TensorFlow.",
-     "place": "Pensacola, FL ou Houston, TX, États-Unis"
-    },
-    "pt": {
-     "title": "Engenheiro de machine learning para robótica",
-     "summary": "Desenvolver e implantar controle de robôs baseado em aprendizado; 3+ anos de ML em robótica e PyTorch, JAX ou TensorFlow.",
-     "place": "Pensacola, FL ou Houston, TX, EUA"
-    },
-    "zh": {
-     "title": "机器人机器学习工程师",
-     "summary": "开发并部署基于学习的机器人控制；需3年以上机器人机器学习经验，掌握PyTorch、JAX或TensorFlow。",
-     "place": "美国佛州彭萨科拉或得州休斯敦"
-    }
-   }
-  },
-  {
    "id": "j_figure_oper_night",
    "actor": "figure",
    "company": "Figure AI",
@@ -25801,7 +25664,7 @@
    "workplace": "onsite",
    "kind": "operator",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4644962006",
-   "seen": "2026-12-13",
+   "seen": "2026-12-17",
    "pay": "30 USD/h",
    "tr": {
     "en": {
@@ -25847,7 +25710,7 @@
    "workplace": "onsite",
    "kind": "operator",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4644956006",
-   "seen": "2026-12-05",
+   "seen": "2026-12-17",
    "tr": {
     "en": {
      "title": "Humanoid Robot Operator (Afternoon Shift)",
@@ -25892,7 +25755,7 @@
    "workplace": "onsite",
    "kind": "technikus",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4392728006",
-   "seen": "2026-12-13",
+   "seen": "2026-12-17",
    "pay": "35–65 USD/h",
    "tr": {
     "en": {
@@ -26123,7 +25986,7 @@
    "kind": "operator",
    "pay": "32–34 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4729425006",
-   "seen": "2026-12-11",
+   "seen": "2026-12-17",
    "tr": {
     "en": {
      "title": "Data Collection Quality Support, Pilot Support Team",
@@ -26660,7 +26523,7 @@
    "company": "Neura Robotics",
    "kind": "technikus",
    "place": "Aachen, Németország",
-   "seen": "2026-12-13",
+   "seen": "2026-12-17",
    "summary": "A 4NE1 humanoid prototípusait szereli és helyezi üzembe; ipari mechanikus vagy mechatronikai szakképzés és német vagy angol nyelvtudás kell, diploma nem.",
    "title": "Szerviz- és karbantartó technikus, RoboGym",
    "tr": {
@@ -26931,7 +26794,7 @@
    "company": "Unitree Robotics",
    "kind": "operator",
    "place": "Hangcsou, Kína",
-   "seen": "2026-12-13",
+   "seen": "2026-12-17",
    "summary": "Robotok adatgyűjtését, az adatok minőség-ellenőrzését és kezelését viszi; a pontos követelmények a hirdetésben (kínaiul).",
    "title": "Robotadat-üzemeltetési mérnök",
    "tr": {
@@ -26976,7 +26839,7 @@
    "company": "Unitree Robotics",
    "kind": "technikus",
    "place": "Hangcsou, Kína",
-   "seen": "2026-12-13",
+   "seen": "2026-12-17",
    "summary": "Betanítja az ügyfeleket, hibát keres és szervizt támogat az Unitree humanoid és négylábú robotjaihoz; a követelmények a hirdetésben (kínaiul).",
    "title": "Műszaki ügyféltámogató",
    "tr": {
@@ -27021,7 +26884,7 @@
    "company": "Unitree Robotics",
    "kind": "technikus",
    "place": "Hangcsou, Kína",
-   "seen": "2026-12-13",
+   "seen": "2026-12-17",
    "summary": "Teszttervet és automatizált tesztszkripteket készít a robotokhoz; a követelmények a hirdetésben (kínaiul).",
    "title": "Robotteszt-mérnök",
    "tr": {
@@ -27059,6 +26922,416 @@
    "url": "https://www.unitree.com/cn/position/1968168294171017216",
    "workplace": "onsite",
    "country": "cn"
+  },
+  {
+   "id": "j_persona_assembly_tech2",
+   "actor": "",
+   "company": "Persona AI",
+   "title": "Robotösszeszerelő technikus (II. szint)",
+   "summary": "Humanoid robotok és részegységeik összeszerelése a houstoni csapatban; a pontos követelmények a cég hirdetésében olvashatók.",
+   "place": "Houston, TX, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "url": "https://jobs.ashbyhq.com/persona.ai/cde8a49f-2bf6-4b96-b6c0-2641c3905b33",
+   "seen": "2026-12-17",
+   "tr": {
+    "en": {
+     "title": "Robotics Assembly Technician II",
+     "summary": "Assembling humanoid robots and their subassemblies with the Houston team; see the company posting for the exact requirements.",
+     "place": "Houston, TX, USA"
+    },
+    "es": {
+     "title": "Técnico de ensamble de robótica II",
+     "summary": "Ensamblar robots humanoides y sus subconjuntos con el equipo de Houston; los requisitos exactos están en el anuncio de la empresa.",
+     "place": "Houston, TX, EE. UU."
+    },
+    "de": {
+     "title": "Robotik-Montagetechniker II",
+     "summary": "Montage humanoider Roboter und ihrer Baugruppen im Team in Houston; die genauen Anforderungen stehen in der Anzeige des Unternehmens.",
+     "place": "Houston, TX, USA"
+    },
+    "fr": {
+     "title": "Technicien d’assemblage robotique II",
+     "summary": "Assemblage de robots humanoïdes et de leurs sous-ensembles au sein de l’équipe de Houston ; les exigences précises figurent dans l’annonce.",
+     "place": "Houston, TX, États-Unis"
+    },
+    "pt": {
+     "title": "Técnico de montagem em robótica II",
+     "summary": "Montar robôs humanoides e seus subconjuntos com a equipe de Houston; os requisitos exatos estão no anúncio da empresa.",
+     "place": "Houston, TX, EUA"
+    },
+    "zh": {
+     "title": "机器人装配技术员（二级）",
+     "summary": "在休斯敦团队装配人形机器人及其子部件；具体要求见公司招聘页面。",
+     "place": "美国得州休斯敦"
+    }
+   }
+  },
+  {
+   "id": "j_persona_precision_tech3",
+   "actor": "",
+   "company": "Persona AI",
+   "title": "Precíziós összeszerelő technikus (III. szint)",
+   "summary": "Humanoid robotok finommechanikai részegységeinek precíziós szerelése; a pontos követelmények a cég hirdetésében olvashatók.",
+   "place": "Houston, TX, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "url": "https://jobs.ashbyhq.com/persona.ai/b3d798e1-72bf-4280-890b-d19016a3bd14",
+   "seen": "2026-12-17",
+   "tr": {
+    "en": {
+     "title": "Precision Assembly Technician III",
+     "summary": "Precision assembly of fine mechanical subassemblies for humanoid robots; see the company posting for the exact requirements.",
+     "place": "Houston, TX, USA"
+    },
+    "es": {
+     "title": "Técnico de ensamble de precisión III",
+     "summary": "Ensamble de precisión de subconjuntos mecánicos finos para robots humanoides; los requisitos exactos están en el anuncio.",
+     "place": "Houston, TX, EE. UU."
+    },
+    "de": {
+     "title": "Techniker für Präzisionsmontage III",
+     "summary": "Präzisionsmontage feinmechanischer Baugruppen für humanoide Roboter; die genauen Anforderungen stehen in der Anzeige.",
+     "place": "Houston, TX, USA"
+    },
+    "fr": {
+     "title": "Technicien d’assemblage de précision III",
+     "summary": "Assemblage de précision de sous-ensembles mécaniques fins pour robots humanoïdes ; exigences détaillées dans l’annonce.",
+     "place": "Houston, TX, États-Unis"
+    },
+    "pt": {
+     "title": "Técnico de montagem de precisão III",
+     "summary": "Montagem de precisão de subconjuntos mecânicos finos para robôs humanoides; os requisitos exatos estão no anúncio.",
+     "place": "Houston, TX, EUA"
+    },
+    "zh": {
+     "title": "精密装配技术员（三级）",
+     "summary": "为人形机器人进行精密机械子部件装配；具体要求见公司招聘页面。",
+     "place": "美国得州休斯敦"
+    }
+   }
+  },
+  {
+   "id": "j_persona_field_spec",
+   "actor": "",
+   "company": "Persona AI",
+   "title": "Terepi robotüzemeltetési szakember (III. szint)",
+   "summary": "Persona AI humanoidok terepi üzemeltetése és támogatása; a pontos követelmények a cég hirdetésében olvashatók.",
+   "place": "Houston, TX, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "operator",
+   "url": "https://jobs.ashbyhq.com/persona.ai/f416f272-a627-4fe7-82e8-be126748ff47",
+   "seen": "2026-12-17",
+   "tr": {
+    "en": {
+     "title": "Field Operations Specialist III, Robotics",
+     "summary": "Operating and supporting Persona AI humanoids in the field; see the company posting for the exact requirements.",
+     "place": "Houston, TX, USA"
+    },
+    "es": {
+     "title": "Especialista de operaciones de campo III, robótica",
+     "summary": "Operar y dar soporte en campo a los humanoides de Persona AI; los requisitos exactos están en el anuncio.",
+     "place": "Houston, TX, EE. UU."
+    },
+    "de": {
+     "title": "Field Operations Specialist III, Robotik",
+     "summary": "Betrieb und Betreuung der Humanoiden von Persona AI im Feldeinsatz; die genauen Anforderungen stehen in der Anzeige.",
+     "place": "Houston, TX, USA"
+    },
+    "fr": {
+     "title": "Spécialiste des opérations terrain III, robotique",
+     "summary": "Exploitation et assistance sur site des humanoïdes de Persona AI ; exigences détaillées dans l’annonce.",
+     "place": "Houston, TX, États-Unis"
+    },
+    "pt": {
+     "title": "Especialista de operações de campo III, robótica",
+     "summary": "Operar e dar suporte em campo aos humanoides da Persona AI; os requisitos exatos estão no anúncio.",
+     "place": "Houston, TX, EUA"
+    },
+    "zh": {
+     "title": "机器人现场运营专员（三级）",
+     "summary": "负责Persona AI人形机器人的现场运行与支持；具体要求见公司招聘页面。",
+     "place": "美国得州休斯敦"
+    }
+   }
+  },
+  {
+   "id": "j_persona_field_software",
+   "actor": "",
+   "company": "Persona AI",
+   "title": "Senior terepi robotikai szoftverszakember",
+   "summary": "A humanoidflotta terepi szoftvereinek fejlesztése és hibaelhárítása akár 35% utazással; 5+ év robotikai szoftveres tapasztalat, Python, Bash és Linux kell.",
+   "place": "Houston, TX, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "ai",
+   "url": "https://jobs.ashbyhq.com/persona.ai/c74895e5-16d1-49fa-81c8-1082d9cd7e6b",
+   "seen": "2026-12-17",
+   "tr": {
+    "en": {
+     "title": "Senior Field Operations Specialist, Robotics",
+     "summary": "Building and troubleshooting field software for the humanoid fleet with up to 35% travel; needs 5+ years of robotics software experience, Python, Bash and Linux.",
+     "place": "Houston, TX, USA"
+    },
+    "es": {
+     "title": "Especialista sénior de operaciones de campo, robótica",
+     "summary": "Desarrollar y depurar el software de campo de la flota de humanoides, con hasta 35% de viajes; piden 5+ años en software de robótica, Python, Bash y Linux.",
+     "place": "Houston, TX, EE. UU."
+    },
+    "de": {
+     "title": "Senior Field Operations Specialist, Robotik",
+     "summary": "Entwicklung und Fehlersuche der Feldsoftware für die Humanoidenflotte, bis zu 35 % Reisen; 5+ Jahre Robotiksoftware, Python, Bash und Linux nötig.",
+     "place": "Houston, TX, USA"
+    },
+    "fr": {
+     "title": "Spécialiste senior des opérations terrain, robotique",
+     "summary": "Développer et dépanner le logiciel terrain de la flotte d’humanoïdes, jusqu’à 35 % de déplacements ; 5 ans+ en logiciel robotique, Python, Bash et Linux.",
+     "place": "Houston, TX, États-Unis"
+    },
+    "pt": {
+     "title": "Especialista sênior de operações de campo, robótica",
+     "summary": "Desenvolver e depurar o software de campo da frota de humanoides, com até 35% de viagens; exige 5+ anos em software de robótica, Python, Bash e Linux.",
+     "place": "Houston, TX, EUA"
+    },
+    "zh": {
+     "title": "高级机器人现场运营专员",
+     "summary": "开发并排查人形机器人车队的现场软件，出差最多35%；需5年以上机器人软件经验及Python、Bash、Linux。",
+     "place": "美国得州休斯敦"
+    }
+   }
+  },
+  {
+   "id": "j_figure_reman_tech",
+   "actor": "figure",
+   "company": "Figure AI",
+   "title": "Robotfelújító (javító) technikus",
+   "summary": "Teljes F.03 humanoidok és részegységek hibakeresése és javítása a gyártásban; 3+ év összetett rendszereken, multiméter- és szerelési gyakorlat kell.",
+   "place": "San Jose, CA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "pay": "35–55 USD/h",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4609779006",
+   "seen": "2026-12-17",
+   "tr": {
+    "en": {
+     "title": "Remanufacturing Technician",
+     "summary": "Diagnosing and repairing complete F.03 humanoids and subassemblies in manufacturing; needs 3+ years with complex systems, multimeter and mechanical assembly skills.",
+     "place": "San Jose, CA, USA"
+    },
+    "es": {
+     "title": "Técnico de remanufactura",
+     "summary": "Diagnosticar y reparar humanoides F.03 completos y sus subconjuntos en manufactura; piden 3+ años con sistemas complejos, uso de multímetro y ensamble mecánico.",
+     "place": "San José, CA, EE. UU."
+    },
+    "de": {
+     "title": "Techniker für Aufarbeitung und Reparatur",
+     "summary": "Diagnose und Reparatur kompletter F.03-Humanoiden und Baugruppen in der Fertigung; 3+ Jahre mit komplexen Systemen, Multimeter und Montage nötig.",
+     "place": "San Jose, CA, USA"
+    },
+    "fr": {
+     "title": "Technicien de remise en état",
+     "summary": "Diagnostic et réparation de humanoïdes F.03 complets et de sous-ensembles en production ; 3 ans+ sur systèmes complexes, multimètre et assemblage.",
+     "place": "San José, CA, États-Unis"
+    },
+    "pt": {
+     "title": "Técnico de remanufatura",
+     "summary": "Diagnosticar e reparar humanoides F.03 completos e subconjuntos na fábrica; exige 3+ anos com sistemas complexos, multímetro e montagem mecânica.",
+     "place": "San José, CA, EUA"
+    },
+    "zh": {
+     "title": "机器人返修技术员",
+     "summary": "在生产环节诊断并维修F.03人形整机及子部件；需3年以上复杂系统经验，会用万用表和机械装配。",
+     "place": "美国加州圣何塞"
+    }
+   }
+  },
+  {
+   "id": "j_figure_rework_tech",
+   "actor": "figure",
+   "company": "Figure AI",
+   "title": "Elektronikai javítótechnikus (NYÁK, mikroforrasztás)",
+   "summary": "A humanoid összetett áramköri lapjainak precíziós javítása és átalakítása mikroszkóp alatt; 5+ év forrasztási tapasztalat kell.",
+   "place": "San Jose, CA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "pay": "30–50 USD/h",
+   "url": "https://ev.careers/jobs/528057560-electrical-rework-technician-pcba-micro-soldering",
+   "seen": "2026-12-17",
+   "tr": {
+    "en": {
+     "title": "Electrical Rework Technician (PCBA & Micro-Soldering)",
+     "summary": "Precision repair and rework of the humanoid’s complex circuit boards under the microscope; needs 5+ years of soldering experience.",
+     "place": "San Jose, CA, USA"
+    },
+    "es": {
+     "title": "Técnico de retrabajo electrónico (PCBA y microsoldadura)",
+     "summary": "Reparar y retrabajar con precisión, bajo microscopio, las tarjetas electrónicas del humanoide; piden 5+ años de experiencia en soldadura.",
+     "place": "San José, CA, EE. UU."
+    },
+    "de": {
+     "title": "Techniker für Elektronik-Nacharbeit (Leiterplatten, Mikrolöten)",
+     "summary": "Präzisionsreparatur und Nacharbeit komplexer Leiterplatten des Humanoiden unter dem Mikroskop; 5+ Jahre Löterfahrung nötig.",
+     "place": "San Jose, CA, USA"
+    },
+    "fr": {
+     "title": "Technicien de retouche électronique (cartes, microsoudure)",
+     "summary": "Réparation et retouche de précision, au microscope, des cartes du humanoïde ; 5 ans+ d’expérience en soudure.",
+     "place": "San José, CA, États-Unis"
+    },
+    "pt": {
+     "title": "Técnico de retrabalho eletrônico (placas e microssoldagem)",
+     "summary": "Reparar e retrabalhar com precisão, ao microscópio, as placas do humanoide; exige 5+ anos de experiência em soldagem.",
+     "place": "San José, CA, EUA"
+    },
+    "zh": {
+     "title": "电路板返修技术员（微焊接）",
+     "summary": "在显微镜下精密维修和改制人形机器人的复杂电路板；需5年以上焊接经验。",
+     "place": "美国加州圣何塞"
+    }
+   }
+  },
+  {
+   "id": "j_figure_test_tech",
+   "actor": "figure",
+   "company": "Figure AI",
+   "title": "Mérnöki teszttechnikus",
+   "summary": "A humanoid részegységeinek és teljes rendszerének tesztelése, hibakeresése, a tesztberendezések karbantartása és kalibrálása; 3+ év tesztelési tapasztalat kell.",
+   "place": "San Jose, CA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "pay": "45–70 USD/h",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4657497006",
+   "seen": "2026-12-17",
+   "tr": {
+    "en": {
+     "title": "Engineering Test Technician",
+     "summary": "Testing and troubleshooting humanoid subsystems and full systems and maintaining and calibrating test equipment; needs 3+ years of test experience.",
+     "place": "San Jose, CA, USA"
+    },
+    "es": {
+     "title": "Técnico de pruebas de ingeniería",
+     "summary": "Probar y diagnosticar subsistemas y sistemas completos del humanoide y mantener y calibrar equipos de prueba; piden 3+ años en pruebas.",
+     "place": "San José, CA, EE. UU."
+    },
+    "de": {
+     "title": "Versuchs- und Prüftechniker",
+     "summary": "Test und Fehlersuche an Teilsystemen und Gesamtsystem des Humanoiden, Wartung und Kalibrierung der Prüfmittel; 3+ Jahre Testerfahrung nötig.",
+     "place": "San Jose, CA, USA"
+    },
+    "fr": {
+     "title": "Technicien d’essais",
+     "summary": "Essais et dépannage des sous-systèmes et du système complet du humanoïde, entretien et étalonnage des bancs ; 3 ans+ d’expérience en test.",
+     "place": "San José, CA, États-Unis"
+    },
+    "pt": {
+     "title": "Técnico de testes de engenharia",
+     "summary": "Testar e diagnosticar subsistemas e o sistema completo do humanoide e manter e calibrar equipamentos de teste; exige 3+ anos em testes.",
+     "place": "San José, CA, EUA"
+    },
+    "zh": {
+     "title": "工程测试技术员",
+     "summary": "测试并排查人形机器人子系统和整机故障，维护校准测试设备；需3年以上测试经验。",
+     "place": "美国加州圣何塞"
+    }
+   }
+  },
+  {
+   "id": "j_figure_proc_quality",
+   "actor": "figure",
+   "company": "Figure AI",
+   "title": "Folyamatleíró és minőségügyi munkatárs (pilóta-támogató csapat)",
+   "summary": "Képes-videós munkautasítások készítése a robotpilótáknak és az adatgyűjtések ellenőrzése; jó dokumentációs készség és precizitás kell, 6 hónapos határozott szerződés.",
+   "place": "San Jose, CA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "operator",
+   "pay": "35–37 USD/h",
+   "url": "https://robottraining.jobs/jobs/figure/procedures-quality-associate-pilot-support-team",
+   "seen": "2026-12-17",
+   "tr": {
+    "en": {
+     "title": "Procedures & Quality Associate, Pilot Support Team",
+     "summary": "Writing visual SOPs for robot pilots and reviewing data collection sessions; needs strong documentation skills and attention to detail, six-month fixed term.",
+     "place": "San Jose, CA, USA"
+    },
+    "es": {
+     "title": "Asociado de procedimientos y calidad (equipo de apoyo a pilotos)",
+     "summary": "Crear instructivos visuales para los pilotos y revisar las sesiones de recolección de datos; piden buena documentación y detalle, contrato de seis meses.",
+     "place": "San José, CA, EE. UU."
+    },
+    "de": {
+     "title": "Mitarbeiter Verfahren und Qualität (Pilot-Support-Team)",
+     "summary": "Bebilderte Arbeitsanweisungen für Roboterpiloten erstellen und Datenaufnahmen prüfen; Dokumentationsstärke und Sorgfalt nötig, befristet auf sechs Monate.",
+     "place": "San Jose, CA, USA"
+    },
+    "fr": {
+     "title": "Chargé des procédures et de la qualité (soutien aux pilotes)",
+     "summary": "Rédiger des modes opératoires illustrés pour les pilotes et contrôler les sessions de collecte ; rigueur documentaire requise, contrat de six mois.",
+     "place": "San José, CA, États-Unis"
+    },
+    "pt": {
+     "title": "Associado de procedimentos e qualidade (equipe de apoio a pilotos)",
+     "summary": "Criar instruções visuais para os pilotos e revisar as sessões de coleta de dados; exige boa documentação e atenção a detalhes, contrato de seis meses.",
+     "place": "San José, CA, EUA"
+    },
+    "zh": {
+     "title": "流程与质量专员（飞手支持团队）",
+     "summary": "为机器人操作员编写图文视频作业指导书并审核数据采集；要求文档能力强、细致，六个月固定期限。",
+     "place": "美国加州圣何塞"
+    }
+   }
+  },
+  {
+   "id": "j_figure_data_quality",
+   "actor": "figure",
+   "company": "Figure AI",
+   "title": "Adatminőség-elemző (címkéző)",
+   "summary": "A humanoidok kép- és videóadatainak címkézése az AI betanításához; precizitás, számítógépes alapok és angol kell, 6 hónapos határozott szerződés.",
+   "place": "San Jose, CA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "operator",
+   "pay": "30 USD/h",
+   "url": "https://robottraining.jobs/jobs/figure/data-quality-analyst",
+   "seen": "2026-12-17",
+   "tr": {
+    "en": {
+     "title": "Data Quality Analyst",
+     "summary": "Labeling image and video data from humanoid robots for AI training; needs attention to detail, computer basics and English, six-month fixed term.",
+     "place": "San Jose, CA, USA"
+    },
+    "es": {
+     "title": "Analista de calidad de datos",
+     "summary": "Etiquetar imágenes y video de robots humanoides para entrenar la IA; piden atención al detalle, manejo de computadora e inglés, contrato de seis meses.",
+     "place": "San José, CA, EE. UU."
+    },
+    "de": {
+     "title": "Datenqualitätsanalyst",
+     "summary": "Bild- und Videodaten humanoider Roboter für das KI-Training annotieren; Sorgfalt, PC-Grundkenntnisse und Englisch nötig, befristet auf sechs Monate.",
+     "place": "San Jose, CA, USA"
+    },
+    "fr": {
+     "title": "Analyste qualité des données",
+     "summary": "Annoter les images et vidéos de robots humanoïdes pour entraîner l’IA ; rigueur, bases informatiques et anglais requis, contrat de six mois.",
+     "place": "San José, CA, États-Unis"
+    },
+    "pt": {
+     "title": "Analista de qualidade de dados",
+     "summary": "Rotular imagens e vídeos de robôs humanoides para treinar a IA; exige atenção a detalhes, noções de informática e inglês, contrato de seis meses.",
+     "place": "San José, CA, EUA"
+    },
+    "zh": {
+     "title": "数据质量分析员",
+     "summary": "为AI训练标注人形机器人的图像和视频数据；要求细致、会用电脑、英语流利，六个月固定期限。",
+     "place": "美国加州圣何塞"
+    }
+   }
   }
  ],
  "meta": {

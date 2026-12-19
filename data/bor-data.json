@@ -31754,17 +31754,17 @@
    ],
    "title": "Motor",
    "what": "Keret nélküli, lapos BLDC nyomatékmotor adja az ízület erejét. A nyomatéksűrűség elsősorban az átmérővel nő, ezért a motor mérete szabja meg az egész ízület alakját.",
-   "cost": "réz, ritkaföldfém-mágnesek (nagyrészt Kínából) és a tekercselés automatizáltsága. Vigyázat: a hirdetett csúcsnyomaték néhány másodpercig tartható, a tartós (folyamatos) nyomaték a mérvadó.",
+   "cost": "Réz, ritkaföldfém-mágnesek (nagyrészt Kínából) és a tekercselés automatizáltsága. Vigyázat: a hirdetett csúcsnyomaték néhány másodpercig tartható, a tartós (folyamatos) nyomaték a mérvadó.",
    "tr": {
     "en": {
      "title": "Motor",
      "what": "A flat, frameless BLDC torque motor gives the joint its strength. Torque density grows mainly with diameter, so the motor's size sets the shape of the whole joint.",
-     "cost": "copper, rare-earth magnets (largely from China) and how automated the winding is. Watch out: the advertised peak torque lasts seconds – continuous torque is what counts."
+     "cost": "Copper, rare-earth magnets (largely from China) and how automated the winding is. Watch out: the advertised peak torque lasts seconds – continuous torque is what counts."
     },
     "es": {
      "title": "Motor",
      "what": "Un motor de par BLDC plano y sin carcasa da la fuerza a la articulación. La densidad de par crece sobre todo con el diámetro, así que el motor define la forma de toda la articulación.",
-     "cost": "cobre, imanes de tierras raras (en gran parte de China) y qué tan automatizado está el bobinado. Ojo: el par pico anunciado dura segundos; el par continuo es el que cuenta."
+     "cost": "Cobre, imanes de tierras raras (en gran parte de China) y qué tan automatizado está el bobinado. Ojo: el par pico anunciado dura segundos; el par continuo es el que cuenta."
     },
     "de": {
      "title": "Motor",
@@ -31774,12 +31774,12 @@
     "fr": {
      "title": "Moteur",
      "what": "Un moteur couple BLDC plat et sans boîtier donne sa force à l’articulation. La densité de couple croît surtout avec le diamètre : le moteur fixe la forme de toute l’articulation.",
-     "cost": "cuivre, aimants terres rares (surtout de Chine) et automatisation du bobinage. Attention : le couple crête annoncé ne dure que quelques secondes – c’est le couple continu qui compte."
+     "cost": "Cuivre, aimants terres rares (surtout de Chine) et automatisation du bobinage. Attention : le couple crête annoncé ne dure que quelques secondes – c’est le couple continu qui compte."
     },
     "pt": {
      "title": "Motor",
      "what": "Um motor de torque BLDC plano e sem carcaça dá a força à articulação. A densidade de torque cresce sobretudo com o diâmetro, então o motor define a forma de toda a articulação.",
-     "cost": "cobre, ímãs de terras raras (em grande parte da China) e automação do enrolamento. Atenção: o torque de pico anunciado dura segundos; o que importa é o torque contínuo."
+     "cost": "Cobre, ímãs de terras raras (em grande parte da China) e automação do enrolamento. Atenção: o torque de pico anunciado dura segundos; o que importa é o torque contínuo."
     },
     "zh": {
      "title": "电机",
@@ -31809,17 +31809,17 @@
    ],
    "title": "Hajtómű",
    "what": "Négy megoldás él egymás mellett: hullámhajtómű (harmonic), bolygókerekes, cikloidális és kvázi-direkt hajtás. Nincs győztes – testtájanként más a jó: a csukló a pontos hullámhajtóművet, a láb az ütéstűrő, visszahajtható megoldást kedveli.",
-   "cost": "precíziós fogazás és hőkezelés. A kínai gyártók belépése óta a hullám- és bolygóhajtóművek ára gyorsan esik.",
+   "cost": "Precíziós fogazás és hőkezelés. A kínai gyártók belépése óta a hullám- és bolygóhajtóművek ára gyorsan esik.",
    "tr": {
     "en": {
      "title": "Transmission",
      "what": "Four solutions coexist: strain-wave (harmonic), planetary, cycloidal and quasi-direct drive. There is no winner – the right choice depends on the body part: wrists favour precise strain-wave gears, legs favour shock-tolerant, back-drivable designs.",
-     "cost": "precision gear cutting and heat treatment. Since Chinese makers entered, strain-wave and planetary gear prices have been falling fast."
+     "cost": "Precision gear cutting and heat treatment. Since Chinese makers entered, strain-wave and planetary gear prices have been falling fast."
     },
     "es": {
      "title": "Transmisión",
      "what": "Conviven cuatro soluciones: onda de deformación (harmonic), planetaria, cicloidal y accionamiento cuasi directo. No hay ganador: depende de la parte del cuerpo; las muñecas prefieren la precisión, las piernas la resistencia a impactos.",
-     "cost": "tallado de precisión y tratamiento térmico. Desde que entraron los fabricantes chinos, los precios bajan rápido."
+     "cost": "Tallado de precisión y tratamiento térmico. Desde que entraron los fabricantes chinos, los precios bajan rápido."
     },
     "de": {
      "title": "Getriebe",
@@ -31829,12 +31829,12 @@
     "fr": {
      "title": "Transmission",
      "what": "Quatre solutions coexistent : réducteur harmonique, planétaire, cycloïdal et entraînement quasi direct. Pas de gagnant : tout dépend de la partie du corps – précision au poignet, résistance aux chocs aux jambes.",
-     "cost": "taillage de précision et traitement thermique. Depuis l’arrivée des fabricants chinois, les prix baissent vite."
+     "cost": "Taillage de précision et traitement thermique. Depuis l’arrivée des fabricants chinois, les prix baissent vite."
     },
     "pt": {
      "title": "Transmissão",
      "what": "Quatro soluções convivem: harmônico, planetário, cicloidal e acionamento quase direto. Não há vencedor: depende da parte do corpo – punhos preferem precisão, pernas preferem resistência a impactos.",
-     "cost": "usinagem de precisão e tratamento térmico. Desde a entrada dos fabricantes chineses, os preços caem rápido."
+     "cost": "Usinagem de precisão e tratamento térmico. Desde a entrada dos fabricantes chineses, os preços caem rápido."
     },
     "zh": {
      "title": "传动/减速器",
@@ -31861,17 +31861,17 @@
    ],
    "title": "Lineáris orsó",
    "what": "A térd, a boka és a nagy terhelésű lábízületek gyakran forgó helyett lineáris aktuátort kapnak. Itt a bolygógörgős orsó a domináns: kis helyen nagy erőt bír.",
-   "cost": "a menetköszörülés pontossága a szűk keresztmetszet – kevés beszállító tudja minősítetten gyártani, ezért drága és lassan bővül.",
+   "cost": "A menetköszörülés pontossága a szűk keresztmetszet – kevés beszállító tudja minősítetten gyártani, ezért drága és lassan bővül.",
    "tr": {
     "en": {
      "title": "Linear screw",
      "what": "Knees, ankles and other heavily loaded leg joints often use a linear instead of a rotary actuator. Here the planetary roller screw dominates: it carries high force in a small space.",
-     "cost": "thread-grinding precision is the bottleneck – few suppliers can make it to qualified standard, so it is expensive and scales slowly."
+     "cost": "Thread-grinding precision is the bottleneck – few suppliers can make it to qualified standard, so it is expensive and scales slowly."
     },
     "es": {
      "title": "Husillo lineal",
      "what": "Rodillas, tobillos y otras articulaciones de pierna muy cargadas suelen usar actuadores lineales. Domina el husillo de rodillos planetarios: mucha fuerza en poco espacio.",
-     "cost": "la precisión del rectificado de rosca es el cuello de botella; pocos proveedores califican, por eso es caro y escala lento."
+     "cost": "La precisión del rectificado de rosca es el cuello de botella; pocos proveedores califican, por eso es caro y escala lento."
     },
     "de": {
      "title": "Gewindetrieb",
@@ -31881,12 +31881,12 @@
     "fr": {
      "title": "Vis linéaire",
      "what": "Genoux, chevilles et articulations très chargées utilisent souvent un actionneur linéaire. La vis à rouleaux satellites domine : beaucoup de force dans peu d’espace.",
-     "cost": "la précision de rectification des filets est le goulot – peu de fournisseurs qualifiés, donc cher et lent à monter en volume."
+     "cost": "La précision de rectification des filets est le goulot – peu de fournisseurs qualifiés, donc cher et lent à monter en volume."
     },
     "pt": {
      "title": "Fuso linear",
      "what": "Joelhos, tornozelos e outras articulações muito carregadas costumam usar atuadores lineares. Domina o fuso de roletes planetários: muita força em pouco espaço.",
-     "cost": "a precisão da retífica de rosca é o gargalo – poucos fornecedores qualificados, por isso é caro e escala devagar."
+     "cost": "A precisão da retífica de rosca é o gargalo – poucos fornecedores qualificados, por isso é caro e escala devagar."
     },
     "zh": {
      "title": "线性丝杠",
@@ -31910,7 +31910,7 @@
    ],
    "title": "Csapágyak",
    "what": "Minden ízületben ugyanannyi csapágy kell (kimeneti keresztgörgős csapágy plusz a motor és a hajtómű csapágyai), ezért a csapágyigény egyenesen arányos az ízületek és a legyártott robotok számával.",
-   "cost": "ha a nagy csapágygyártók humanoid rendelései nőnek, a tömeggyártás közeledik.",
+   "cost": "Ezért jó előjelző: ha a nagy csapágygyártók humanoid rendelései nőnek, a tömeggyártás közeledik.",
    "tr": {
     "en": {
      "title": "Bearings",
@@ -31964,17 +31964,17 @@
    ],
    "title": "Enkóderek és nyomatékérzékelés",
    "what": "Az enkóder méri a szöghelyzetet a motoron és a kimeneten. Az erőt kétféleképp lehet mérni: külön nyomatékszenzorral ízületenként, vagy a motoráramból becsülve – ez utóbbi csak kis áttételű, visszahajtható hajtóműnél működik jól.",
-   "cost": "a külön nyomatékszenzor ízületenként jelentős tétel, a becslés szinte ingyen van. A hajtómű választása tehát a szenzorköltséget is eldönti.",
+   "cost": "A külön nyomatékszenzor ízületenként jelentős tétel, a becslés szinte ingyen van. A hajtómű választása tehát a szenzorköltséget is eldönti.",
    "tr": {
     "en": {
      "title": "Encoders & torque sensing",
      "what": "Encoders measure angle on the motor and the output. Force can be sensed two ways: a dedicated torque sensor per joint, or estimated from motor current – which only works well with low-ratio, back-drivable gearing.",
-     "cost": "a dedicated torque sensor is a significant item per joint, estimation comes almost free. So the gearbox choice also decides the sensing cost."
+     "cost": "A dedicated torque sensor is a significant item per joint, estimation comes almost free. So the gearbox choice also decides the sensing cost."
     },
     "es": {
      "title": "Encoders y sensado de par",
      "what": "Los encoders miden el ángulo en motor y salida. La fuerza se mide de dos formas: con un sensor de par por articulación, o estimada desde la corriente del motor, que solo funciona bien con reductores de baja relación y reversibles.",
-     "cost": "un sensor de par dedicado pesa por articulación; la estimación sale casi gratis. Así que el reductor también decide el costo del sensado."
+     "cost": "Un sensor de par dedicado pesa por articulación; la estimación sale casi gratis. Así que el reductor también decide el costo del sensado."
     },
     "de": {
      "title": "Encoder & Drehmomentsensorik",
@@ -31984,12 +31984,12 @@
     "fr": {
      "title": "Codeurs et mesure de couple",
      "what": "Les codeurs mesurent l’angle au moteur et en sortie. La force se mesure de deux façons : capteur de couple dédié par articulation, ou estimation par le courant moteur – efficace seulement avec un réducteur à faible rapport, réversible.",
-     "cost": "un capteur dédié pèse lourd par articulation, l’estimation est presque gratuite. Le choix du réducteur décide donc aussi du coût de mesure."
+     "cost": "Un capteur dédié pèse lourd par articulation, l’estimation est presque gratuite. Le choix du réducteur décide donc aussi du coût de mesure."
     },
     "pt": {
      "title": "Encoders e sensoriamento de torque",
      "what": "Encoders medem o ângulo no motor e na saída. A força pode ser medida de dois jeitos: sensor de torque por articulação, ou estimada pela corrente do motor – que só funciona bem com redução baixa e reversível.",
-     "cost": "um sensor dedicado pesa por articulação; a estimativa sai quase de graça. A escolha do redutor decide também o custo do sensoriamento."
+     "cost": "Um sensor dedicado pesa por articulação; a estimativa sai quase de graça. A escolha do redutor decide também o custo do sensoriamento."
     },
     "zh": {
      "title": "编码器与力矩传感",

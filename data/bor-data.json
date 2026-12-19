@@ -27560,6 +27560,189 @@
      "place": "美国加州圣何塞"
     }
    }
+  },
+  {
+   "id": "j_telexistence_data_oper",
+   "actor": "",
+   "company": "Telexistence",
+   "title": "Robotadatgyűjtő operátor (részmunkaidő)",
+   "summary": "Humanoid robotokat irányít távolról előre megírt forgatókönyvek szerint, hogy megtanulják a mozdulatokat; diploma és japántudás-követelmény nincs megadva, gépek és AI iránti érdeklődés elég.",
+   "place": "Tokió (Heiwajima, Ota), Japán",
+   "country": "jp",
+   "workplace": "onsite",
+   "kind": "operator",
+   "url": "https://jobs.lever.co/tx-inc.com/6e55022a-81e7-4f6d-ba16-d4b61646fec0",
+   "seen": "2026-12-19",
+   "tr": {
+    "en": {
+     "title": "Robot Data Collection Operator (part-time)",
+     "summary": "Remotely operates humanoid robots through scripted scenarios to teach them motions; no degree requirement listed, interest in machines and AI is enough.",
+     "place": "Tokyo (Heiwajima, Ota), Japan"
+    },
+    "es": {
+     "title": "Operador de recolección de datos de robots (medio tiempo)",
+     "summary": "Opera a distancia robots humanoides siguiendo guiones para enseñarles movimientos; no se pide título, basta con interés en máquinas e IA.",
+     "place": "Tokio (Heiwajima, Ota), Japón"
+    },
+    "de": {
+     "title": "Roboter-Datenerfassung Operator (Teilzeit)",
+     "summary": "Steuert humanoide Roboter per Fernbedienung nach Szenarien, um ihnen Bewegungen beizubringen; kein Abschluss genannt, Interesse an Maschinen und KI genügt.",
+     "place": "Tokio (Heiwajima, Ota), Japan"
+    },
+    "fr": {
+     "title": "Opérateur de collecte de données robot (temps partiel)",
+     "summary": "Pilote à distance des robots humanoïdes selon des scénarios pour leur apprendre des mouvements ; aucun diplôme exigé, l'intérêt pour les machines et l'IA suffit.",
+     "place": "Tokyo (Heiwajima, Ota), Japon"
+    },
+    "pt": {
+     "title": "Operador de coleta de dados de robôs (meio período)",
+     "summary": "Opera remotamente robôs humanoides em cenários roteirizados para ensinar movimentos; sem exigência de diploma, basta interesse em máquinas e IA.",
+     "place": "Tóquio (Heiwajima, Ota), Japão"
+    },
+    "zh": {
+     "title": "机器人数据采集操作员（兼职）",
+     "summary": "按脚本远程操作人形机器人，教它们学习动作；未列学历要求，对机器和AI感兴趣即可。",
+     "place": "日本东京（平和岛，大田区）"
+    }
+   },
+   "pay": "1 350 JPY/óra"
+  },
+  {
+   "id": "j_telexistence_data_sv",
+   "actor": "",
+   "company": "Telexistence",
+   "title": "Robotadatgyűjtő központ felügyelő",
+   "summary": "Egy kb. 100 operátoros központ műszakjait, képzését és minőségét vezeti, ahol humanoid robotokat tanítanak; vezetői vagy felügyeleti tapasztalat és Excel kell, robotos előélet nem.",
+   "place": "Tokió (Heiwajima, Ota), Japán",
+   "country": "jp",
+   "workplace": "onsite",
+   "kind": "operator",
+   "url": "https://jobs.lever.co/tx-inc.com/218de7d0-8b5e-4223-97a6-465e89b2c2f6",
+   "seen": "2026-12-19",
+   "tr": {
+    "en": {
+     "title": "Supervisor, Robot Data Collection Center",
+     "summary": "Runs shifts, training and quality for a center of about 100 operators teaching humanoid robots; needs supervisory experience and spreadsheets, no robotics background.",
+     "place": "Tokyo (Heiwajima, Ota), Japan"
+    },
+    "es": {
+     "title": "Supervisor del centro de recolección de datos de robots",
+     "summary": "Gestiona turnos, formación y calidad de un centro de unos 100 operadores que entrenan robots humanoides; requiere experiencia de supervisión y hojas de cálculo, no robótica.",
+     "place": "Tokio (Heiwajima, Ota), Japón"
+    },
+    "de": {
+     "title": "Supervisor Roboter-Datenerfassungszentrum",
+     "summary": "Leitet Schichten, Schulung und Qualität in einem Zentrum mit rund 100 Operatoren, die humanoide Roboter trainieren; Führungserfahrung und Tabellenkalkulation nötig, keine Robotikkenntnisse.",
+     "place": "Tokio (Heiwajima, Ota), Japan"
+    },
+    "fr": {
+     "title": "Superviseur du centre de collecte de données robot",
+     "summary": "Gère équipes, formation et qualité d'un centre d'environ 100 opérateurs qui entraînent des robots humanoïdes ; expérience d'encadrement et tableur requis, pas de robotique.",
+     "place": "Tokyo (Heiwajima, Ota), Japon"
+    },
+    "pt": {
+     "title": "Supervisor do centro de coleta de dados de robôs",
+     "summary": "Coordena turnos, treinamento e qualidade de um centro com cerca de 100 operadores que treinam robôs humanoides; exige experiência de supervisão e planilhas, não robótica.",
+     "place": "Tóquio (Heiwajima, Ota), Japão"
+    },
+    "zh": {
+     "title": "机器人数据采集中心主管",
+     "summary": "管理约100名操作员的排班、培训与质量，他们负责训练人形机器人；需要管理经验和表格技能，无需机器人背景。",
+     "place": "日本东京（平和岛，大田区）"
+    }
+   },
+   "pay": "3,5–5,9 M JPY/év"
+  },
+  {
+   "id": "j_airoa_teleop_umi",
+   "actor": "",
+   "company": "AI Robot Association (AIRoA)",
+   "title": "Robotmérnök (teleoperáció / UMI)",
+   "summary": "Teleoperációs rendszereket épít humanoid és szervizrobotokhoz, és javítja az imitációs tanuláshoz gyűjtött demonstrációs adatok minőségét; ROS-tapasztalat és 2–3 év gyakorlat kell, a japán beszélt szint változó jelzésű.",
+   "place": "Tokió, Japán",
+   "country": "jp",
+   "workplace": "hybrid",
+   "kind": "mernok",
+   "url": "https://japan-dev.com/jobs/ai-robot-association/ai-robot-association-airoa-robotics-engineer-teleoperation--umi-obqovr",
+   "seen": "2026-12-19",
+   "tr": {
+    "en": {
+     "title": "Robotics Engineer (Teleoperation / UMI)",
+     "summary": "Builds teleoperation systems for humanoid and service robots and improves demonstration-data quality for imitation learning; needs ROS experience and 2-3+ years, Japanese requirement is unclear.",
+     "place": "Tokyo, Japan"
+    },
+    "es": {
+     "title": "Ingeniero de robótica (teleoperación / UMI)",
+     "summary": "Construye sistemas de teleoperación para robots humanoides y de servicio y mejora la calidad de los datos de demostración; requiere ROS y 2-3+ años, el requisito de japonés no es claro.",
+     "place": "Tokio, Japón"
+    },
+    "de": {
+     "title": "Robotik-Ingenieur (Teleoperation / UMI)",
+     "summary": "Baut Teleoperationssysteme für humanoide und Serviceroboter und verbessert die Qualität von Demonstrationsdaten; ROS und 2-3+ Jahre nötig, Japanischanforderung unklar.",
+     "place": "Tokio, Japan"
+    },
+    "fr": {
+     "title": "Ingénieur robotique (téléopération / UMI)",
+     "summary": "Développe des systèmes de téléopération pour robots humanoïdes et de service et améliore la qualité des données de démonstration ; ROS et 2-3+ ans requis, exigence de japonais floue.",
+     "place": "Tokyo, Japon"
+    },
+    "pt": {
+     "title": "Engenheiro de robótica (teleoperação / UMI)",
+     "summary": "Constrói sistemas de teleoperação para robôs humanoides e de serviço e melhora a qualidade dos dados de demonstração; exige ROS e 2-3+ anos, exigência de japonês pouco clara.",
+     "place": "Tóquio, Japão"
+    },
+    "zh": {
+     "title": "机器人工程师（遥操作 / UMI）",
+     "summary": "为人形和服务机器人构建遥操作系统，提升模仿学习演示数据质量；需要ROS经验和2-3年以上经验，日语要求不明确。",
+     "place": "日本东京"
+    }
+   },
+   "posted": "2026-08-04"
+  },
+  {
+   "id": "j_telexistence_hw_head",
+   "actor": "",
+   "company": "Telexistence",
+   "title": "Hardverfejlesztési vezető, humanoid csapat",
+   "summary": "A humanoid robot (kétkarú mobil manipulátor) mechanikai fejlesztését vezeti a prototípustól a gyártásig; vezetői tapasztalat, gépészeti tervezés és angol kell.",
+   "place": "Tokió, Japán",
+   "country": "jp",
+   "workplace": "hybrid",
+   "kind": "mernok",
+   "url": "https://jobs.lever.co/tx-inc.com/4ad6bd7a-f422-4a2e-90f4-597df67e53f6",
+   "seen": "2026-12-19",
+   "tr": {
+    "en": {
+     "title": "Head of Hardware Engineering, Humanoid Team",
+     "summary": "Leads mechanical development of a humanoid (dual-arm mobile manipulator) from prototype to production; needs leadership, mechanical design and English.",
+     "place": "Tokyo, Japan"
+    },
+    "es": {
+     "title": "Director de ingeniería de hardware, equipo humanoide",
+     "summary": "Lidera el desarrollo mecánico de un humanoide (manipulador móvil de dos brazos) del prototipo a producción; requiere liderazgo, diseño mecánico e inglés.",
+     "place": "Tokio, Japón"
+    },
+    "de": {
+     "title": "Leiter Hardware-Entwicklung, Humanoid-Team",
+     "summary": "Leitet die mechanische Entwicklung eines Humanoiden (zweiarmiger mobiler Manipulator) vom Prototyp zur Serie; Führung, Konstruktion und Englisch nötig.",
+     "place": "Tokio, Japan"
+    },
+    "fr": {
+     "title": "Responsable ingénierie matérielle, équipe humanoïde",
+     "summary": "Dirige le développement mécanique d'un humanoïde (manipulateur mobile bras doubles) du prototype à la production ; leadership, conception mécanique et anglais requis.",
+     "place": "Tokyo, Japon"
+    },
+    "pt": {
+     "title": "Chefe de engenharia de hardware, equipe humanoide",
+     "summary": "Lidera o desenvolvimento mecânico de um humanoide (manipulador móvel de dois braços) do protótipo à produção; exige liderança, projeto mecânico e inglês.",
+     "place": "Tóquio, Japão"
+    },
+    "zh": {
+     "title": "硬件工程负责人（人形机器人团队）",
+     "summary": "负责人形机器人（双臂移动操作机）从原型到量产的机械开发；需要领导力、机械设计和英语。",
+     "place": "日本东京"
+    }
+   }
   }
  ],
  "meta": {

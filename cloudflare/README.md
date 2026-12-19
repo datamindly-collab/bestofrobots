@@ -9,6 +9,10 @@
 
 All the texts live in the `META` table at the top of `worker.js`.
 
+## Live setup (Dec 19, 2026)
+
+bestofrobots.io and www are served by the Worker `lucky-rain-38af`, which holds the site's static files (uploaded in the dashboard). Version 9 adds `worker.js` as its main module, with an `ASSETS` binding and `run_worker_first` set to `/`, `/sitemap.xml`, `/og-*` and `/hu…/zh` (with and without `/`). Every other path is served straight from the static files. To roll back, redeploy version 8 (`ab9ebe53-beeb-442d-89ac-cb1a7fac034a`). Uploading a new folder in the dashboard keeps this code only if you upload it as a new version of the same Worker.
+
 ## Deploy
 
 - **Pages project:** copy `worker.js` to the output folder as `_worker.js`. It serves the static files through `env.ASSETS`.

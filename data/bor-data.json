@@ -5466,6 +5466,509 @@
      "desc": "2026年12月与政府和宝马共同设立人形机器人能力中心，SZTAKI为合作伙伴。研究、教育和工业试点集于一处。"
     }
    }
+  },
+  {
+   "id": "robotnik",
+   "city": "Valencia",
+   "country": "Spanyolország",
+   "desc": "Mobil robotokat és mobil manipulátorokat gyártó valenciai cég; 2004 óta kb. 30 európai kutatási projektben vesz részt, forgalmazói hálózata Japántól az USA-ig terjed.",
+   "lat": 39.47,
+   "lng": -0.38,
+   "name": "Robotnik Automation",
+   "roles": [
+    "gyarto"
+   ],
+   "size": 2,
+   "tr": {
+    "en": {
+     "city": "Valencia",
+     "country": "Spain",
+     "desc": "Valencia-region maker of mobile robots and mobile manipulators; in about 30 European projects since 2004, with distributors from Japan to the USA."
+    },
+    "es": {
+     "city": "Valencia",
+     "country": "España",
+     "desc": "Fabricante valenciano de robots móviles y manipuladores móviles; participa en unos 30 proyectos europeos desde 2004 y tiene distribuidores desde Japón hasta EE. UU."
+    },
+    "de": {
+     "city": "Valencia",
+     "country": "Spanien",
+     "desc": "Hersteller mobiler Roboter und mobiler Manipulatoren aus der Region Valencia; seit 2004 in rund 30 europäischen Projekten, mit Vertrieb von Japan bis USA."
+    },
+    "fr": {
+     "city": "Valence",
+     "country": "Espagne",
+     "desc": "Fabricant valencien de robots mobiles et de manipulateurs mobiles ; environ 30 projets européens depuis 2004, avec des distributeurs du Japon aux États-Unis."
+    },
+    "pt": {
+     "city": "Valência",
+     "country": "Espanha",
+     "desc": "Fabricante valenciano de robôs móveis e manipuladores móveis; cerca de 30 projetos europeus desde 2004, com distribuidores do Japão aos EUA."
+    },
+    "zh": {
+     "city": "瓦伦西亚",
+     "country": "西班牙",
+     "desc": "瓦伦西亚地区的移动机器人和移动操作机制造商；2004年以来参与约30个欧洲项目，经销商遍及日本到美国。"
+    }
+   },
+   "web": "https://robotnik.eu"
+  },
+  {
+   "id": "umibots",
+   "city": "Valencia",
+   "country": "Spanyolország",
+   "desc": "Valenciai mobil robotikai cég: ipari vontató- és emelőrobotok, utolsó mérföldes kiszállító robot, valamint strandtakarító robot fejlesztése saját nyílt forráskódú vezérlőszoftverrel.",
+   "lat": 39.47,
+   "lng": -0.38,
+   "name": "Umibots",
+   "roles": [
+    "gyarto"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Valencia",
+     "country": "Spain",
+     "desc": "Valencia mobile-robotics company: industrial towing and lifting robots, last-mile delivery and a beach-cleaning robot, on its own open-source control software."
+    },
+    "es": {
+     "city": "Valencia",
+     "country": "España",
+     "desc": "Empresa valenciana de robótica móvil: robots industriales de arrastre y elevación, reparto de última milla y un robot limpiaplayas, con software de control propio de código abierto."
+    },
+    "de": {
+     "city": "Valencia",
+     "country": "Spanien",
+     "desc": "Valencianisches Unternehmen für mobile Robotik: industrielle Schlepp- und Hubroboter, Lieferroboter für die letzte Meile und ein Strandreinigungsroboter, mit eigener Open-Source-Steuerungssoftware."
+    },
+    "fr": {
+     "city": "Valence",
+     "country": "Espagne",
+     "desc": "Entreprise valencienne de robotique mobile : robots industriels de remorquage et de levage, livraison du dernier kilomètre et robot nettoyeur de plage, sur son propre logiciel open source."
+    },
+    "pt": {
+     "city": "Valência",
+     "country": "Espanha",
+     "desc": "Empresa valenciana de robótica móvel: robôs industriais de reboque e elevação, entrega de última milha e um robô limpa-praias, com software de controle próprio de código aberto."
+    },
+    "zh": {
+     "city": "瓦伦西亚",
+     "country": "西班牙",
+     "desc": "瓦伦西亚的移动机器人公司：工业牵引和举升机器人、最后一公里配送机器人及海滩清洁机器人，使用自研开源控制软件。"
+    }
+   }
+  },
+  {
+   "id": "nutai",
+   "city": "Valencia",
+   "country": "Spanyolország",
+   "desc": "1995-ben alapított valenciai automatizálási cég: kollaboratív robotok, gépi látás és mechatronika; fő ügyfele a Ford almussafesi gyára, de Seat, Nissan és beszállítók is.",
+   "lat": 39.47,
+   "lng": -0.38,
+   "name": "Nutai",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Valencia",
+     "country": "Spain",
+     "desc": "Valencia automation firm founded in 1995: collaborative robots, machine vision and mechatronics; main client Ford's Almussafes plant, plus Seat, Nissan and suppliers."
+    },
+    "es": {
+     "city": "Valencia",
+     "country": "España",
+     "desc": "Empresa valenciana de automatización fundada en 1995: robots colaborativos, visión artificial y mecatrónica; su cliente principal es la planta de Ford en Almussafes, además de Seat, Nissan y proveedores."
+    },
+    "de": {
+     "city": "Valencia",
+     "country": "Spanien",
+     "desc": "1995 gegründetes Automatisierungsunternehmen aus Valencia: kollaborative Roboter, Bildverarbeitung und Mechatronik; Hauptkunde ist das Ford-Werk Almussafes, dazu Seat, Nissan und Zulieferer."
+    },
+    "fr": {
+     "city": "Valence",
+     "country": "Espagne",
+     "desc": "Entreprise valencienne d'automatisation fondée en 1995 : robots collaboratifs, vision industrielle et mécatronique ; client principal l'usine Ford d'Almussafes, ainsi que Seat, Nissan et des équipementiers."
+    },
+    "pt": {
+     "city": "Valência",
+     "country": "Espanha",
+     "desc": "Empresa valenciana de automação fundada em 1995: robôs colaborativos, visão artificial e mecatrônica; cliente principal é a fábrica da Ford em Almussafes, além de Seat, Nissan e fornecedores."
+    },
+    "zh": {
+     "city": "瓦伦西亚",
+     "country": "西班牙",
+     "desc": "1995年成立的瓦伦西亚自动化公司：协作机器人、机器视觉和机电一体化；主要客户是福特阿尔穆萨菲斯工厂，另有西雅特、日产及供应商。"
+    }
+   }
+  },
+  {
+   "id": "ford_almussafes",
+   "city": "Almussafes",
+   "country": "Spanyolország",
+   "desc": "A valenciai autógyár, amely 2023-ban az UPV-vel és beszállítókkal közösen vitt autonóm AGV-ket, négylábú járőrrobotot és prediktív karbantartást; a Geely-vel tervezett közös vállalat a találatok szerint 2026-ban jött.",
+   "lat": 39.29,
+   "lng": -0.41,
+   "name": "Ford Almussafes",
+   "roles": [
+    "ugyfel"
+   ],
+   "size": 2,
+   "tr": {
+    "en": {
+     "city": "Almussafes",
+     "country": "Spain",
+     "desc": "Valencia car plant that in 2023 ran autonomous AGVs, a quadruped patrol robot and predictive maintenance with UPV and suppliers; a joint venture with Geely was reported for 2026."
+    },
+    "es": {
+     "city": "Almussafes",
+     "country": "España",
+     "desc": "Fábrica de automóviles valenciana que en 2023 desplegó AGV autónomos, un robot cuadrúpedo de vigilancia y mantenimiento predictivo con la UPV y proveedores; en 2026 se informó de una empresa conjunta con Geely."
+    },
+    "de": {
+     "city": "Almussafes",
+     "country": "Spanien",
+     "desc": "Autowerk bei Valencia, das 2023 mit der UPV und Zulieferern autonome AGVs, einen vierbeinigen Wachroboter und vorausschauende Wartung betrieb; für 2026 wurde ein Joint Venture mit Geely gemeldet."
+    },
+    "fr": {
+     "city": "Almussafes",
+     "country": "Espagne",
+     "desc": "Usine automobile valencienne qui a déployé en 2023 des AGV autonomes, un robot quadrupède de surveillance et de la maintenance prédictive avec l'UPV et des fournisseurs ; une coentreprise avec Geely a été annoncée pour 2026."
+    },
+    "pt": {
+     "city": "Almussafes",
+     "country": "Espanha",
+     "desc": "Fábrica de automóveis valenciana que em 2023 usou AGVs autônomos, um robô quadrúpede de vigilância e manutenção preditiva com a UPV e fornecedores; uma joint venture com a Geely foi noticiada para 2026."
+    },
+    "zh": {
+     "city": "阿尔穆萨菲斯",
+     "country": "西班牙",
+     "desc": "瓦伦西亚汽车工厂，2023年与UPV及供应商合作运行自主AGV、四足巡检机器人和预测性维护；据报道2026年将与吉利成立合资公司。"
+    }
+   }
+  },
+  {
+   "id": "powerco",
+   "city": "Sagunt",
+   "country": "Spanyolország",
+   "desc": "A Volkswagen-csoport akkumulátor-gigagyára Sagunt mellett, építés alatt; a nagy volumenű gyártásautomatizálás miatt a térség egyik várható robotikai vevője.",
+   "lat": 39.68,
+   "lng": -0.28,
+   "name": "PowerCo Sagunt",
+   "roles": [
+    "ugyfel"
+   ],
+   "size": 2,
+   "tr": {
+    "en": {
+     "city": "Sagunt",
+     "country": "Spain",
+     "desc": "Volkswagen Group battery gigafactory under construction near Sagunt; a likely robotics and automation buyer in the region."
+    },
+    "es": {
+     "city": "Sagunto",
+     "country": "España",
+     "desc": "Gigafactoría de baterías del Grupo Volkswagen en construcción en Sagunto; previsible cliente de robótica y automatización en la región."
+    },
+    "de": {
+     "city": "Sagunt",
+     "country": "Spanien",
+     "desc": "Im Bau befindliche Batterie-Gigafabrik des Volkswagen-Konzerns bei Sagunt; ein absehbarer Abnehmer von Robotik und Automatisierung in der Region."
+    },
+    "fr": {
+     "city": "Sagonte",
+     "country": "Espagne",
+     "desc": "Gigafactory de batteries du groupe Volkswagen en construction près de Sagonte ; futur acheteur probable de robotique et d'automatisation dans la région."
+    },
+    "pt": {
+     "city": "Sagunto",
+     "country": "Espanha",
+     "desc": "Gigafábrica de baterias do Grupo Volkswagen em construção perto de Sagunto; provável comprador de robótica e automação na região."
+    },
+    "zh": {
+     "city": "萨贡托",
+     "country": "西班牙",
+     "desc": "大众集团在萨贡托附近在建的电池超级工厂；该地区机器人和自动化的潜在买家。"
+    }
+   }
+  },
+  {
+   "id": "upv",
+   "city": "Valencia",
+   "country": "Spanyolország",
+   "desc": "Valencia műszaki egyeteme: ipari informatikai és robotikai grádus, mesterséges intelligencia grádus, az ai2, ITI és CIGIP kutatócsoportok; hangzhoui (Kína) campusán angol nyelvű robotikai képzés.",
+   "lat": 39.48,
+   "lng": -0.34,
+   "name": "Universitat Politècnica de València (UPV)",
+   "roles": [
+    "intezmeny",
+    "oktatas"
+   ],
+   "size": 2,
+   "tr": {
+    "en": {
+     "city": "Valencia",
+     "country": "Spain",
+     "desc": "Valencia's technical university: industrial computing and robotics degree, an AI degree, the ai2, ITI and CIGIP research groups, and English-language robotics programmes at its Hangzhou campus."
+    },
+    "es": {
+     "city": "Valencia",
+     "country": "España",
+     "desc": "Universidad técnica de Valencia: grado en Informática Industrial y Robótica, grado en Inteligencia Artificial, los grupos de investigación ai2, ITI y CIGIP, y programas de robótica en inglés en su campus de Hangzhou."
+    },
+    "de": {
+     "city": "Valencia",
+     "country": "Spanien",
+     "desc": "Technische Universität Valencia: Studiengang Industrieinformatik und Robotik, KI-Studiengang, die Forschungsgruppen ai2, ITI und CIGIP sowie englischsprachige Robotikprogramme am Campus Hangzhou."
+    },
+    "fr": {
+     "city": "Valence",
+     "country": "Espagne",
+     "desc": "Université technique de Valence : licence en informatique industrielle et robotique, licence en intelligence artificielle, groupes de recherche ai2, ITI et CIGIP, et programmes de robotique en anglais sur son campus de Hangzhou."
+    },
+    "pt": {
+     "city": "Valência",
+     "country": "Espanha",
+     "desc": "Universidade técnica de Valência: graduação em Informática Industrial e Robótica, graduação em Inteligência Artificial, os grupos de pesquisa ai2, ITI e CIGIP, e programas de robótica em inglês no campus de Hangzhou."
+    },
+    "zh": {
+     "city": "瓦伦西亚",
+     "country": "西班牙",
+     "desc": "瓦伦西亚理工大学：工业信息学与机器人学、人工智能本科，ai2、ITI和CIGIP研究组，杭州校区开设英语机器人课程。"
+    }
+   },
+   "web": "https://www.upv.es"
+  },
+  {
+   "id": "uji_irs",
+   "city": "Castellón de la Plana",
+   "country": "Spanyolország",
+   "desc": "A Jaume I Egyetem (Castellón) robotikai laborja: mobil manipulátorok, távirányított robotok, megfogás és gépi látás, valamint ipari és víz alatti alkalmazások.",
+   "lat": 39.99,
+   "lng": -0.07,
+   "name": "UJI Interactive and Robotic Systems Lab",
+   "roles": [
+    "intezmeny",
+    "oktatas"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Castellón",
+     "country": "Spain",
+     "desc": "Robotics lab at Universitat Jaume I (Castellón): mobile manipulators, teleoperated robots, grasping and computer vision, with industrial and underwater applications."
+    },
+    "es": {
+     "city": "Castellón de la Plana",
+     "country": "España",
+     "desc": "Laboratorio de robótica de la Universitat Jaume I (Castellón): manipuladores móviles, robots teleoperados, agarre y visión por computador, con aplicaciones industriales y submarinas."
+    },
+    "de": {
+     "city": "Castellón",
+     "country": "Spanien",
+     "desc": "Robotiklabor der Universitat Jaume I (Castellón): mobile Manipulatoren, ferngesteuerte Roboter, Greifen und Computer Vision, mit industriellen und Unterwasseranwendungen."
+    },
+    "fr": {
+     "city": "Castellón",
+     "country": "Espagne",
+     "desc": "Laboratoire de robotique de l'Universitat Jaume I (Castellón) : manipulateurs mobiles, robots téléopérés, préhension et vision par ordinateur, avec des applications industrielles et sous-marines."
+    },
+    "pt": {
+     "city": "Castelló",
+     "country": "Espanha",
+     "desc": "Laboratório de robótica da Universitat Jaume I (Castellón): manipuladores móveis, robôs teleoperados, preensão e visão computacional, com aplicações industriais e submarinas."
+    },
+    "zh": {
+     "city": "卡斯特利翁",
+     "country": "西班牙",
+     "desc": "海梅一世大学（卡斯特利翁）机器人实验室：移动操作机、遥操作机器人、抓取和计算机视觉，应用于工业和水下领域。"
+    }
+   },
+   "web": "https://blogs.uji.es/irs/"
+  },
+  {
+   "id": "ua_iuii",
+   "city": "Alicante",
+   "country": "Spanyolország",
+   "desc": "Az Alicantei Egyetem informatikai kutatóintézete (San Vicente del Raspeig): manipuláció, mobil robotok, teleoperáció, ipari és háztartási automatizálás.",
+   "lat": 38.4,
+   "lng": -0.52,
+   "name": "University of Alicante IUII (Robotics)",
+   "roles": [
+    "intezmeny",
+    "oktatas"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Alicante",
+     "country": "Spain",
+     "desc": "University of Alicante's computing research institute (San Vicente del Raspeig): manipulation, mobile robots, teleoperation, industrial and home automation."
+    },
+    "es": {
+     "city": "Alicante",
+     "country": "España",
+     "desc": "Instituto universitario de investigación informática de la Universidad de Alicante (San Vicente del Raspeig): manipulación, robots móviles, teleoperación, automatización industrial y doméstica."
+    },
+    "de": {
+     "city": "Alicante",
+     "country": "Spanien",
+     "desc": "Informatik-Forschungsinstitut der Universität Alicante (San Vicente del Raspeig): Manipulation, mobile Roboter, Teleoperation, Industrie- und Hausautomatisierung."
+    },
+    "fr": {
+     "city": "Alicante",
+     "country": "Espagne",
+     "desc": "Institut de recherche en informatique de l'Université d'Alicante (San Vicente del Raspeig) : manipulation, robots mobiles, téléopération, automatisation industrielle et domestique."
+    },
+    "pt": {
+     "city": "Alicante",
+     "country": "Espanha",
+     "desc": "Instituto de pesquisa em informática da Universidade de Alicante (San Vicente del Raspeig): manipulação, robôs móveis, teleoperação, automação industrial e doméstica."
+    },
+    "zh": {
+     "city": "阿利坎特",
+     "country": "西班牙",
+     "desc": "阿利坎特大学计算机研究所（圣维森特·德尔·拉斯佩格）：操作、移动机器人、遥操作、工业和家庭自动化。"
+    }
+   },
+   "web": "https://web.ua.es/en/iuii/robotics/robotics-and-industrial-computer-science.html"
+  },
+  {
+   "id": "redit",
+   "city": "Paterna",
+   "country": "Spanyolország",
+   "desc": "A valenciai technológiai központok hálózata (11 intézet, köztük AIDIMME, ITI, ITENE, AIMPLAS), a Paterna Technológiai Parkban; közös innovációs projektek cégekkel.",
+   "lat": 39.5,
+   "lng": -0.44,
+   "name": "REDIT",
+   "roles": [
+    "intezmeny"
+   ],
+   "size": 2,
+   "tr": {
+    "en": {
+     "city": "Paterna",
+     "country": "Spain",
+     "desc": "Network of 11 Valencia technology centres (incl. AIDIMME, ITI, ITENE, AIMPLAS) at Paterna Technology Park; runs joint innovation projects with companies."
+    },
+    "es": {
+     "city": "Paterna",
+     "country": "España",
+     "desc": "Red de 11 centros tecnológicos valencianos (entre ellos AIDIMME, ITI, ITENE y AIMPLAS) en el Parque Tecnológico de Paterna; desarrolla proyectos de innovación con empresas."
+    },
+    "de": {
+     "city": "Paterna",
+     "country": "Spanien",
+     "desc": "Netzwerk von 11 valencianischen Technologiezentren (u. a. AIDIMME, ITI, ITENE, AIMPLAS) im Technologiepark Paterna; gemeinsame Innovationsprojekte mit Unternehmen."
+    },
+    "fr": {
+     "city": "Paterna",
+     "country": "Espagne",
+     "desc": "Réseau de 11 centres technologiques valenciens (dont AIDIMME, ITI, ITENE, AIMPLAS) au parc technologique de Paterna ; projets d'innovation avec les entreprises."
+    },
+    "pt": {
+     "city": "Paterna",
+     "country": "Espanha",
+     "desc": "Rede de 11 centros tecnológicos valencianos (incluindo AIDIMME, ITI, ITENE, AIMPLAS) no Parque Tecnológico de Paterna; projetos de inovação com empresas."
+    },
+    "zh": {
+     "city": "帕特尔纳",
+     "country": "西班牙",
+     "desc": "瓦伦西亚11家技术中心网络（含AIDIMME、ITI、ITENE、AIMPLAS），位于帕特尔纳科技园，与企业开展联合创新项目。"
+    }
+   },
+   "web": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/redit-network-technological-centres-valencia-region"
+  },
+  {
+   "id": "aidimme",
+   "city": "Valencia",
+   "country": "Spanyolország",
+   "desc": "Fém-, bútor- és faipari technológiai intézet; hangvezérelt és demonstrációból programozható robotkarokon (Naturbot, Robotrack) dolgozik, célja a robotika elérhetővé tétele kkv-knak.",
+   "lat": 39.47,
+   "lng": -0.38,
+   "name": "AIDIMME",
+   "roles": [
+    "intezmeny"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Valencia",
+     "country": "Spain",
+     "desc": "Technology institute for metal, furniture and wood; works on voice-controlled and demonstration-programmed robot arms (Naturbot, Robotrack) to make robotics accessible to SMEs."
+    },
+    "es": {
+     "city": "Valencia",
+     "country": "España",
+     "desc": "Instituto tecnológico del metal, mueble y madera; trabaja en brazos robóticos controlados por voz y programados por demostración (Naturbot, Robotrack) para acercar la robótica a las pymes."
+    },
+    "de": {
+     "city": "Valencia",
+     "country": "Spanien",
+     "desc": "Technologieinstitut für Metall, Möbel und Holz; arbeitet an sprachgesteuerten und per Demonstration programmierten Roboterarmen (Naturbot, Robotrack), um KMU den Zugang zur Robotik zu erleichtern."
+    },
+    "fr": {
+     "city": "Valence",
+     "country": "Espagne",
+     "desc": "Institut technologique du métal, du meuble et du bois ; travaille sur des bras robotisés commandés par la voix et programmés par démonstration (Naturbot, Robotrack) pour rendre la robotique accessible aux PME."
+    },
+    "pt": {
+     "city": "Valência",
+     "country": "Espanha",
+     "desc": "Instituto tecnológico do metal, móveis e madeira; trabalha em braços robóticos controlados por voz e programados por demonstração (Naturbot, Robotrack) para tornar a robótica acessível às PMEs."
+    },
+    "zh": {
+     "city": "瓦伦西亚",
+     "country": "西班牙",
+     "desc": "金属、家具和木材技术研究所；研发语音控制和示教编程机械臂（Naturbot、Robotrack），让中小企业用得起机器人。"
+    }
+   }
+  },
+  {
+   "id": "iti",
+   "city": "Valencia",
+   "country": "Spanyolország",
+   "desc": "Valenciai informatikai technológiai intézet (REDIT-tag); az UPV ai2 és CIGIP csoportjaival közösen fejlesztették az AI-PRISM demonstrációból programozható robotot.",
+   "lat": 39.48,
+   "lng": -0.34,
+   "name": "ITI (Instituto Tecnológico de Informática)",
+   "roles": [
+    "intezmeny"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Valencia",
+     "country": "Spain",
+     "desc": "Valencia informatics technology institute (REDIT member); co-developed the AI-PRISM programming-by-demonstration robot with UPV's ai2 and CIGIP groups."
+    },
+    "es": {
+     "city": "Valencia",
+     "country": "España",
+     "desc": "Instituto tecnológico de informática de Valencia (miembro de REDIT); desarrolló junto a los grupos ai2 y CIGIP de la UPV el robot AI-PRISM programable por demostración."
+    },
+    "de": {
+     "city": "Valencia",
+     "country": "Spanien",
+     "desc": "Informatik-Technologieinstitut in Valencia (REDIT-Mitglied); entwickelte mit den UPV-Gruppen ai2 und CIGIP den per Demonstration programmierbaren Roboter AI-PRISM."
+    },
+    "fr": {
+     "city": "Valence",
+     "country": "Espagne",
+     "desc": "Institut technologique d'informatique de Valence (membre de REDIT) ; a codéveloppé le robot AI-PRISM programmable par démonstration avec les groupes ai2 et CIGIP de l'UPV."
+    },
+    "pt": {
+     "city": "Valência",
+     "country": "Espanha",
+     "desc": "Instituto tecnológico de informática de Valência (membro da REDIT); desenvolveu com os grupos ai2 e CIGIP da UPV o robô AI-PRISM programável por demonstração."
+    },
+    "zh": {
+     "city": "瓦伦西亚",
+     "country": "西班牙",
+     "desc": "瓦伦西亚信息技术研究所（REDIT成员）；与UPV的ai2和CIGIP团队共同开发示教编程机器人AI-PRISM。"
+    }
+   }
   }
  ],
  "links": [

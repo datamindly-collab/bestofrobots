@@ -27709,7 +27709,14 @@
      "specs": "通常2–6个相机、一台深度相机，部分型号配360°激光雷达；会说话的机器人还有麦克风阵列和扬声器。",
      "fails": "镜头脏污或划伤、相机标定漂移、接头松动——机器人会看不清、动作迟疑。"
     }
-   }
+   },
+   "kw": [
+    "camera",
+    "vision",
+    "lidar",
+    "head",
+    "face"
+   ]
   },
   {
    "id": "torzs",
@@ -27771,7 +27778,12 @@
      "specs": "电池从几百瓦时到约2千瓦时；当今机型单次充电通常工作2–4小时，部分可快换电池。计算机例如NVIDIA Jetson模块。",
      "fails": "电池老化（续航变短）、过热、风扇和接头故障，是最常见的维修工作之一。"
     }
-   }
+   },
+   "kw": [
+    "battery",
+    "torso",
+    "power"
+   ]
   },
   {
    "id": "kar",
@@ -27836,7 +27848,13 @@
      "specs": "每条手臂通常6–7个自由度；采用精密谐波或行星减速器；手臂负载视型号从几公斤到约20公斤。",
      "fails": "执行器磨损和发热、编码器故障、穿过关节的线缆疲劳。执行器是更换最频繁的部件之一。"
     }
-   }
+   },
+   "kw": [
+    "arm",
+    "actuator",
+    "manipulation",
+    "joint"
+   ]
   },
   {
    "id": "kez",
@@ -27894,7 +27912,14 @@
      "specs": "从简单的两指夹爪到超过20个自由度的五指灵巧手；高端手的指尖有触觉传感器，手腕装有六维力/力矩传感器。",
      "fails": "手指机构和腱绳磨损、触觉皮肤损坏。手是最脆弱、往往也是最贵的备件。"
     }
-   }
+   },
+   "kw": [
+    "hand",
+    "dexterous",
+    "gripper",
+    "tactile",
+    "finger"
+   ]
   },
   {
    "id": "lab",
@@ -27957,7 +27982,14 @@
      "specs": "每条腿通常6个自由度；膝关节峰值扭矩视型号约100–360牛·米。许多工业型号用轮式底盘代替双腿。",
      "fails": "摔倒造成的损伤、膝踝执行器发热和磨损、脚底传感器故障；轮式底盘则是车轮和悬挂。"
     }
-   }
+   },
+   "kw": [
+    "leg",
+    "walking",
+    "locomotion",
+    "balance",
+    "knee"
+   ]
   },
   {
    "id": "agy",
@@ -28024,7 +28056,15 @@
      "specs": "快速的平衡与运动控制每秒运行数百次；大型AI模型决策频率较低，通常每秒10–50次。",
      "fails": "软件更新后的故障、传感器标定漂移导致的错误决策、在新环境中表现不佳——因此需要现场训练和数据采集。"
     }
-   }
+   },
+   "kw": [
+    "vla",
+    "foundation model",
+    "jetson",
+    "brain",
+    "ai model",
+    "world model"
+   ]
   },
   {
    "id": "biztonsag",
@@ -28083,7 +28123,13 @@
      "specs": "实体和无线急停；个人护理机器人适用ISO 13482，有腿的动态稳定工业机器人适用正在制定的ISO 25785-1。",
      "fails": "定期测试安全回路、保持传感器清洁、安装软件安全更新，是维修服务的必备内容。"
     }
-   }
+   },
+   "kw": [
+    "safety",
+    "iso",
+    "standard",
+    "certification"
+   ]
   }
  ],
  "suppliers": [
@@ -31683,6 +31729,329 @@
     }
    },
    "deg": "BSc"
+  }
+ ],
+ "joints": [
+  {
+   "id": "motor",
+   "order": 1,
+   "suppliers": [
+    "Maxon",
+    "FAULHABER",
+    "TQ-RoboDrive",
+    "Kollmorgen",
+    "ThinGap",
+    "T-Motor"
+   ],
+   "kw": [
+    "frameless motor",
+    "torque motor",
+    "bldc",
+    "motor",
+    "actuator",
+    "rare earth",
+    "magnet"
+   ],
+   "title": "Motor",
+   "what": "Keret nélküli, lapos BLDC nyomatékmotor adja az ízület erejét. A nyomatéksűrűség elsősorban az átmérővel nő, ezért a motor mérete szabja meg az egész ízület alakját.",
+   "cost": "réz, ritkaföldfém-mágnesek (nagyrészt Kínából) és a tekercselés automatizáltsága. Vigyázat: a hirdetett csúcsnyomaték néhány másodpercig tartható, a tartós (folyamatos) nyomaték a mérvadó.",
+   "tr": {
+    "en": {
+     "title": "Motor",
+     "what": "A flat, frameless BLDC torque motor gives the joint its strength. Torque density grows mainly with diameter, so the motor's size sets the shape of the whole joint.",
+     "cost": "copper, rare-earth magnets (largely from China) and how automated the winding is. Watch out: the advertised peak torque lasts seconds – continuous torque is what counts."
+    },
+    "es": {
+     "title": "Motor",
+     "what": "Un motor de par BLDC plano y sin carcasa da la fuerza a la articulación. La densidad de par crece sobre todo con el diámetro, así que el motor define la forma de toda la articulación.",
+     "cost": "cobre, imanes de tierras raras (en gran parte de China) y qué tan automatizado está el bobinado. Ojo: el par pico anunciado dura segundos; el par continuo es el que cuenta."
+    },
+    "de": {
+     "title": "Motor",
+     "what": "Ein flacher, rahmenloser BLDC-Drehmomentmotor liefert die Kraft. Die Drehmomentdichte wächst vor allem mit dem Durchmesser – der Motor bestimmt so die Form des ganzen Gelenks.",
+     "cost": "Kupfer, Seltenerdmagnete (größtenteils aus China) und Automatisierung der Wicklung. Achtung: Das beworbene Spitzenmoment hält nur Sekunden – entscheidend ist das Dauermoment."
+    },
+    "fr": {
+     "title": "Moteur",
+     "what": "Un moteur couple BLDC plat et sans boîtier donne sa force à l’articulation. La densité de couple croît surtout avec le diamètre : le moteur fixe la forme de toute l’articulation.",
+     "cost": "cuivre, aimants terres rares (surtout de Chine) et automatisation du bobinage. Attention : le couple crête annoncé ne dure que quelques secondes – c’est le couple continu qui compte."
+    },
+    "pt": {
+     "title": "Motor",
+     "what": "Um motor de torque BLDC plano e sem carcaça dá a força à articulação. A densidade de torque cresce sobretudo com o diâmetro, então o motor define a forma de toda a articulação.",
+     "cost": "cobre, ímãs de terras raras (em grande parte da China) e automação do enrolamento. Atenção: o torque de pico anunciado dura segundos; o que importa é o torque contínuo."
+    },
+    "zh": {
+     "title": "电机",
+     "what": "扁平无框BLDC力矩电机为关节提供力量。扭矩密度主要随直径增大而提高，因此电机尺寸决定了整个关节的形状。",
+     "cost": "铜、稀土磁体（大多来自中国）以及绕线自动化程度。注意：宣传的峰值扭矩只能维持数秒，持续扭矩才是关键。"
+    }
+   }
+  },
+  {
+   "id": "transmission",
+   "order": 2,
+   "suppliers": [
+    "Harmonic Drive",
+    "Leaderdrive",
+    "Schaeffler"
+   ],
+   "kw": [
+    "harmonic drive",
+    "strain wave",
+    "strain-wave",
+    "planetary",
+    "cycloidal",
+    "reducer",
+    "gearbox",
+    "quasi-direct",
+    "transmission"
+   ],
+   "title": "Hajtómű",
+   "what": "Négy megoldás él egymás mellett: hullámhajtómű (harmonic), bolygókerekes, cikloidális és kvázi-direkt hajtás. Nincs győztes – testtájanként más a jó: a csukló a pontos hullámhajtóművet, a láb az ütéstűrő, visszahajtható megoldást kedveli.",
+   "cost": "precíziós fogazás és hőkezelés. A kínai gyártók belépése óta a hullám- és bolygóhajtóművek ára gyorsan esik.",
+   "tr": {
+    "en": {
+     "title": "Transmission",
+     "what": "Four solutions coexist: strain-wave (harmonic), planetary, cycloidal and quasi-direct drive. There is no winner – the right choice depends on the body part: wrists favour precise strain-wave gears, legs favour shock-tolerant, back-drivable designs.",
+     "cost": "precision gear cutting and heat treatment. Since Chinese makers entered, strain-wave and planetary gear prices have been falling fast."
+    },
+    "es": {
+     "title": "Transmisión",
+     "what": "Conviven cuatro soluciones: onda de deformación (harmonic), planetaria, cicloidal y accionamiento cuasi directo. No hay ganador: depende de la parte del cuerpo; las muñecas prefieren la precisión, las piernas la resistencia a impactos.",
+     "cost": "tallado de precisión y tratamiento térmico. Desde que entraron los fabricantes chinos, los precios bajan rápido."
+    },
+    "de": {
+     "title": "Getriebe",
+     "what": "Vier Lösungen koexistieren: Wellgetriebe (Harmonic), Planeten-, Zykloid- und Quasi-Direktantrieb. Es gibt keinen Sieger – je nach Körperteil: Handgelenke mögen Präzision, Beine Stoßfestigkeit und Rücktreibbarkeit.",
+     "cost": "Präzisionsverzahnung und Wärmebehandlung. Seit chinesische Hersteller mitmischen, fallen die Preise schnell."
+    },
+    "fr": {
+     "title": "Transmission",
+     "what": "Quatre solutions coexistent : réducteur harmonique, planétaire, cycloïdal et entraînement quasi direct. Pas de gagnant : tout dépend de la partie du corps – précision au poignet, résistance aux chocs aux jambes.",
+     "cost": "taillage de précision et traitement thermique. Depuis l’arrivée des fabricants chinois, les prix baissent vite."
+    },
+    "pt": {
+     "title": "Transmissão",
+     "what": "Quatro soluções convivem: harmônico, planetário, cicloidal e acionamento quase direto. Não há vencedor: depende da parte do corpo – punhos preferem precisão, pernas preferem resistência a impactos.",
+     "cost": "usinagem de precisão e tratamento térmico. Desde a entrada dos fabricantes chineses, os preços caem rápido."
+    },
+    "zh": {
+     "title": "传动/减速器",
+     "what": "四种方案并存：谐波、行星、摆线和准直驱。没有赢家——按身体部位选择：手腕偏好高精度谐波，腿部偏好抗冲击、可反向驱动的方案。",
+     "cost": "精密齿形加工与热处理。中国厂商进入后，谐波与行星减速器价格快速下降。"
+    }
+   }
+  },
+  {
+   "id": "screw",
+   "order": 3,
+   "suppliers": [
+    "Ewellix",
+    "Sanhua",
+    "Tuopu",
+    "Schaeffler"
+   ],
+   "kw": [
+    "roller screw",
+    "planetary roller screw",
+    "linear actuator",
+    "ball screw",
+    "screw"
+   ],
+   "title": "Lineáris orsó",
+   "what": "A térd, a boka és a nagy terhelésű lábízületek gyakran forgó helyett lineáris aktuátort kapnak. Itt a bolygógörgős orsó a domináns: kis helyen nagy erőt bír.",
+   "cost": "a menetköszörülés pontossága a szűk keresztmetszet – kevés beszállító tudja minősítetten gyártani, ezért drága és lassan bővül.",
+   "tr": {
+    "en": {
+     "title": "Linear screw",
+     "what": "Knees, ankles and other heavily loaded leg joints often use a linear instead of a rotary actuator. Here the planetary roller screw dominates: it carries high force in a small space.",
+     "cost": "thread-grinding precision is the bottleneck – few suppliers can make it to qualified standard, so it is expensive and scales slowly."
+    },
+    "es": {
+     "title": "Husillo lineal",
+     "what": "Rodillas, tobillos y otras articulaciones de pierna muy cargadas suelen usar actuadores lineales. Domina el husillo de rodillos planetarios: mucha fuerza en poco espacio.",
+     "cost": "la precisión del rectificado de rosca es el cuello de botella; pocos proveedores califican, por eso es caro y escala lento."
+    },
+    "de": {
+     "title": "Gewindetrieb",
+     "what": "Knie, Knöchel und stark belastete Beingelenke nutzen oft Linear- statt Drehaktuatoren. Hier dominiert der Planetenrollengewindetrieb: viel Kraft auf wenig Raum.",
+     "cost": "Die Präzision beim Gewindeschleifen ist der Engpass – nur wenige Zulieferer sind qualifiziert, daher teuer und langsam skalierbar."
+    },
+    "fr": {
+     "title": "Vis linéaire",
+     "what": "Genoux, chevilles et articulations très chargées utilisent souvent un actionneur linéaire. La vis à rouleaux satellites domine : beaucoup de force dans peu d’espace.",
+     "cost": "la précision de rectification des filets est le goulot – peu de fournisseurs qualifiés, donc cher et lent à monter en volume."
+    },
+    "pt": {
+     "title": "Fuso linear",
+     "what": "Joelhos, tornozelos e outras articulações muito carregadas costumam usar atuadores lineares. Domina o fuso de roletes planetários: muita força em pouco espaço.",
+     "cost": "a precisão da retífica de rosca é o gargalo – poucos fornecedores qualificados, por isso é caro e escala devagar."
+    },
+    "zh": {
+     "title": "线性丝杠",
+     "what": "膝、踝等高负载腿部关节常用直线执行器。行星滚柱丝杠占主导：体积小、承载大。",
+     "cost": "螺纹磨削精度是瓶颈——合格供应商很少，因此价格高、扩产慢。"
+    }
+   }
+  },
+  {
+   "id": "bearings",
+   "order": 4,
+   "suppliers": [
+    "SKF",
+    "Schaeffler",
+    "Ewellix"
+   ],
+   "kw": [
+    "bearing",
+    "crossed roller",
+    "thin section"
+   ],
+   "title": "Csapágyak",
+   "what": "Minden ízületben ugyanannyi csapágy kell (kimeneti keresztgörgős csapágy plusz a motor és a hajtómű csapágyai), ezért a csapágyigény egyenesen arányos az ízületek és a legyártott robotok számával.",
+   "cost": "ha a nagy csapágygyártók humanoid rendelései nőnek, a tömeggyártás közeledik.",
+   "tr": {
+    "en": {
+     "title": "Bearings",
+     "what": "Every joint needs the same set of bearings (a crossed-roller output bearing plus motor and gearbox bearings), so bearing demand scales directly with joints and robots built.",
+     "cost": "That makes it a good leading indicator: when big bearing makers report growing humanoid orders, volume production is getting closer."
+    },
+    "es": {
+     "title": "Rodamientos",
+     "what": "Cada articulación necesita el mismo juego de rodamientos (uno de rodillos cruzados a la salida, más los del motor y reductor), así que la demanda crece en proporción directa a articulaciones y robots.",
+     "cost": "Por eso es un buen indicador adelantado: si crecen los pedidos humanoides de los grandes fabricantes de rodamientos, se acerca la producción en serie."
+    },
+    "de": {
+     "title": "Lager",
+     "what": "Jedes Gelenk braucht denselben Lagersatz (Kreuzrollenlager am Abtrieb plus Motor- und Getriebelager) – der Bedarf wächst direkt mit Gelenken und gebauten Robotern.",
+     "cost": "Darum ein guter Frühindikator: Wachsen die Humanoiden-Aufträge großer Lagerhersteller, rückt die Serienfertigung näher."
+    },
+    "fr": {
+     "title": "Roulements",
+     "what": "Chaque articulation demande le même jeu de roulements (roulement à rouleaux croisés en sortie, plus moteur et réducteur) : la demande suit directement le nombre d’articulations et de robots.",
+     "cost": "C’est donc un bon indicateur avancé : quand les commandes humanoïdes des grands fabricants augmentent, la production en série approche."
+    },
+    "pt": {
+     "title": "Rolamentos",
+     "what": "Cada articulação precisa do mesmo conjunto de rolamentos (rolos cruzados na saída, mais motor e redutor), então a demanda cresce na proporção direta de articulações e robôs.",
+     "cost": "Por isso é um bom indicador antecedente: quando crescem os pedidos humanoides dos grandes fabricantes, a produção em massa está mais perto."
+    },
+    "zh": {
+     "title": "轴承",
+     "what": "每个关节需要同样一组轴承（输出端交叉滚子轴承以及电机和减速器轴承），因此轴承需求与关节数和机器人产量直接成正比。",
+     "cost": "因此它是很好的先行指标：大型轴承厂商的人形机器人订单增长，意味着量产临近。"
+    }
+   }
+  },
+  {
+   "id": "sensing",
+   "order": 5,
+   "suppliers": [
+    "HEIDENHAIN",
+    "RLS",
+    "Balluff",
+    "Bota Systems",
+    "ATI"
+   ],
+   "kw": [
+    "encoder",
+    "torque sensor",
+    "force-torque",
+    "force torque",
+    "tactile",
+    "sensor"
+   ],
+   "title": "Enkóderek és nyomatékérzékelés",
+   "what": "Az enkóder méri a szöghelyzetet a motoron és a kimeneten. Az erőt kétféleképp lehet mérni: külön nyomatékszenzorral ízületenként, vagy a motoráramból becsülve – ez utóbbi csak kis áttételű, visszahajtható hajtóműnél működik jól.",
+   "cost": "a külön nyomatékszenzor ízületenként jelentős tétel, a becslés szinte ingyen van. A hajtómű választása tehát a szenzorköltséget is eldönti.",
+   "tr": {
+    "en": {
+     "title": "Encoders & torque sensing",
+     "what": "Encoders measure angle on the motor and the output. Force can be sensed two ways: a dedicated torque sensor per joint, or estimated from motor current – which only works well with low-ratio, back-drivable gearing.",
+     "cost": "a dedicated torque sensor is a significant item per joint, estimation comes almost free. So the gearbox choice also decides the sensing cost."
+    },
+    "es": {
+     "title": "Encoders y sensado de par",
+     "what": "Los encoders miden el ángulo en motor y salida. La fuerza se mide de dos formas: con un sensor de par por articulación, o estimada desde la corriente del motor, que solo funciona bien con reductores de baja relación y reversibles.",
+     "cost": "un sensor de par dedicado pesa por articulación; la estimación sale casi gratis. Así que el reductor también decide el costo del sensado."
+    },
+    "de": {
+     "title": "Encoder & Drehmomentsensorik",
+     "what": "Encoder messen den Winkel an Motor und Abtrieb. Kraft lässt sich zweifach erfassen: mit eigenem Drehmomentsensor je Gelenk oder geschätzt aus dem Motorstrom – das klappt nur bei kleiner, rücktreibbarer Übersetzung gut.",
+     "cost": "Ein eigener Drehmomentsensor ist je Gelenk ein spürbarer Posten, die Schätzung fast gratis. Die Getriebewahl entscheidet also auch die Sensorkosten."
+    },
+    "fr": {
+     "title": "Codeurs et mesure de couple",
+     "what": "Les codeurs mesurent l’angle au moteur et en sortie. La force se mesure de deux façons : capteur de couple dédié par articulation, ou estimation par le courant moteur – efficace seulement avec un réducteur à faible rapport, réversible.",
+     "cost": "un capteur dédié pèse lourd par articulation, l’estimation est presque gratuite. Le choix du réducteur décide donc aussi du coût de mesure."
+    },
+    "pt": {
+     "title": "Encoders e sensoriamento de torque",
+     "what": "Encoders medem o ângulo no motor e na saída. A força pode ser medida de dois jeitos: sensor de torque por articulação, ou estimada pela corrente do motor – que só funciona bem com redução baixa e reversível.",
+     "cost": "um sensor dedicado pesa por articulação; a estimativa sai quase de graça. A escolha do redutor decide também o custo do sensoriamento."
+    },
+    "zh": {
+     "title": "编码器与力矩传感",
+     "what": "编码器测量电机端和输出端角度。力的感知有两种方式：每个关节配专用力矩传感器，或由电机电流估算——后者只适合低减速比、可反向驱动的传动。",
+     "cost": "专用力矩传感器在每个关节上都是一笔可观开支，电流估算几乎免费。因此减速器的选择也决定了传感成本。"
+    }
+   }
+  },
+  {
+   "id": "electronics",
+   "order": 6,
+   "suppliers": [
+    "Texas Instruments",
+    "Analog Devices",
+    "Infineon",
+    "STMicroelectronics"
+   ],
+   "kw": [
+    "motor driver",
+    "servo drive",
+    "gan",
+    "sic",
+    "ethercat",
+    "inverter",
+    "power electronics",
+    "driver"
+   ],
+   "title": "Motorvezérlő elektronika",
+   "what": "Az ízületben vagy mellette ülő szervóvezérlő táplálja a tekercset és szabályozza a motort (FOC), a robot központi gépével pedig EtherCAT-on vagy CAN-en beszél.",
+   "cost": "Itt zajlik most a verseny: GaN és SiC teljesítményfokozatokkal kisebb, hűvösebb és hatékonyabb lesz a vezérlő, ami a motor teljesítményét is többre engedi.",
+   "tr": {
+    "en": {
+     "title": "Drive electronics",
+     "what": "A servo drive in or next to the joint powers the winding and controls the motor (FOC), and talks to the robot's main computer over EtherCAT or CAN.",
+     "cost": "This is where the contest is now: GaN and SiC power stages make the drive smaller, cooler and more efficient, which lets the motor deliver more."
+    },
+    "es": {
+     "title": "Electrónica de control",
+     "what": "Un servo-driver dentro o junto a la articulación alimenta el bobinado, controla el motor (FOC) y se comunica con la computadora central por EtherCAT o CAN.",
+     "cost": "Aquí está hoy la competencia: etapas de potencia GaN y SiC hacen el driver más pequeño, frío y eficiente, y el motor rinde más."
+    },
+    "de": {
+     "title": "Antriebselektronik",
+     "what": "Ein Servoregler im oder am Gelenk speist die Wicklung, regelt den Motor (FOC) und spricht über EtherCAT oder CAN mit dem Hauptrechner.",
+     "cost": "Hier läuft jetzt der Wettbewerb: GaN- und SiC-Leistungsstufen machen den Regler kleiner, kühler und effizienter – der Motor kann mehr leisten."
+    },
+    "fr": {
+     "title": "Électronique de commande",
+     "what": "Un variateur dans ou près de l’articulation alimente le bobinage, pilote le moteur (FOC) et dialogue avec l’ordinateur central via EtherCAT ou CAN.",
+     "cost": "C’est là que se joue la course : les étages de puissance GaN et SiC rendent le variateur plus petit, plus froid et plus efficace."
+    },
+    "pt": {
+     "title": "Eletrônica de acionamento",
+     "what": "Um servo drive dentro ou ao lado da articulação alimenta o enrolamento, controla o motor (FOC) e conversa com o computador central via EtherCAT ou CAN.",
+     "cost": "É aqui que está a disputa: estágios de potência GaN e SiC deixam o driver menor, mais frio e eficiente, e o motor rende mais."
+    },
+    "zh": {
+     "title": "驱动电子",
+     "what": "关节内或旁边的伺服驱动器为绕组供电、控制电机（FOC），并通过EtherCAT或CAN与机器人主控通信。",
+     "cost": "如今竞争的焦点在这里：GaN和SiC功率级让驱动器更小、更凉、更高效，从而释放电机更多性能。"
+    }
+   }
   }
  ]
 }

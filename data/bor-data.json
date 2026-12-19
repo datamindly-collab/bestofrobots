@@ -4347,7 +4347,7 @@
    "desc": "Állami támogatású pekingi innovációs központ, a nyílt forráskódú Tien Kung humanoidok fejlesztője.",
    "lat": 39.79,
    "lng": 116.51,
-   "name": "X-Humanoid (Pekingi Humanoid Robot Innovációs Központ)",
+   "name": "X-Humanoid (Beijing Humanoid Robot Innovation Center)",
    "roles": [
     "gyarto"
    ],
@@ -4973,7 +4973,7 @@
   },
   {
    "id": "miit",
-   "name": "Kínai Ipari és Információtechnológiai Minisztérium (MIIT)",
+   "name": "MIIT (China Ministry of Industry and Information Technology)",
    "country": "Kína",
    "city": "Peking",
    "lat": 39.9,

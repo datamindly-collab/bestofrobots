@@ -7768,7 +7768,10 @@
      "title": "优必选与深圳职业技术大学共建机器人学院",
      "summary": "中国首个职业教育具身智能学院，设有认证中心。"
     }
-   }
+   },
+   "tags": [
+    "biztonsag"
+   ]
   },
   {
    "id": "e05",
@@ -7986,7 +7989,11 @@
      "title": "FCC 将新的外国制造人形机器人型号列入禁止清单",
      "summary": "西方制造商的供应链依赖中国的电机和减速器。"
     }
-   }
+   },
+   "tags": [
+    "motor",
+    "transmission"
+   ]
   },
   {
    "id": "e11",
@@ -8169,7 +8176,10 @@
      "title": "Lute 融资 2000 万美元，研发具备触觉的机器人模型"
     }
    },
-   "url": "https://roboticsandautomationnews.com/2026/11/26/lute-raises-20-million-to-give-robots-a-sense-of-touch/107756/"
+   "url": "https://roboticsandautomationnews.com/2026/11/26/lute-raises-20-million-to-give-robots-a-sense-of-touch/107756/",
+   "tags": [
+    "sensing"
+   ]
   },
   {
    "id": "e20261129ubtech-walker-s3",
@@ -8205,7 +8215,10 @@
      "title": "优必选发布工业人形机器人 Walker S3"
     }
    },
-   "url": "https://www.humanoidsdaily.com/news/ubtech-unveils-walker-s3-industrial-humanoid"
+   "url": "https://www.humanoidsdaily.com/news/ubtech-unveils-walker-s3-industrial-humanoid",
+   "tags": [
+    "torzs"
+   ]
   },
   {
    "id": "e20261130kina-exportkorlat",
@@ -8241,7 +8254,10 @@
      "title": "中国自 12 月 29 日起对重型足式机器人出口实行许可"
     }
    },
-   "url": "https://www.humanoidsdaily.com/news/china-export-controls-legged-robots-unitree"
+   "url": "https://www.humanoidsdaily.com/news/china-export-controls-legged-robots-unitree",
+   "tags": [
+    "lab"
+   ]
   },
   {
    "id": "e20261201samsung-lg-ces",
@@ -8313,7 +8329,10 @@
      "title": "特斯拉收购 EMAG 资产，用于 Optimus 传动部件"
     }
    },
-   "url": "https://www.humanoidsdaily.com/news/weekly-newsletter-xpeng-iron-export-controls-december-1"
+   "url": "https://www.humanoidsdaily.com/news/weekly-newsletter-xpeng-iron-export-controls-december-1",
+   "tags": [
+    "transmission"
+   ]
   },
   {
    "id": "e20261201xpeng-iron-gyartas",
@@ -8572,7 +8591,10 @@
      "title": "三菱地所在东京总部测试智元人形机器人"
     }
    },
-   "url": "https://www.humanoidsdaily.com/news/mitsubishi-estate-agibot-humanoids-logistics-trial"
+   "url": "https://www.humanoidsdaily.com/news/mitsubishi-estate-agibot-humanoids-logistics-trial",
+   "tags": [
+    "fej"
+   ]
   },
   {
    "id": "e20261203sunday-beta",
@@ -8934,7 +8956,10 @@
      "title": "World Mechanics 获 3000 万美元启动，研究物理 AI 可解释性",
      "summary": "本轮种子前融资由 Andreessen Horowitz 领投。"
     }
-   }
+   },
+   "tags": [
+    "agy"
+   ]
   },
   {
    "id": "e20261210blackforest-mimic",
@@ -9228,7 +9253,10 @@
      "title": "UMA 为工业人形机器人自研腱驱动灵巧手",
      "summary": "该手指可更换的灵巧手在公司视频中提起 32 公斤壶铃。"
     }
-   }
+   },
+   "tags": [
+    "kez"
+   ]
   },
   {
    "id": "e20261214lg-display",
@@ -9264,7 +9292,10 @@
      "title": "LG Display 将在 CES 2027 展示人形机器人面部显示屏",
      "summary": "该屏幕可追踪视线、显示表情，并切换到文字模式。"
     }
-   }
+   },
+   "tags": [
+    "fej"
+   ]
   },
   {
    "id": "e20261214ti5",
@@ -9346,7 +9377,10 @@
    "id": "aktuator",
    "long": "Egy kis motor hajtóművel és vezérlőelektronikával egybeépítve, amely elektromos jelből mozgást csinál: forgat egy ízületet, behajlít egy térdet. Egy humanoidban több tucat van, és a szerviz egyik leggyakrabban cserélt alkatrésze.",
    "short": "A robot „izma”.",
-   "term": "Aktuátor"
+   "term": "Aktuátor",
+   "tags": [
+    "motor"
+   ]
   },
   {
    "id": "balance",
@@ -9370,7 +9404,10 @@
    "id": "embodied",
    "long": "Az AI nem csak szöveget vagy képet kezel, hanem lát, mozog és tárgyakat mozgat a valós világban. Angolul embodied AI vagy physical AI.",
    "short": "Fizikai testben működő AI.",
-   "term": "Megtestesült intelligencia"
+   "term": "Megtestesült intelligencia",
+   "tags": [
+    "agy"
+   ]
   },
   {
    "id": "g90",
@@ -9408,25 +9445,37 @@
      "short": "自2026年起在中国成为正式职业。",
      "term": "具身智能机器人技术员"
     }
-   }
+   },
+   "tags": [
+    "agy"
+   ]
   },
   {
    "id": "hajtomu",
    "long": "A motor gyors forgását lassú, de erős mozgássá alakítja. Egy humanoidban kb. 14 ilyen van; a kínálat szűk keresztmetszet lehet.",
    "short": "Kicsi, pontos áttétel az ízületekben.",
-   "term": "Harmonikus hajtómű"
+   "term": "Harmonikus hajtómű",
+   "tags": [
+    "motor"
+   ]
   },
   {
    "id": "iso13482",
    "long": "Ez vonatkozik a nem ipari környezetben, emberek között működő mobil robotokra. A háztartási szolgáltatás alapja.",
    "short": "A személyi és háztartási segítő robotok biztonsági szabványa.",
-   "term": "ISO 13482"
+   "term": "ISO 13482",
+   "tags": [
+    "biztonsag"
+   ]
   },
   {
    "id": "jetson",
    "long": "Kis méretű, AI-ra optimalizált számítógép, sok humanoid „agya”. A Jetson Orin a mai, a Jetson Thor az új generáció.",
    "short": "Az NVIDIA robotokba szánt számítógépe.",
-   "term": "Jetson"
+   "term": "Jetson",
+   "tags": [
+    "agy"
+   ]
   },
   {
    "id": "raas",
@@ -9497,7 +9546,10 @@
      "long": "",
      "cat": "运动与机械"
     }
-   }
+   },
+   "tags": [
+    "lab"
+   ]
   },
   {
    "id": "gb02",
@@ -9544,7 +9596,10 @@
      "long": "",
      "cat": "运动与机械"
     }
-   }
+   },
+   "tags": [
+    "transmission"
+   ]
   },
   {
    "id": "gb03",
@@ -9591,7 +9646,10 @@
      "long": "",
      "cat": "运动与机械"
     }
-   }
+   },
+   "tags": [
+    "transmission"
+   ]
   },
   {
    "id": "gb04",
@@ -9638,7 +9696,10 @@
      "long": "",
      "cat": "运动与机械"
     }
-   }
+   },
+   "tags": [
+    "lab"
+   ]
   },
   {
    "id": "gb06",
@@ -9685,7 +9746,11 @@
      "long": "",
      "cat": "运动与机械"
     }
-   }
+   },
+   "tags": [
+    "motor",
+    "screw"
+   ]
   },
   {
    "id": "gb07",
@@ -9779,7 +9844,10 @@
      "long": "",
      "cat": "运动与机械"
     }
-   }
+   },
+   "tags": [
+    "kez"
+   ]
   },
   {
    "id": "gb09",
@@ -9826,7 +9894,11 @@
      "long": "",
      "cat": "运动与机械"
     }
-   }
+   },
+   "tags": [
+    "kar",
+    "lab"
+   ]
   },
   {
    "id": "gb10",
@@ -9920,7 +9992,10 @@
      "long": "",
      "cat": "运动与机械"
     }
-   }
+   },
+   "tags": [
+    "biztonsag"
+   ]
   },
   {
    "id": "gb12",
@@ -9967,7 +10042,11 @@
      "long": "",
      "cat": "运动与机械"
     }
-   }
+   },
+   "tags": [
+    "motor",
+    "transmission"
+   ]
   },
   {
    "id": "gb13",
@@ -10014,7 +10093,12 @@
      "long": "",
      "cat": "运动与机械"
     }
-   }
+   },
+   "tags": [
+    "lab",
+    "motor",
+    "screw"
+   ]
   },
   {
    "id": "gb14",
@@ -10061,7 +10145,10 @@
      "long": "",
      "cat": "运动与机械"
     }
-   }
+   },
+   "tags": [
+    "motor"
+   ]
   },
   {
    "id": "gb15",
@@ -10108,7 +10195,10 @@
      "long": "",
      "cat": "运动与机械"
     }
-   }
+   },
+   "tags": [
+    "lab"
+   ]
   },
   {
    "id": "gb17",
@@ -10155,7 +10245,11 @@
      "long": "",
      "cat": "运动与机械"
     }
-   }
+   },
+   "tags": [
+    "kar",
+    "kez"
+   ]
   },
   {
    "id": "gb18",
@@ -10202,7 +10296,11 @@
      "long": "",
      "cat": "运动与机械"
     }
-   }
+   },
+   "tags": [
+    "kar",
+    "kez"
+   ]
   },
   {
    "id": "gb19",
@@ -10249,7 +10347,10 @@
      "long": "",
      "cat": "运动与机械"
     }
-   }
+   },
+   "tags": [
+    "motor"
+   ]
   },
   {
    "id": "gb20",
@@ -10296,7 +10397,10 @@
      "long": "",
      "cat": "运动与机械"
     }
-   }
+   },
+   "tags": [
+    "lab"
+   ]
   },
   {
    "id": "gb21",
@@ -10343,7 +10447,11 @@
      "long": "",
      "cat": "传感与感知"
     }
-   }
+   },
+   "tags": [
+    "motor",
+    "sensing"
+   ]
   },
   {
    "id": "gb22",
@@ -10390,7 +10498,12 @@
      "long": "",
      "cat": "传感与感知"
     }
-   }
+   },
+   "tags": [
+    "kar",
+    "lab",
+    "sensing"
+   ]
   },
   {
    "id": "gb23",
@@ -10437,7 +10550,11 @@
      "long": "",
      "cat": "传感与感知"
     }
-   }
+   },
+   "tags": [
+    "lab",
+    "sensing"
+   ]
   },
   {
    "id": "gb24",
@@ -10484,7 +10601,10 @@
      "long": "",
      "cat": "传感与感知"
     }
-   }
+   },
+   "tags": [
+    "fej"
+   ]
   },
   {
    "id": "gb25",
@@ -10531,7 +10651,10 @@
      "long": "",
      "cat": "传感与感知"
     }
-   }
+   },
+   "tags": [
+    "fej"
+   ]
   },
   {
    "id": "gb26",
@@ -10578,7 +10701,10 @@
      "long": "",
      "cat": "传感与感知"
     }
-   }
+   },
+   "tags": [
+    "sensing"
+   ]
   },
   {
    "id": "gb27",
@@ -10672,7 +10798,10 @@
      "long": "",
      "cat": "传感与感知"
     }
-   }
+   },
+   "tags": [
+    "fej"
+   ]
   },
   {
    "id": "gb29",
@@ -10719,7 +10848,11 @@
      "long": "",
      "cat": "传感与感知"
     }
-   }
+   },
+   "tags": [
+    "fej",
+    "sensing"
+   ]
   },
   {
    "id": "gb30",
@@ -10766,7 +10899,10 @@
      "long": "",
      "cat": "传感与感知"
     }
-   }
+   },
+   "tags": [
+    "sensing"
+   ]
   },
   {
    "id": "gb31",
@@ -10813,7 +10949,10 @@
      "long": "",
      "cat": "人工智能"
     }
-   }
+   },
+   "tags": [
+    "agy"
+   ]
   },
   {
    "id": "gb32",
@@ -10954,7 +11093,11 @@
      "long": "",
      "cat": "人工智能"
     }
-   }
+   },
+   "tags": [
+    "fej",
+    "motor"
+   ]
   },
   {
    "id": "gb36",
@@ -11001,7 +11144,11 @@
      "long": "",
      "cat": "人工智能"
     }
-   }
+   },
+   "tags": [
+    "lab",
+    "agy"
+   ]
   },
   {
    "id": "gb37",
@@ -11236,7 +11383,12 @@
      "long": "",
      "cat": "人工智能"
     }
-   }
+   },
+   "tags": [
+    "fej",
+    "agy",
+    "motor"
+   ]
   },
   {
    "id": "gb44",
@@ -11283,7 +11435,10 @@
      "long": "",
      "cat": "人工智能"
     }
-   }
+   },
+   "tags": [
+    "agy"
+   ]
   },
   {
    "id": "gb45",
@@ -11330,7 +11485,11 @@
      "long": "",
      "cat": "人工智能"
     }
-   }
+   },
+   "tags": [
+    "kar",
+    "lab"
+   ]
   },
   {
    "id": "gb46",
@@ -11377,7 +11536,10 @@
      "long": "",
      "cat": "人工智能"
     }
-   }
+   },
+   "tags": [
+    "agy"
+   ]
   },
   {
    "id": "gb47",
@@ -11424,7 +11586,10 @@
      "long": "",
      "cat": "能源与硬件"
     }
-   }
+   },
+   "tags": [
+    "torzs"
+   ]
   },
   {
    "id": "gb48",
@@ -11471,7 +11636,11 @@
      "long": "",
      "cat": "能源与硬件"
     }
-   }
+   },
+   "tags": [
+    "torzs",
+    "biztonsag"
+   ]
   },
   {
    "id": "gb49",
@@ -11565,7 +11734,12 @@
      "long": "",
      "cat": "能源与硬件"
     }
-   }
+   },
+   "tags": [
+    "torzs",
+    "motor",
+    "electronics"
+   ]
   },
   {
    "id": "gb51",
@@ -11612,7 +11786,11 @@
      "long": "",
      "cat": "能源与硬件"
     }
-   }
+   },
+   "tags": [
+    "lab",
+    "motor"
+   ]
   },
   {
    "id": "gb52",
@@ -11659,7 +11837,11 @@
      "long": "",
      "cat": "能源与硬件"
     }
-   }
+   },
+   "tags": [
+    "torzs",
+    "biztonsag"
+   ]
   },
   {
    "id": "gb53",
@@ -11706,7 +11888,10 @@
      "long": "",
      "cat": "能源与硬件"
     }
-   }
+   },
+   "tags": [
+    "torzs"
+   ]
   },
   {
    "id": "gb54",
@@ -11847,7 +12032,10 @@
      "long": "",
      "cat": "运营与商业"
     }
-   }
+   },
+   "tags": [
+    "kar"
+   ]
   },
   {
    "id": "gb58",
@@ -11988,7 +12176,10 @@
      "long": "",
      "cat": "运营与商业"
     }
-   }
+   },
+   "tags": [
+    "biztonsag"
+   ]
   },
   {
    "id": "dualuse",
@@ -12064,7 +12255,11 @@
      "short": "手指由线缆牵引、电机后置的机器人手。",
      "long": "电机位于手掌或前臂，手指更轻且可更换；维护时需关注线缆张力与磨损。"
     }
-   }
+   },
+   "tags": [
+    "kez",
+    "motor"
+   ]
   },
   {
    "id": "real2sim",
@@ -24092,7 +24287,10 @@
      "summary": "在纽约 KOID HUB，访客可遥操作机械臂、用人形机器人比赛，还能购买消费级机器人。",
      "place": "美国纽约"
     }
-   }
+   },
+   "tags": [
+    "kar"
+   ]
   },
   {
    "id": "t_mitsubishi_tokyo",
@@ -24137,7 +24335,10 @@
     }
    },
    "url": "https://www.humanoidsdaily.com/news/mitsubishi-estate-agibot-humanoids-logistics-trial",
-   "verdict": "igaz"
+   "verdict": "igaz",
+   "tags": [
+    "fej"
+   ]
   },
   {
    "id": "t_neo_backflip",
@@ -24182,7 +24383,11 @@
     }
    },
    "url": "https://www.humanoidsdaily.com/news/1x-neo-backflip-bornich-safe-does-not-mean-less-capable",
-   "verdict": "igaz"
+   "verdict": "igaz",
+   "tags": [
+    "fej",
+    "biztonsag"
+   ]
   },
   {
    "id": "t_uma_kettlebell",
@@ -24228,7 +24433,10 @@
      "place": "法国巴黎"
     }
    },
-   "platform": "maker"
+   "platform": "maker",
+   "tags": [
+    "kez"
+   ]
   },
   {
    "id": "t_xpeng_autoshow",
@@ -25056,7 +25264,10 @@
      "summary": "装配NEO人形机器人的手部；要求详见招聘页面。",
      "place": "美国加州圣卡洛斯"
     }
-   }
+   },
+   "tags": [
+    "kez"
+   ]
   },
   {
    "id": "j_engineeredarts_assembly",
@@ -25102,7 +25313,10 @@
      "summary": "装配机电子系统和样机；需扎实的动手装配能力并能看图纸。",
      "place": "英国法尔茅斯"
     }
-   }
+   },
+   "tags": [
+    "kez"
+   ]
   },
   {
    "id": "j_apptronik_field",
@@ -25880,7 +26094,11 @@
      "summary": "为Optimus采集训练数据，每天步行7小时以上、负重约14公斤；需手眼协调和基本软件操作能力。",
      "place": "美国加州帕罗奥图"
     }
-   }
+   },
+   "tags": [
+    "kez",
+    "lab"
+   ]
   },
   {
    "id": "j_pal_electronics",
@@ -25926,7 +26144,11 @@
      "summary": "负责PAL机器人平台的无刷电机控制、电池电源板和固件；需本科学历及4年以上经验。",
      "place": "西班牙巴塞罗那"
     }
-   }
+   },
+   "tags": [
+    "torzs",
+    "motor"
+   ]
   },
   {
    "id": "j_figure_lathrop_service",
@@ -26199,7 +26421,10 @@
      "summary": "负责 Atlas 人形机器人的日常检查、充电、清洁和准备，并记录问题；需1–4年技术或实验室工作经验，大专学历或同等实践经验。",
      "place": "美国马萨诸塞州沃尔瑟姆"
     }
-   }
+   },
+   "tags": [
+    "kez"
+   ]
   },
   {
    "id": "j_engineeredarts_support",
@@ -26515,7 +26740,10 @@
    },
    "url": "https://jobs.ashbyhq.com/1x/1ff4c8fb-c6ce-4e5d-89e7-6d955aaa74e2",
    "workplace": "onsite",
-   "country": "us"
+   "country": "us",
+   "tags": [
+    "motor"
+   ]
   },
   {
    "id": "j_neura_aachen_service_tech",
@@ -30777,7 +31005,10 @@
     "zh": {
      "desc": "免费自学：从仿真到真实Unitree G1——数据采集、微调与在Jetson Thor上部署。"
     }
-   }
+   },
+   "tags": [
+    "agy"
+   ]
   },
   {
    "id": "nv_pai",
@@ -30813,7 +31044,10 @@
     "zh": {
      "desc": "免费课程合集：Isaac Sim、Isaac Lab、OpenUSD数字孪生与仿真到现实。"
     }
-   }
+   },
+   "tags": [
+    "agy"
+   ]
   },
   {
    "id": "tc_boot",
@@ -30850,7 +31084,11 @@
     "zh": {
      "desc": "在真实Unitree G1上进行的三天线下培训（步态、全身控制、VLA），颁发证书；巴塞罗那定期开班。"
     }
-   }
+   },
+   "tags": [
+    "lab",
+    "agy"
+   ]
   },
   {
    "id": "tc_hum",
@@ -30922,7 +31160,10 @@
     "zh": {
      "desc": "全程在线：AI机器人如何在物理世界中感知、推理与行动。"
     }
-   }
+   },
+   "tags": [
+    "agy"
+   ]
   },
   {
    "id": "robouni",
@@ -30959,7 +31200,10 @@
     "zh": {
      "desc": "基于Unitree G1的在线课程：入门、ROS 2、仿真到现实、VLA、全身控制；部分颁发证书。"
     }
-   }
+   },
+   "tags": [
+    "agy"
+   ]
   },
   {
    "id": "bdu",
@@ -30996,7 +31240,10 @@
     "zh": {
      "desc": "厂商面向客户与合作伙伴的线上线下培训与认证（销售、集成、服务），从Spot开始。"
     }
-   }
+   },
+   "tags": [
+    "biztonsag"
+   ]
   },
   {
    "id": "ura",
@@ -31032,7 +31279,10 @@
     "zh": {
      "desc": "免费在线课程，全球120多个培训中心提供认证讲师；每门课程颁发证书。面向协作机器人，但基础同样适用于人形机器人。"
     }
-   }
+   },
+   "tags": [
+    "biztonsag"
+   ]
   },
   {
    "id": "penn_mm",
@@ -31068,7 +31318,10 @@
     "zh": {
      "desc": "四门大学水平在线课程（运动学、视觉、动力学与控制、运动）；需工科基础。"
     }
-   }
+   },
+   "tags": [
+    "lab"
+   ]
   },
   {
    "id": "mit_re",
@@ -31177,7 +31430,10 @@
     "zh": {
      "desc": "中级专业认证考试，远程监考；有效期两年。OpenUSD是机器人数字孪生与Isaac Sim的基础。"
     }
-   }
+   },
+   "tags": [
+    "biztonsag"
+   ]
   },
   {
    "id": "unitree_edu",
@@ -31214,7 +31470,10 @@
     "zh": {
      "desc": "厂商面向院校的三级16门课程体系，含师资培训与基于能力评估的认证；需询价。"
     }
-   }
+   },
+   "tags": [
+    "biztonsag"
+   ]
   },
   {
    "id": "robotio",
@@ -31288,7 +31547,11 @@
     "zh": {
      "desc": "简短在线认证：VLA模型、分层运动控制、机载硬件、安全系统与欧盟AI法案。也适合技术决策者。"
     }
-   }
+   },
+   "tags": [
+    "agy",
+    "biztonsag"
+   ]
   },
   {
    "id": "uda_rse",
@@ -31432,7 +31695,10 @@
     "zh": {
      "desc": "免费开源的机器人学习入门：模仿学习、社区数据集与仿真。"
     }
-   }
+   },
+   "tags": [
+    "agy"
+   ]
   },
   {
    "id": "edx_hri",
@@ -32053,5 +32319,6 @@
     }
    }
   }
- ]
+ ],
+ "videos": []
 }

@@ -6,7 +6,7 @@ function withTr(k,docs){if(!SEED||!Array.isArray(SEED[k]))return docs;const ix=O
   return docs.map(d=>{const s=ix[d.id];if(s){if(!d.web&&s.web)d={...d,web:s.web};if(!d.learn&&s.learn)d={...d,learn:s.learn}}if(d.tr)return d;if(!s||!s.tr)return d;const tr={};
     for(const L in s.tr){tr[L]={};for(const f in s.tr[L]){if(f==='avail'||f==='service'){const o={};for(const lo in s.tr[L][f]){if((d[f]||{})[lo]===(s[f]||{})[lo])o[lo]=s.tr[L][f][lo]}tr[L][f]=o}else if(d[f]===s[f])tr[L][f]=s.tr[L][f]}}
     return{...d,tr}})}
-const S={joints:[],actors:[],links:[],metrics:[],events:[],glossary:[],sources:[],products:[],fin:[],csemege:[],careers:[],funding:[],anatomy:[],calendar:[],courses:[],suppliers:[],supsubs:[],meta:null};if(window.BOR_SEED)Object.assign(S,window.BOR_SEED);const ERR=[];const PAGE=window.BOR_PAGE||new URLSearchParams(location.search).get('page')||'';document.body.classList.add('page-'+(PAGE||'home'));const pageHref=p=>window.BOR_WIX?'/'+p+'.html':'?page='+p;var COA='',COF='',CALC='',CALK='',ANP='kez',FUC='',GF={cat:'',q:''},JF={country:'',work:new Set(),kind:new Set()};
+const S={joints:[],videos:[],actors:[],links:[],metrics:[],events:[],glossary:[],sources:[],products:[],fin:[],csemege:[],careers:[],funding:[],anatomy:[],calendar:[],courses:[],suppliers:[],supsubs:[],meta:null};if(window.BOR_SEED)Object.assign(S,window.BOR_SEED);const ERR=[];const PAGE=window.BOR_PAGE||new URLSearchParams(location.search).get('page')||'';document.body.classList.add('page-'+(PAGE||'home'));const pageHref=p=>window.BOR_WIX?'/'+p+'.html':'?page='+p;var COA='',COF='',CALC='',CALK='',ANP='kez',FUC='',GF={cat:'',q:''},JF={country:'',work:new Set(),kind:new Set()};
 const on=new Set(Object.keys(COLORS));let sel=null,q='',globe=null,land=null,dbState='';
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -402,7 +402,7 @@ function renderAnat(){const box=$('anpanel');if(!box)return;const A=S.anatomy||[
   <p class="anq">${esc(t('anLinks'))}</p><div class="caps">${(p.links||[]).map(id=>{const q=A.find(x=>x.id===id);return q?`<button type="button" class="cap" data-anp="${id}">${esc(tx(q,'title'))} →</button>`:''}).join('')}</div>
   ${gl.length?`<p class="anq">${esc(t('anGloss'))}</p><div class="caps">${gl.map(g=>`<button type="button" class="cap" data-gterm="${esc(g.id)}">${esc(tx(g,'term'))}</button>`).join('')}</div>`:''}
   ${P.length?`<p class="anq">${esc(t('anRobots'))}</p><div class="caps">${P.map(r=>`<span class="cap" style="cursor:default">${esc(r.name)}</span>`).join('')}</div>`:''}
-  ${supHtml(p.id)}${relHtml(p.kw||[],tx(p,'title'))}`;renderJoints()}
+  ${supHtml(p.id)}${relHtml(p.kw||[],tx(p,'title'),p.id)}`;renderJoints()}
 function flag(c){return c&&c.length===2?String.fromCodePoint(...[...c.toUpperCase()].map(x=>127397+x.charCodeAt(0))):''}
 function supHtml(part){const L=(S.suppliers||[]).filter(s=>s.part===part);if(!L.length)return'';const m=byId(),SB=S.supsubs||[];const subs=[...new Set(L.map(s=>s.sub))];
   return `<p class="anq">${esc(t('anSup'))}</p><div class="sup">${subs.map(k=>{const sb=SB.find(x=>x.id===k);return `<div class="supg"><h4>${esc(sb?tx(sb,'label'):k)}</h4><ul>${L.filter(s=>s.sub===k).map(s=>{const a=s.actor&&m[s.actor];return `<li><span class="sfl">${flag(s.country)}</span> ${a?`<button type="button" class="linkbtn" data-prof="${esc(a.id)}">${esc(s.company)}</button>`:`<b>${esc(s.company)}</b>`} – ${esc(tx(s,'text'))}</li>`}).join('')}</ul></div>`}).join('')}</div><p class="anote">${esc(t('anSupNote'))}</p>`}
@@ -585,16 +585,16 @@ if(ct||ut){history.replaceState(null,'',location.pathname+location.hash);nlSet({
 var JP='motor';
 function kwRe(kw){const w=kw.filter(Boolean).map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));return w.length?new RegExp('(^|[^a-z0-9])('+w.join('|')+')([^a-z0-9]|$)','i'):null}
 function docTxt(o,f){return f.map(k=>[o[k],...Object.values(o.tr||{}).map(x=>x&&x[k])].filter(Boolean).join(' ')).join(' ')}
-function relHtml(kw,label){if(!kw||!kw.length)return'';const re=kwRe(kw);if(!re)return'';const m=(o,f)=>re.test(docTxt(o,f)+' '+(o.en||''));
+function relHtml(kw,label,id){kw=kw||[];const re=kwRe(kw);if(!re&&!id)return'';const m=(o,f)=>(id&&(o.tags||[]).includes(id))||(re&&re.test(docTxt(o,f)+' '+(o.en||'')));
   const news=(S.events||[]).filter(e=>m(e,['title','summary'])).sort((x,y)=>String(y.date).localeCompare(String(x.date))).slice(0,5);
   const jobs=(S.careers||[]).filter(j=>m(j,['title','summary'])).slice(0,4);
   const gl=(S.glossary||[]).filter(g=>m(g,['term','short'])).slice(0,8);
   const cs=(S.csemege||[]).filter(c=>m(c,['title','summary'])).slice(0,3);
-  const vids=[];(S.products||[]).forEach(p=>(p.videos||[]).forEach(v=>{if(re.test(v.title||'')&&vids.length<4)vids.push(v)}));
-  const q=encodeURIComponent('humanoid robot '+kw[0]),hl=LANG==='zh'?'zh-CN':LANG==='pt'?'pt-BR':LANG==='es'?'es-419':LANG;
-  return `<div class="rel"><p class="anq">${esc(t('relH').replace('{x}',label||kw[0]))}</p>
+  const vids=(S.videos||[]).filter(v=>safe(v.url)&&m(v,['title','summary'])).sort((x,y)=>String(y.date||'').localeCompare(String(x.date||''))).slice(0,4);(S.products||[]).forEach(p=>(p.videos||[]).forEach(v=>{if(re&&re.test(v.title||'')&&vids.length<4)vids.push(v)}));
+  const q=encodeURIComponent('humanoid robot '+(kw[0]||label||'')),hl=LANG==='zh'?'zh-CN':LANG==='pt'?'pt-BR':LANG==='es'?'es-419':LANG;
+  return `<div class="rel"><p class="anq">${esc(t('relH').replace('{x}',label||kw[0]||''))}</p>
   ${news.length?`<p class="relk">${esc(t('relNews'))}</p><ul class="rellist">${news.map(e=>`<li><span class="meta">${esc(e.date||'')}</span> ${safe(e.url)?`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(tx(e,'title'))} ↗</a>`:esc(tx(e,'title'))}</li>`).join('')}</ul>`:''}
-  ${vids.length?`<p class="relk">${esc(t('relVid'))}</p><ul class="rellist">${vids.map(v=>`<li><a href="${esc(v.url)}" target="_blank" rel="noopener">▶ ${esc(v.title||v.url)}</a></li>`).join('')}</ul>`:''}
+  ${vids.length?`<p class="relk">${esc(t('relVid'))}</p><ul class="rellist">${vids.map(v=>`<li><a href="${esc(v.url)}" target="_blank" rel="noopener">▶ ${esc(tx(v,'title')||v.title||v.url)}</a></li>`).join('')}</ul>`:''}
   ${jobs.length?`<p class="relk">${esc(t('relJobs'))}</p><ul class="rellist">${jobs.map(j=>`<li>${safe(j.url)?`<a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(tx(j,'title'))} · ${esc(j.company||'')} ↗</a>`:esc(tx(j,'title'))}</li>`).join('')}</ul>`:''}
   ${cs.length?`<p class="relk">${esc(t('relCs'))}</p><ul class="rellist">${cs.map(c=>`<li>${safe(c.url)?`<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(tx(c,'title'))} ↗</a>`:esc(tx(c,'title'))}</li>`).join('')}</ul>`:''}
   ${gl.length?`<p class="relk">${esc(t('relGloss'))}</p><div class="caps">${gl.map(g=>`<button type="button" class="cap" data-gterm="${esc(g.id)}">${esc(tx(g,'term'))}</button>`).join('')}</div>`:''}
@@ -605,6 +605,6 @@ function renderJoints(){const st=$('jstack'),pn=$('jpanel');if(!st||!pn)return;c
   const j=J.find(x=>x.id===JP),m=byId(),SU=(S.suppliers||[]).filter(s=>(j.suppliers||[]).some(n=>s.company.toLowerCase().startsWith(n.toLowerCase())));
   pn.innerHTML=`<h3>${j.order}. ${esc(tx(j,'title'))}</h3><p>${esc(tx(j,'what'))}</p><p class="anq">${esc(t('jtCost'))}</p><p>${esc(tx(j,'cost'))}</p>
   ${SU.length?`<p class="anq">${esc(t('jtSup'))}</p><ul class="rellist">${SU.map(s=>{const a=s.actor&&m[s.actor];return `<li><span class="sfl">${flag(s.country)}</span> ${a?`<button type="button" class="linkbtn" data-prof="${esc(a.id)}">${esc(s.company)}</button>`:`<b>${esc(s.company)}</b>`} – ${esc(tx(s,'text'))}</li>`}).join('')}</ul>`:''}
-  ${relHtml(j.kw||[],tx(j,'title'))}`}
+  ${relHtml(j.kw||[],tx(j,'title'),j.id)}`}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-jl]');if(b){JP=b.dataset.jl;renderJoints()}});
 }

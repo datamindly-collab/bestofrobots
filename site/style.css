@@ -142,3 +142,15 @@ details.full{margin-top:22px}details.full summary{cursor:pointer;color:var(--mut
 .rel{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}.relk{margin:12px 0 4px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc)}
 .rellist{margin:0;padding:0;list-style:none;font-size:14.5px}.rellist li{margin:0 0 6px}.rellist a{color:var(--ink)}
 @media(max-width:800px){.jgrid{grid-template-columns:1fr}.jl{margin-right:0!important}}
+
+/* desktop: the "more below" cue floats at the bottom of the first screen (mobile has the link under the globe) */
+.scrollcue{display:none}
+@media(min-width:901px){
+body.page-home .scrollcue{display:inline-flex;align-items:center;gap:8px;position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:20;
+  font:600 15px Inter,sans-serif;color:#000;background:var(--acc);text-decoration:none;border-radius:999px;padding:11px 22px;
+  box-shadow:0 8px 28px rgba(0,0,0,.55),0 0 0 6px rgba(216,189,122,.15);animation:cuebob 1.8s ease-in-out infinite;transition:opacity .3s,visibility .3s}
+body.page-home .scrollcue:hover{filter:brightness(1.08)}
+body.page-home .scrollcue.gone{opacity:0;visibility:hidden;pointer-events:none}
+}
+@keyframes cuebob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
+@media(prefers-reduced-motion:reduce){.scrollcue{animation:none!important}}

@@ -608,3 +608,7 @@ function renderJoints(){const st=$('jstack'),pn=$('jpanel');if(!st||!pn)return;c
   ${relHtml(j.kw||[],tx(j,'title'),j.id)}`}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-jl]');if(b){JP=b.dataset.jl;renderJoints()}});
 }
+
+/* desktop scroll cue: hide once the visitor scrolls, show again back at the top */
+(()=>{const c=document.getElementById('scrollcue');if(!c)return;const f=()=>c.classList.toggle('gone',scrollY>120);addEventListener('scroll',f,{passive:true});f();
+c.addEventListener('click',e=>{const tg=document.getElementById('tiles');if(tg){e.preventDefault();tg.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}})})();

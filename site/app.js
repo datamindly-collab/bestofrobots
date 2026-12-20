@@ -545,6 +545,11 @@ document.addEventListener('click',e=>{if(!e.target.closest('#rolesTog'))return;c
 
 // a link like /#robotok opens that section once the page has rendered
 {const openHash=d=>{const id=location.hash.slice(1);if(!/^[a-z]+$/.test(id))return;setTimeout(()=>{const el=$(id);if(el&&el.matches('section.sec')){COLL.delete(id);applyColl();el.scrollIntoView({block:'start'})}},d)};openHash(900);addEventListener('hashchange',()=>openHash(0))}
+// a link like /es/#a=upv opens that actor's card on the globe (retries until the globe and data are ready)
+{const openActor=(n=0)=>{const m=/^#a=([a-z0-9_-]+)$/i.exec(location.hash);if(!m)return;const id=m[1];
+  if(byId()[id]&&typeof pick==='function'&&document.getElementById('globe')){pick(id);setTimeout(()=>{const g=$('globe');if(g)g.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})},300);return}
+  if(n<40)setTimeout(()=>openActor(n+1),250)};
+  openActor();addEventListener('hashchange',()=>openActor())}
 document.addEventListener('click',e=>{const m=e.target.closest('a.more');if(!m)return;const f=document.querySelector('#tilegrid [data-tile]');if(!f)return;e.preventDefault();f.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})});
 /* ===== Newsletter popup: mobile bottom sheet, desktop centred; double opt-in through the newsletter worker ===== */
 {const NLK='bor_nl',NLURL=()=>window.BOR_NL||'https://nl.bestofrobots.io';

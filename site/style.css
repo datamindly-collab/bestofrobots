@@ -156,7 +156,7 @@ body.page-home .scrollcue.gone{opacity:0;visibility:hidden;pointer-events:none}
 @media(prefers-reduced-motion:reduce){.scrollcue{animation:none!important}}
 
 /* company popup on the globe */
-.gpop{position:absolute;z-index:40;left:calc(50% + 22px);top:calc(50% - 30px);width:min(320px,calc(50% - 40px));max-height:calc(50% + 10px);overflow:auto;
+.gpop{position:absolute;z-index:40;left:calc(50% - 14px);top:calc(50% + 20px);width:min(340px,calc(50% - 10px));max-height:calc(50% - 32px);overflow:auto;
   background:rgba(14,13,11,.96);border:1px solid var(--acc);border-radius:14px;padding:14px 16px 12px;box-shadow:0 12px 36px rgba(0,0,0,.6);animation:qin .25s ease}
 .gpop[hidden]{display:none}
 .gpop h3{margin:0 26px 2px 0;font:600 22px "Cormorant Garamond",serif;color:var(--ink);line-height:1.15}

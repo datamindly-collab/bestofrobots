@@ -41,6 +41,7 @@ $('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();drawGl
 document.addEventListener('click',e=>{const b=e.target.closest('[data-pick]');if(b){pick(b.dataset.pick);$('globe').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})}});
 
 function tags(a){return`<span class="tags">${(a.roles||[]).filter(r=>COLORS[r]).map(r=>`<span class="tag" style="background:${COLORS[r]}">${esc(roleName(r))}</span>`).join('')}</span>`}
+var popOpen=false;
 function pick(id){sel=id;popOpen=true;renderDetail();drawGlobe();const a=byId()[id];if(a&&globe){const p=pos(a);stopSpin();globe.pointOfView({lat:p.lat,lng:p.lng,altitude:.5},reduce?0:900);setTimeout(lab,950)}}
 function renderDetail(){
   const a=byId()[sel];if(!a){renderPop(null);$('detail').innerHTML=`<p class="meta">${esc(t('pickHint'))}</p>`;return}
@@ -615,7 +616,6 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-jl]');if(b
 c.addEventListener('click',e=>{const tg=document.getElementById('tiles');if(tg){e.preventDefault();tg.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}})})();
 
 /* company popup on the globe: opens next to the picked name (the camera centres on it), closable */
-let popOpen=false;
 function renderPop(a,w){
   let p=document.getElementById('gpop');
   if(!p){const gw=document.getElementById('gw');if(!gw)return;p=document.createElement('div');p.id='gpop';p.className='gpop';p.setAttribute('role','dialog');p.hidden=true;gw.append(p);

@@ -21,7 +21,7 @@ const byId=()=>Object.fromEntries(S.actors.map(a=>[a.id,a]));
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const hash=s=>{let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))|0;return h};
 const pos=a=>{const h=hash(a.id);return{lat:+a.lat+((h&255)/255-.5)*1.2,lng:+a.lng+(((h>>8)&255)/255-.5)*1.2}};
-const visible=a=>!a.internal&&(a.roles||[]).some(r=>on.has(r))&&(!q||[a.name,a.country,a.city,tx(a,'country'),tx(a,'city'),(a.roles||[]).map(roleName).join(' ')].join(' ').toLowerCase().includes(q));
+const visible=a=>!a.internal&&(a.roles||[]).some(r=>on.has(r))&&(!q||[a.name,a.country,a.city,tx(a,'country'),tx(a,'city'),...Object.values(a.tr||{}).flatMap(l=>[l.country,l.city]),(a.roles||[]).map(roleName).join(' ')].join(' ').toLowerCase().includes(q));
 
 function applyStatic(){
   document.documentElement.lang=LANG;document.title=t('title');

@@ -21,6 +21,17 @@ ids = {a['id'] for a in d.get('actors', [])}
 for p in d.get('products', []):
     if p.get('maker') and p['maker'] not in ids:
         warn.append(f'products/{p["id"]}: unknown maker {p["maker"]}')
+
+# every company named in suppliers / funding / careers / courses should also be an actor on the globe
+import re as _re
+_n=lambda x:_re.sub(r'[^a-z0-9]','',str(x).lower())
+_names={_n(a.get('name','')) for a in d.get('actors',[])}
+for coll,fld in (('suppliers','company'),('funding','company'),('careers','company'),('courses','provider')):
+    for x in d.get(coll,[]):
+        act=x.get('actor','')
+        if act and act in ids: continue
+        if _n(x.get(fld,'')) in _names: continue
+        warn.append(f'{coll}/{x.get("id")}: "{x.get(fld)}" is not an actor (not on the globe)')
 P = d.get('products', [])
 print(f'OK structure. products={len(P)} with_img={sum(1 for p in P if p.get("img"))} careers={len(d.get("careers",[]))} courses={len(d.get("courses",[]))}')
 for w in warn[:40]: print('WARN', w)

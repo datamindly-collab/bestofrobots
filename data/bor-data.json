@@ -4585,7 +4585,39 @@
    "roles": [
     "oktatas"
    ],
-   "size": 1
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Budapest",
+     "country": "Hungary",
+     "desc": "Possible academic partner."
+    },
+    "es": {
+     "city": "Budapest",
+     "country": "Hungría",
+     "desc": "Posible socio académico."
+    },
+    "de": {
+     "city": "Budapest",
+     "country": "Ungarn",
+     "desc": "Möglicher wissenschaftlicher Partner."
+    },
+    "fr": {
+     "city": "Budapest",
+     "country": "Hongrie",
+     "desc": "Partenaire académique possible."
+    },
+    "pt": {
+     "city": "Budapeste",
+     "country": "Hungria",
+     "desc": "Possível parceiro acadêmico."
+    },
+    "zh": {
+     "city": "布达佩斯",
+     "country": "匈牙利",
+     "desc": "潜在的学术合作伙伴。"
+    }
+   }
   },
   {
    "id": "bor_bud",
@@ -4601,7 +4633,39 @@
     "szerviz",
     "oktatas"
    ],
-   "size": 1
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Budapest",
+     "country": "Hungary",
+     "desc": "Planned service, training and education point."
+    },
+    "es": {
+     "city": "Budapest",
+     "country": "Hungría",
+     "desc": "Punto previsto de servicio, entrenamiento y formación."
+    },
+    "de": {
+     "city": "Budapest",
+     "country": "Ungarn",
+     "desc": "Geplanter Service-, Trainings- und Schulungspunkt."
+    },
+    "fr": {
+     "city": "Budapest",
+     "country": "Hongrie",
+     "desc": "Point prévu de service, de formation et d'entraînement."
+    },
+    "pt": {
+     "city": "Budapeste",
+     "country": "Hungria",
+     "desc": "Ponto planejado de serviço, treinamento e capacitação."
+    },
+    "zh": {
+     "city": "布达佩斯",
+     "country": "匈牙利",
+     "desc": "计划中的服务、培训和教育点。"
+    }
+   }
   },
   {
    "id": "bor_gdl",
@@ -4617,7 +4681,39 @@
     "szerviz",
     "oktatas"
    ],
-   "size": 1
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Guadalajara",
+     "country": "Mexico",
+     "desc": "Planned service, training and education point."
+    },
+    "es": {
+     "city": "Guadalajara",
+     "country": "México",
+     "desc": "Punto previsto de servicio, entrenamiento y formación."
+    },
+    "de": {
+     "city": "Guadalajara",
+     "country": "Mexiko",
+     "desc": "Geplanter Service-, Trainings- und Schulungspunkt."
+    },
+    "fr": {
+     "city": "Guadalajara",
+     "country": "Mexique",
+     "desc": "Point prévu de service, de formation et d'entraînement."
+    },
+    "pt": {
+     "city": "Guadalajara",
+     "country": "México",
+     "desc": "Ponto planejado de serviço, treinamento e capacitação."
+    },
+    "zh": {
+     "city": "瓜达拉哈拉",
+     "country": "墨西哥",
+     "desc": "计划中的服务、培训和教育点。"
+    }
+   }
   },
   {
    "id": "cpr",
@@ -4631,7 +4727,39 @@
    "roles": [
     "szerviz"
    ],
-   "size": 1
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Mexico City",
+     "country": "Mexico",
+     "desc": "Electronics repair franchise; possible shop-in-shop partner."
+    },
+    "es": {
+     "city": "Ciudad de México",
+     "country": "México",
+     "desc": "Franquicia de reparación de electrónica; posible socio de tienda en tienda."
+    },
+    "de": {
+     "city": "Mexiko-Stadt",
+     "country": "Mexiko",
+     "desc": "Elektronik-Reparaturfranchise; möglicher Shop-in-Shop-Partner."
+    },
+    "fr": {
+     "city": "Mexico",
+     "country": "Mexique",
+     "desc": "Franchise de réparation électronique ; partenaire possible en corner."
+    },
+    "pt": {
+     "city": "Cidade do México",
+     "country": "México",
+     "desc": "Franquia de conserto de eletrônicos; possível parceiro loja na loja."
+    },
+    "zh": {
+     "city": "墨西哥城",
+     "country": "墨西哥",
+     "desc": "电子产品维修连锁；潜在的店中店合作伙伴。"
+    }
+   }
   },
   {
    "id": "flexion",
@@ -4783,7 +4911,39 @@
    "roles": [
     "szerviz"
    ],
-   "size": 1
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Budapest",
+     "country": "Hungary",
+     "desc": "Hungary's largest brand-independent laptop repair service; possible shop-in-shop partner."
+    },
+    "es": {
+     "city": "Budapest",
+     "country": "Hungría",
+     "desc": "El mayor servicio de reparación de portátiles independiente de marca en Hungría; posible socio de tienda en tienda."
+    },
+    "de": {
+     "city": "Budapest",
+     "country": "Ungarn",
+     "desc": "Ungarns größter markenunabhängiger Laptop-Service; möglicher Shop-in-Shop-Partner."
+    },
+    "fr": {
+     "city": "Budapest",
+     "country": "Hongrie",
+     "desc": "Premier service de réparation d'ordinateurs portables indépendant des marques en Hongrie ; partenaire possible en corner."
+    },
+    "pt": {
+     "city": "Budapeste",
+     "country": "Hungria",
+     "desc": "Maior serviço de conserto de notebooks independente de marca na Hungria; possível parceiro loja na loja."
+    },
+    "zh": {
+     "city": "布达佩斯",
+     "country": "匈牙利",
+     "desc": "匈牙利最大的不限品牌笔记本维修服务；潜在的店中店合作伙伴。"
+    }
+   }
   },
   {
    "id": "lingyi",
@@ -5164,7 +5324,39 @@
    "roles": [
     "oktatas"
    ],
-   "size": 1
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Budapest",
+     "country": "Hungary",
+     "desc": "Possible academic partner."
+    },
+    "es": {
+     "city": "Budapest",
+     "country": "Hungría",
+     "desc": "Posible socio académico."
+    },
+    "de": {
+     "city": "Budapest",
+     "country": "Ungarn",
+     "desc": "Möglicher wissenschaftlicher Partner."
+    },
+    "fr": {
+     "city": "Budapest",
+     "country": "Hongrie",
+     "desc": "Partenaire académique possible."
+    },
+    "pt": {
+     "city": "Budapeste",
+     "country": "Hungria",
+     "desc": "Possível parceiro acadêmico."
+    },
+    "zh": {
+     "city": "布达佩斯",
+     "country": "匈牙利",
+     "desc": "潜在的学术合作伙伴。"
+    }
+   }
   },
   {
    "id": "sztaki",
@@ -5179,7 +5371,39 @@
     "oktatas",
     "intezmeny"
    ],
-   "size": 1
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Budapest",
+     "country": "Hungary",
+     "desc": "Research institute, possible academic partner."
+    },
+    "es": {
+     "city": "Budapest",
+     "country": "Hungría",
+     "desc": "Instituto de investigación, posible socio académico."
+    },
+    "de": {
+     "city": "Budapest",
+     "country": "Ungarn",
+     "desc": "Forschungsinstitut, möglicher wissenschaftlicher Partner."
+    },
+    "fr": {
+     "city": "Budapest",
+     "country": "Hongrie",
+     "desc": "Institut de recherche, partenaire académique possible."
+    },
+    "pt": {
+     "city": "Budapeste",
+     "country": "Hungria",
+     "desc": "Instituto de pesquisa, possível parceiro acadêmico."
+    },
+    "zh": {
+     "city": "布达佩斯",
+     "country": "匈牙利",
+     "desc": "研究机构，潜在的学术合作伙伴。"
+    }
+   }
   },
   {
    "id": "ti5",
@@ -5238,7 +5462,39 @@
    "roles": [
     "oktatas"
    ],
-   "size": 1
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Guadalajara",
+     "country": "Mexico",
+     "desc": "Possible academic partner in Guadalajara."
+    },
+    "es": {
+     "city": "Guadalajara",
+     "country": "México",
+     "desc": "Posible socio académico en Guadalajara."
+    },
+    "de": {
+     "city": "Guadalajara",
+     "country": "Mexiko",
+     "desc": "Möglicher wissenschaftlicher Partner in Guadalajara."
+    },
+    "fr": {
+     "city": "Guadalajara",
+     "country": "Mexique",
+     "desc": "Partenaire académique possible à Guadalajara."
+    },
+    "pt": {
+     "city": "Guadalajara",
+     "country": "México",
+     "desc": "Possível parceiro acadêmico em Guadalajara."
+    },
+    "zh": {
+     "city": "瓜达拉哈拉",
+     "country": "墨西哥",
+     "desc": "瓜达拉哈拉的潜在学术合作伙伴。"
+    }
+   }
   },
   {
    "id": "uma",

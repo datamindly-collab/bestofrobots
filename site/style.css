@@ -155,6 +155,8 @@ body.page-home .scrollcue.gone{opacity:0;visibility:hidden;pointer-events:none}
 @keyframes cuebob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
 @media(prefers-reduced-motion:reduce){.scrollcue{animation:none!important}}
 
+/* keep the globe's own labels (they carry large inline z-indexes) below the company popup */
+#globe{z-index:1;isolation:isolate}
 /* company popup on the globe */
 .gpop{position:absolute;z-index:40;left:calc(50% - 14px);top:calc(50% + 20px);width:min(340px,calc(50% - 10px));max-height:calc(50% - 32px);overflow:auto;
   background:rgba(14,13,11,.96);border:1px solid var(--acc);border-radius:14px;padding:14px 16px 12px;box-shadow:0 12px 36px rgba(0,0,0,.6);animation:qin .25s ease}

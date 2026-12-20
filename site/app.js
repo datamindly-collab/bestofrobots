@@ -70,10 +70,16 @@ function marker(d){
   const el=document.createElement('button');el.type='button';el.className='mk'+((+d.size||1)>=4?' big':'')+(d.id===sel?' on':'');
   const s=6+(+d.size||1)*3;const dot=document.createElement('span');dot.className='md';dot.style.width=dot.style.height=s+'px';dot.style.background=d.id===sel?'#fff':color(d);
   const lb=document.createElement('span');lb.className='ml';lb.textContent=d.name;el.append(dot,lb);el.title=d.name+' · '+(tx(d,'country')||'');
-  el.addEventListener('click',e=>{e.stopPropagation();pick(d.id)});el.style.pointerEvents='auto';return el;
+  el.dataset.sz=(+d.size||1);el.addEventListener('click',e=>{e.stopPropagation();pick(d.id)});el.style.pointerEvents='auto';return el;
 }
 const VIEWS={vilag:{lat:30,lng:40,altitude:2.3},europa:{lat:49,lng:12,altitude:.55},latam:{lat:-12,lng:-62,altitude:1.5},kina:{lat:31,lng:116,altitude:.6},amerika:{lat:38,lng:-98,altitude:.9},jpkr:{lat:36,lng:132,altitude:.7}};
 const lab=()=>{if(!globe)return;const alt=globe.pointOfView().altitude;$('gw').classList.toggle('near',alt<1.1)};
+/* label declutter: when zoomed in, show a label only if it does not overlap a more important one (selected first, then bigger actors); hovering always shows a label */
+function declutter(){const gw=$('gw');if(!gw)return;const mks=[...gw.querySelectorAll('.mk')];mks.forEach(m=>m.classList.remove('nolab'));if(!gw.classList.contains('near'))return;
+  const hid=m=>{for(let n=m;n&&n!==gw;n=n.parentElement){const st=n.style;if(st&&(st.display==='none'||st.visibility==='hidden'||st.opacity==='0'))return true}return false};
+  const items=mks.map(m=>({m,r:m.getBoundingClientRect(),w:(m.classList.contains('on')?1e6:0)+(+m.dataset.sz||1)})).filter(o=>o.r.width>0&&!hid(o.m)).sort((a,b)=>b.w-a.w);
+  const placed=[];for(const o of items){const r=o.r;const hit=placed.some(q=>r.left<q.right+3&&r.right+3>q.left&&r.top<q.bottom+2&&r.bottom+2>q.top);if(hit)o.m.classList.add('nolab');else placed.push(r)}}
+let dcKey='';setInterval(()=>{if(!globe||document.hidden)return;const pv=globe.pointOfView();const key=[pv.lat,pv.lng,pv.altitude].map(v=>Math.round(v*40)).join()+'|'+sel+'|'+document.querySelectorAll('#globe .mk').length;if(key===dcKey)return;dcKey=key;declutter()},300);
 const stopSpin=()=>{if(globe)globe.controls().autoRotate=false};
 $('zin').addEventListener('click',()=>zm(.6));$('zout').addEventListener('click',()=>zm(1.6));
 function zm(f){if(!globe)return;stopSpin();const p=globe.pointOfView();globe.pointOfView({altitude:Math.min(4,Math.max(.08,p.altitude*f))},reduce?0:300);setTimeout(lab,350)}

@@ -41,13 +41,14 @@ $('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();drawGl
 document.addEventListener('click',e=>{const b=e.target.closest('[data-pick]');if(b){pick(b.dataset.pick);$('globe').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})}});
 
 function tags(a){return`<span class="tags">${(a.roles||[]).filter(r=>COLORS[r]).map(r=>`<span class="tag" style="background:${COLORS[r]}">${esc(roleName(r))}</span>`).join('')}</span>`}
-function pick(id){sel=id;renderDetail();drawGlobe();const a=byId()[id];if(a&&globe){const p=pos(a);stopSpin();globe.pointOfView({lat:p.lat,lng:p.lng,altitude:.5},reduce?0:900);setTimeout(lab,950)}}
+function pick(id){sel=id;popOpen=true;renderDetail();drawGlobe();const a=byId()[id];if(a&&globe){const p=pos(a);stopSpin();globe.pointOfView({lat:p.lat,lng:p.lng,altitude:.5},reduce?0:900);setTimeout(lab,950)}}
 function renderDetail(){
-  const a=byId()[sel];if(!a){$('detail').innerHTML=`<p class="meta">${esc(t('pickHint'))}</p>`;return}
+  const a=byId()[sel];if(!a){renderPop(null);$('detail').innerHTML=`<p class="meta">${esc(t('pickHint'))}</p>`;return}
   const m=byId();const ties=S.links.filter(l=>(l.from===a.id||l.to===a.id)&&!m[l.from===a.id?l.to:l.from]?.internal);
   const mets=S.metrics.filter(x=>x.actor===a.id).sort((x,y)=>String(y.period).localeCompare(String(x.period)));
   const evs=S.events.filter(e=>(e.actors||[]).includes(a.id)).sort((x,y)=>String(y.date).localeCompare(String(x.date))).slice(0,4);
   const w=safe(a.web);
+  renderPop(a,w);
   $('detail').innerHTML=`<h3>${esc(a.name)}</h3><p class="meta">${esc([tx(a,'city'),tx(a,'country')].filter(Boolean).join(', '))}${a.founded?' · '+esc(t('founded'))+' '+esc(a.founded):''}${a.listed?' · '+esc(tx(a,'listed')):''}</p>${tags(a)}<p>${esc(tx(a,'desc'))}</p>${w||safe(a.learn)?`<p class="links">${w?`<a href="${esc(w)}" target="_blank" rel="noopener">${esc(t('web'))} ↗</a>`:''}${safe(a.learn)?`<a href="${esc(a.learn)}" target="_blank" rel="noopener">${esc(t('course'))} ↗</a>`:''}</p>`:''}
   ${mets.length?`<div><b>${esc(t('numbers'))}</b>${mets.map(x=>`<div class="tie"><span>${esc(tx(x,'label')||x.metric)} (${esc(tx(x,'period'))})</span><b style="margin-left:auto">${fmt(x.value,tx(x,'unit'))}</b></div>`).join('')}</div>`:''}
   ${ties.length?`<div><b>${esc(t('ties'))}</b>${ties.map(l=>{const o=m[l.from===a.id?l.to:l.from];return o?`<div class="tie"><span>${esc(tx(l,'label')||l.type)}</span><button class="linkbtn" data-pick="${esc(o.id)}" style="margin-left:auto">${esc(o.name)}</button></div>`:''}).join('')}</div>`:''}
@@ -612,3 +613,17 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-jl]');if(b
 /* desktop scroll cue: hide once the visitor scrolls, show again back at the top */
 (()=>{const c=document.getElementById('scrollcue');if(!c)return;const f=()=>c.classList.toggle('gone',scrollY>120);addEventListener('scroll',f,{passive:true});f();
 c.addEventListener('click',e=>{const tg=document.getElementById('tiles');if(tg){e.preventDefault();tg.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}})})();
+
+/* company popup on the globe: opens next to the picked name (the camera centres on it), closable */
+let popOpen=false;
+function renderPop(a,w){
+  let p=document.getElementById('gpop');
+  if(!p){const gw=document.getElementById('gw');if(!gw)return;p=document.createElement('div');p.id='gpop';p.className='gpop';p.setAttribute('role','dialog');p.hidden=true;gw.append(p);
+    p.addEventListener('click',e=>{if(e.target.closest('.gpx')){popOpen=false;p.hidden=true;return}
+      if(e.target.closest('.gpm')){popOpen=false;p.hidden=true;const d=document.getElementById('detail');if(d)d.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})}});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){popOpen=false;p.hidden=true}})}
+  if(!a||!popOpen){p.hidden=true;return}
+  p.setAttribute('aria-label',a.name);
+  p.innerHTML=`<button type="button" class="gpx" aria-label="${esc(t('popClose'))}" title="${esc(t('popClose'))}">×</button><h3>${esc(a.name)}</h3><p class="meta">${esc([tx(a,'city'),tx(a,'country')].filter(Boolean).join(', '))}${a.founded?' · '+esc(t('founded'))+' '+esc(a.founded):''}</p>${tags(a)}<p class="gpd">${esc(tx(a,'desc'))}</p><div class="gpl">${w?`<a href="${esc(w)}" target="_blank" rel="noopener">${esc(t('web'))} ↗</a>`:''}<button type="button" class="gpm">${esc(t('popMore'))}</button></div>`;
+  p.hidden=false;
+}

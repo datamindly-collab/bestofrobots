@@ -154,3 +154,38 @@ body.page-home .scrollcue.gone{opacity:0;visibility:hidden;pointer-events:none}
 }
 @keyframes cuebob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
 @media(prefers-reduced-motion:reduce){.scrollcue{animation:none!important}}
+
+/* company popup on the globe */
+.gpop{position:absolute;z-index:5;left:calc(50% + 22px);top:calc(50% - 30px);width:min(320px,calc(50% - 40px));max-height:calc(50% + 10px);overflow:auto;
+  background:rgba(14,13,11,.96);border:1px solid var(--acc);border-radius:14px;padding:14px 16px 12px;box-shadow:0 12px 36px rgba(0,0,0,.6);animation:qin .25s ease}
+.gpop[hidden]{display:none}
+.gpop h3{margin:0 26px 2px 0;font:600 22px "Cormorant Garamond",serif;color:var(--ink);line-height:1.15}
+.gpop .meta{margin:0 0 6px;font-size:13px;color:var(--mut)}
+.gpop .gpd{margin:8px 0;font-size:14px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.gpop .gpl{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px}
+.gpop .gpl a{color:var(--acc)}
+.gpop .gpm{background:none;border:0;padding:6px 0;color:var(--acc);font:600 14px Inter,sans-serif;cursor:pointer;text-decoration:underline;text-underline-offset:3px;min-height:36px}
+.gpop .gpx{position:absolute;top:6px;right:6px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#000;color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.gpop .gpx:hover{border-color:var(--acc);color:var(--acc)}
+
+@media(max-width:900px){
+  /* popup: a card in the lower half of the globe, right under the centred name */
+  .gpop{left:10px;right:10px;width:auto;top:auto;bottom:10px;max-height:calc(50% - 26px)}
+  /* mobile order: title → globe → intro, languages and date → filters */
+  header.hero{display:flex;flex-direction:column}
+  header.hero .top,header.hero .top>div:first-child,header.hero .map{display:contents}
+  header.hero .eyebrow{order:1}header.hero h1{order:2;margin-bottom:12px}
+  header.hero .gwrap{order:3;margin:0 calc(-1 * max(5vw,16px));height:min(56vh,480px);min-height:320px}
+  header.hero .top .lead{order:4;margin-top:14px}
+  header.hero .side{order:5;align-items:flex-start;margin:12px 0 14px}
+  header.hero .panel{order:6}
+  /* a vertical swipe on the globe scrolls the page; a sideways swipe still spins it */
+  #globe,#globe canvas{touch-action:pan-y!important}
+  /* scroll cue on mobile: a round pulsing arrow */
+  body.page-home .scrollcue{display:flex;align-items:center;justify-content:center;position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));z-index:20;
+    width:52px;height:52px;padding:0;border-radius:50%;background:var(--acc);color:#000;text-decoration:none;font-size:0;
+    box-shadow:0 6px 22px rgba(0,0,0,.6);transform:translateX(-50%);animation:cuepulse 1.6s ease-in-out infinite;transition:opacity .3s,visibility .3s}
+  body.page-home .scrollcue::after{content:"↓";font:700 24px Inter,sans-serif}
+  body.page-home .scrollcue.gone{opacity:0;visibility:hidden;pointer-events:none}
+}
+@keyframes cuepulse{0%,100%{transform:translate(-50%,0);box-shadow:0 6px 22px rgba(0,0,0,.6),0 0 0 0 rgba(216,189,122,.55)}50%{transform:translate(-50%,6px);box-shadow:0 6px 22px rgba(0,0,0,.6),0 0 0 12px rgba(216,189,122,0)}}

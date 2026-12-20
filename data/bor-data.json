@@ -6225,6 +6225,3606 @@
      "desc": "瓦伦西亚信息技术研究所（REDIT成员）；与UPV的ai2和CIGIP团队共同开发示教编程机器人AI-PRISM。"
     }
    }
+  },
+  {
+   "id": "ati",
+   "city": "Apex",
+   "country": "USA",
+   "desc": "Ipari és robotikai erő-nyomaték érzékelők",
+   "lat": 35.73,
+   "lng": -78.85,
+   "name": "ATI Industrial Automation",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Apex",
+     "country": "United States",
+     "desc": "Industrial and robotic force-torque sensors"
+    },
+    "es": {
+     "city": "Apex",
+     "country": "Estados Unidos",
+     "desc": "Sensores de fuerza-par industriales y robóticos"
+    },
+    "de": {
+     "city": "Apex",
+     "country": "Vereinigte Staaten",
+     "desc": "Industrielle Kraft-Momenten-Sensoren"
+    },
+    "fr": {
+     "city": "Apex",
+     "country": "États-Unis",
+     "desc": "Capteurs force-couple industriels et robotiques"
+    },
+    "pt": {
+     "city": "Apex",
+     "country": "Estados Unidos",
+     "desc": "Sensores de força-torque industriais e robóticos"
+    },
+    "zh": {
+     "city": "艾派克斯",
+     "country": "美国",
+     "desc": "工业与机器人力/力矩传感器"
+    }
+   }
+  },
+  {
+   "id": "allonic",
+   "city": "Budapest",
+   "country": "Magyarország",
+   "desc": "3D szövéssel gyártott, ínvezérelt robotkéz és robottest",
+   "lat": 47.5,
+   "lng": 19.04,
+   "name": "Allonic",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Budapest",
+     "country": "Hungary",
+     "desc": "3D-woven, tendon-driven robot hand and body"
+    },
+    "es": {
+     "city": "Budapest",
+     "country": "Hungría",
+     "desc": "Mano y cuerpo robóticos tejidos en 3D, accionados por tendones"
+    },
+    "de": {
+     "city": "Budapest",
+     "country": "Ungarn",
+     "desc": "3D-gewebte, sehnengetriebene Roboterhand und -körper"
+    },
+    "fr": {
+     "city": "Budapest",
+     "country": "Hongrie",
+     "desc": "Main et corps robotiques tissés en 3D, à tendons"
+    },
+    "pt": {
+     "city": "Budapeste",
+     "country": "Hungria",
+     "desc": "Mão e corpo robóticos tecidos em 3D, acionados por tendões"
+    },
+    "zh": {
+     "city": "布达佩斯",
+     "country": "匈牙利",
+     "desc": "3D编织、腱驱动的机器人手与身体"
+    }
+   }
+  },
+  {
+   "id": "analogdevices",
+   "city": "Wilmington",
+   "country": "USA",
+   "desc": "Precíziós jelátvitel, motorvezérlés, robotbuszok",
+   "lat": 42.55,
+   "lng": -71.17,
+   "name": "Analog Devices",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Wilmington",
+     "country": "United States",
+     "desc": "Precision signal chains, motor control, robot buses"
+    },
+    "es": {
+     "city": "Wilmington",
+     "country": "Estados Unidos",
+     "desc": "Cadenas de señal de precisión, control de motor, buses"
+    },
+    "de": {
+     "city": "Wilmington",
+     "country": "Vereinigte Staaten",
+     "desc": "Präzise Signalketten, Motorsteuerung, Roboterbusse"
+    },
+    "fr": {
+     "city": "Wilmington",
+     "country": "États-Unis",
+     "desc": "Chaînes de signal de précision, commande moteur, bus robotiques"
+    },
+    "pt": {
+     "city": "Wilmington",
+     "country": "Estados Unidos",
+     "desc": "Cadeias de sinal de precisão, controle de motor, barramentos"
+    },
+    "zh": {
+     "city": "威尔明顿",
+     "country": "美国",
+     "desc": "精密信号链、电机控制与机器人总线"
+    }
+   }
+  },
+  {
+   "id": "archetypeai",
+   "city": "Palo Alto",
+   "country": "USA",
+   "desc": "Szenzoradatokból épülő fizikai memória",
+   "lat": 37.44,
+   "lng": -122.14,
+   "name": "Archetype AI",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Palo Alto",
+     "country": "United States",
+     "desc": "Physical memory built from live sensor data"
+    },
+    "es": {
+     "city": "Palo Alto",
+     "country": "Estados Unidos",
+     "desc": "Memoria física construida con datos de sensores"
+    },
+    "de": {
+     "city": "Palo Alto",
+     "country": "Vereinigte Staaten",
+     "desc": "Physisches Gedächtnis aus Live-Sensordaten"
+    },
+    "fr": {
+     "city": "Palo Alto",
+     "country": "États-Unis",
+     "desc": "Mémoire physique construite à partir des capteurs"
+    },
+    "pt": {
+     "city": "Palo Alto",
+     "country": "Estados Unidos",
+     "desc": "Memória física construída com dados de sensores"
+    },
+    "zh": {
+     "city": "帕洛阿尔托",
+     "country": "美国",
+     "desc": "基于实时传感数据的物理记忆"
+    }
+   }
+  },
+  {
+   "id": "balluff",
+   "city": "Neuhausen a.d.F.",
+   "country": "Németország",
+   "desc": "Pozíció- és távolságérzékelők",
+   "lat": 48.68,
+   "lng": 9.27,
+   "name": "Balluff",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Neuhausen a.d.F.",
+     "country": "Germany",
+     "desc": "Position and distance sensors"
+    },
+    "es": {
+     "city": "Neuhausen a.d.F.",
+     "country": "Alemania",
+     "desc": "Sensores de posición y distancia"
+    },
+    "de": {
+     "city": "Neuhausen a.d.F.",
+     "country": "Deutschland",
+     "desc": "Positions- und Abstandssensoren"
+    },
+    "fr": {
+     "city": "Neuhausen a.d.F.",
+     "country": "Allemagne",
+     "desc": "Capteurs de position et de distance"
+    },
+    "pt": {
+     "city": "Neuhausen a.d.F.",
+     "country": "Alemanha",
+     "desc": "Sensores de posição e distância"
+    },
+    "zh": {
+     "city": "诺伊豪森",
+     "country": "德国",
+     "desc": "位置与距离传感器"
+    }
+   }
+  },
+  {
+   "id": "boschsensortec",
+   "city": "Reutlingen",
+   "country": "Németország",
+   "desc": "Precíziós MEMS gyorsulásmérők és giroszkópok",
+   "lat": 48.49,
+   "lng": 9.2,
+   "name": "Bosch Sensortec",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Reutlingen",
+     "country": "Germany",
+     "desc": "Precision MEMS accelerometers and gyroscopes"
+    },
+    "es": {
+     "city": "Reutlingen",
+     "country": "Alemania",
+     "desc": "Acelerómetros y giroscopios MEMS de precisión"
+    },
+    "de": {
+     "city": "Reutlingen",
+     "country": "Deutschland",
+     "desc": "Präzise MEMS-Beschleunigungssensoren und Gyroskope"
+    },
+    "fr": {
+     "city": "Reutlingen",
+     "country": "Allemagne",
+     "desc": "Accéléromètres et gyroscopes MEMS de précision"
+    },
+    "pt": {
+     "city": "Reutlingen",
+     "country": "Alemanha",
+     "desc": "Acelerômetros e giroscópios MEMS de precisão"
+    },
+    "zh": {
+     "city": "罗伊特林根",
+     "country": "德国",
+     "desc": "精密MEMS加速度计与陀螺仪"
+    }
+   }
+  },
+  {
+   "id": "botasystems",
+   "city": "Zürich",
+   "country": "Svájc",
+   "desc": "Többtengelyes erő-nyomaték szenzorok csuklóba, bokába",
+   "lat": 47.38,
+   "lng": 8.54,
+   "name": "Bota Systems",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Zurich",
+     "country": "Switzerland",
+     "desc": "Multi-axis force-torque sensors for wrists and ankles"
+    },
+    "es": {
+     "city": "Zúrich",
+     "country": "Suiza",
+     "desc": "Sensores de fuerza-par multieje para muñecas y tobillos"
+    },
+    "de": {
+     "city": "Zürich",
+     "country": "Schweiz",
+     "desc": "Mehrachsige Kraft-Momenten-Sensoren für Handgelenk und Knöchel"
+    },
+    "fr": {
+     "city": "Zurich",
+     "country": "Suisse",
+     "desc": "Capteurs force-couple multi-axes pour poignets et chevilles"
+    },
+    "pt": {
+     "city": "Zurique",
+     "country": "Suíça",
+     "desc": "Sensores de força-torque multieixo para pulsos e tornozelos"
+    },
+    "zh": {
+     "city": "苏黎世",
+     "country": "瑞士",
+     "desc": "用于手腕和脚踝的多轴力/力矩传感器"
+    }
+   }
+  },
+  {
+   "id": "catl",
+   "city": "Ningde",
+   "country": "Kína",
+   "desc": "Nagy energiasűrűségű lítiumion- és szilárdtest-cellák",
+   "lat": 26.66,
+   "lng": 119.55,
+   "name": "CATL",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Ningde",
+     "country": "China",
+     "desc": "High energy-density lithium-ion and solid-state cells"
+    },
+    "es": {
+     "city": "Ningde",
+     "country": "China",
+     "desc": "Celdas de ion de litio y de estado sólido de alta densidad"
+    },
+    "de": {
+     "city": "Ningde",
+     "country": "China",
+     "desc": "Lithium-Ionen- und Festkörperzellen mit hoher Energiedichte"
+    },
+    "fr": {
+     "city": "Ningde",
+     "country": "Chine",
+     "desc": "Cellules lithium-ion et à l’état solide à haute densité"
+    },
+    "pt": {
+     "city": "Ningde",
+     "country": "China",
+     "desc": "Células de íon-lítio e estado sólido de alta densidade"
+    },
+    "zh": {
+     "city": "宁德",
+     "country": "中国",
+     "desc": "高能量密度锂离子与固态电芯"
+    }
+   }
+  },
+  {
+   "id": "samsungsdi",
+   "city": "Yongin",
+   "country": "Dél-Korea",
+   "desc": "Nagy energiasűrűségű lítiumion- és szilárdtest-cellák",
+   "lat": 37.24,
+   "lng": 127.18,
+   "name": "Samsung SDI",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Yongin",
+     "country": "South Korea",
+     "desc": "High energy-density lithium-ion and solid-state cells"
+    },
+    "es": {
+     "city": "Yongin",
+     "country": "Corea del Sur",
+     "desc": "Celdas de ion de litio y de estado sólido de alta densidad"
+    },
+    "de": {
+     "city": "Yongin",
+     "country": "Südkorea",
+     "desc": "Lithium-Ionen- und Festkörperzellen mit hoher Energiedichte"
+    },
+    "fr": {
+     "city": "Yongin",
+     "country": "Corée du Sud",
+     "desc": "Cellules lithium-ion et à l’état solide à haute densité"
+    },
+    "pt": {
+     "city": "Yongin",
+     "country": "Coreia do Sul",
+     "desc": "Células de íon-lítio e estado sólido de alta densidade"
+    },
+    "zh": {
+     "city": "龙仁",
+     "country": "韩国",
+     "desc": "高能量密度锂离子与固态电芯"
+    }
+   }
+  },
+  {
+   "id": "panasonic",
+   "city": "Oszaka",
+   "country": "Japán",
+   "desc": "Nagy energiasűrűségű lítiumion- és szilárdtest-cellák",
+   "lat": 34.69,
+   "lng": 135.5,
+   "name": "Panasonic",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Osaka",
+     "country": "Japan",
+     "desc": "High energy-density lithium-ion and solid-state cells"
+    },
+    "es": {
+     "city": "Osaka",
+     "country": "Japón",
+     "desc": "Celdas de ion de litio y de estado sólido de alta densidad"
+    },
+    "de": {
+     "city": "Osaka",
+     "country": "Japan",
+     "desc": "Lithium-Ionen- und Festkörperzellen mit hoher Energiedichte"
+    },
+    "fr": {
+     "city": "Osaka",
+     "country": "Japon",
+     "desc": "Cellules lithium-ion et à l’état solide à haute densité"
+    },
+    "pt": {
+     "city": "Osaka",
+     "country": "Japão",
+     "desc": "Células de íon-lítio e estado sólido de alta densidade"
+    },
+    "zh": {
+     "city": "大阪",
+     "country": "日本",
+     "desc": "高能量密度锂离子与固态电芯"
+    }
+   }
+  },
+  {
+   "id": "covariant",
+   "city": "Emeryville",
+   "country": "USA",
+   "desc": "Ipari manipulációs és látás-nyelv modellek",
+   "lat": 37.83,
+   "lng": -122.29,
+   "name": "Covariant",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Emeryville",
+     "country": "United States",
+     "desc": "Industrial manipulation and vision-language models"
+    },
+    "es": {
+     "city": "Emeryville",
+     "country": "Estados Unidos",
+     "desc": "Modelos industriales de manipulación y visión-lenguaje"
+    },
+    "de": {
+     "city": "Emeryville",
+     "country": "Vereinigte Staaten",
+     "desc": "Industrielle Manipulations- und Vision-Language-Modelle"
+    },
+    "fr": {
+     "city": "Emeryville",
+     "country": "États-Unis",
+     "desc": "Modèles industriels de manipulation et vision-langage"
+    },
+    "pt": {
+     "city": "Emeryville",
+     "country": "Estados Unidos",
+     "desc": "Modelos industriais de manipulação e visão-linguagem"
+    },
+    "zh": {
+     "city": "埃默里维尔",
+     "country": "美国",
+     "desc": "工业操作与视觉-语言模型"
+    }
+   }
+  },
+  {
+   "id": "ewellix",
+   "city": "Göteborg",
+   "country": "Svédország",
+   "desc": "Bolygógörgős orsók lábízületekhez",
+   "lat": 57.71,
+   "lng": 11.97,
+   "name": "Ewellix (Schaeffler)",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Gothenburg",
+     "country": "Sweden",
+     "desc": "Planetary roller screws for leg joints"
+    },
+    "es": {
+     "city": "Gotemburgo",
+     "country": "Suecia",
+     "desc": "Husillos de rodillos planetarios para piernas"
+    },
+    "de": {
+     "city": "Göteborg",
+     "country": "Schweden",
+     "desc": "Planetenrollengewindetriebe für Beingelenke"
+    },
+    "fr": {
+     "city": "Göteborg",
+     "country": "Suède",
+     "desc": "Vis à rouleaux satellites pour les jambes"
+    },
+    "pt": {
+     "city": "Gotemburgo",
+     "country": "Suécia",
+     "desc": "Fusos de roletes planetários para pernas"
+    },
+    "zh": {
+     "city": "哥德堡",
+     "country": "瑞典",
+     "desc": "用于腿部关节的行星滚柱丝杠"
+    }
+   }
+  },
+  {
+   "id": "faulhaber",
+   "city": "Schönaich",
+   "country": "Németország",
+   "desc": "Miniatűr motorok és hajtóművek robotkezekhez",
+   "lat": 48.65,
+   "lng": 9.06,
+   "name": "FAULHABER",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Schönaich",
+     "country": "Germany",
+     "desc": "Miniature motors and gearheads for robot hands"
+    },
+    "es": {
+     "city": "Schönaich",
+     "country": "Alemania",
+     "desc": "Motores y reductores miniatura para manos robóticas"
+    },
+    "de": {
+     "city": "Schönaich",
+     "country": "Deutschland",
+     "desc": "Miniaturmotoren und Getriebe für Roboterhände"
+    },
+    "fr": {
+     "city": "Schönaich",
+     "country": "Allemagne",
+     "desc": "Moteurs et réducteurs miniatures pour mains robotiques"
+    },
+    "pt": {
+     "city": "Schönaich",
+     "country": "Alemanha",
+     "desc": "Motores e redutores em miniatura para mãos robóticas"
+    },
+    "zh": {
+     "city": "舍奈希",
+     "country": "德国",
+     "desc": "用于机器人手的微型电机与减速器"
+    }
+   }
+  },
+  {
+   "id": "fieldai",
+   "city": "Mission Viejo",
+   "country": "USA",
+   "desc": "Kockázattudatos terepi mozgástervezés",
+   "lat": 33.6,
+   "lng": -117.67,
+   "name": "Field AI",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Mission Viejo",
+     "country": "United States",
+     "desc": "Risk-aware field navigation and planning"
+    },
+    "es": {
+     "city": "Mission Viejo",
+     "country": "Estados Unidos",
+     "desc": "Planeación de movimiento en campo consciente del riesgo"
+    },
+    "de": {
+     "city": "Mission Viejo",
+     "country": "Vereinigte Staaten",
+     "desc": "Risikobewusste Bewegungsplanung im Gelände"
+    },
+    "fr": {
+     "city": "Mission Viejo",
+     "country": "États-Unis",
+     "desc": "Planification de mouvement sur le terrain tenant compte du risque"
+    },
+    "pt": {
+     "city": "Mission Viejo",
+     "country": "Estados Unidos",
+     "desc": "Planejamento de movimento em campo com consciência de risco"
+    },
+    "zh": {
+     "city": "米慎维耶荷",
+     "country": "美国",
+     "desc": "风险感知的野外运动规划"
+    }
+   }
+  },
+  {
+   "id": "gelsight",
+   "city": "Waltham",
+   "country": "USA",
+   "desc": "Optikai, nagy felbontású tapintásérzékelők",
+   "lat": 42.38,
+   "lng": -71.24,
+   "name": "GelSight",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Waltham",
+     "country": "United States",
+     "desc": "Optical, high-resolution tactile sensors"
+    },
+    "es": {
+     "city": "Waltham",
+     "country": "Estados Unidos",
+     "desc": "Sensores táctiles ópticos de alta resolución"
+    },
+    "de": {
+     "city": "Waltham",
+     "country": "Vereinigte Staaten",
+     "desc": "Optische, hochauflösende Tastsensoren"
+    },
+    "fr": {
+     "city": "Waltham",
+     "country": "États-Unis",
+     "desc": "Capteurs tactiles optiques haute résolution"
+    },
+    "pt": {
+     "city": "Waltham",
+     "country": "Estados Unidos",
+     "desc": "Sensores táteis ópticos de alta resolução"
+    },
+    "zh": {
+     "city": "沃尔瑟姆",
+     "country": "美国",
+     "desc": "光学高分辨率触觉传感器"
+    }
+   }
+  },
+  {
+   "id": "deepmind",
+   "city": "London",
+   "country": "Egyesült Királyság",
+   "desc": "Gemini Robotics alapmodellek",
+   "lat": 51.51,
+   "lng": -0.13,
+   "name": "Google DeepMind",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "London",
+     "country": "United Kingdom",
+     "desc": "Gemini Robotics foundation models"
+    },
+    "es": {
+     "city": "Londres",
+     "country": "Reino Unido",
+     "desc": "Modelos fundacionales Gemini Robotics"
+    },
+    "de": {
+     "city": "London",
+     "country": "Vereinigtes Königreich",
+     "desc": "Gemini-Robotics-Basismodelle"
+    },
+    "fr": {
+     "city": "Londres",
+     "country": "Royaume-Uni",
+     "desc": "Modèles de fondation Gemini Robotics"
+    },
+    "pt": {
+     "city": "Londres",
+     "country": "Reino Unido",
+     "desc": "Modelos de fundação Gemini Robotics"
+    },
+    "zh": {
+     "city": "伦敦",
+     "country": "英国",
+     "desc": "Gemini Robotics基础模型"
+    }
+   }
+  },
+  {
+   "id": "heidenhain",
+   "city": "Traunreut",
+   "country": "Németország",
+   "desc": "Nagy pontosságú szög- és forgásjeladók",
+   "lat": 47.96,
+   "lng": 12.6,
+   "name": "HEIDENHAIN",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Traunreut",
+     "country": "Germany",
+     "desc": "High-precision angle and rotary encoders"
+    },
+    "es": {
+     "city": "Traunreut",
+     "country": "Alemania",
+     "desc": "Encoders angulares y rotativos de alta precisión"
+    },
+    "de": {
+     "city": "Traunreut",
+     "country": "Deutschland",
+     "desc": "Hochgenaue Winkel- und Drehgeber"
+    },
+    "fr": {
+     "city": "Traunreut",
+     "country": "Allemagne",
+     "desc": "Codeurs angulaires et rotatifs de haute précision"
+    },
+    "pt": {
+     "city": "Traunreut",
+     "country": "Alemanha",
+     "desc": "Encoders angulares e rotativos de alta precisão"
+    },
+    "zh": {
+     "city": "特劳恩罗伊特",
+     "country": "德国",
+     "desc": "高精度角度与旋转编码器"
+    }
+   }
+  },
+  {
+   "id": "hesai",
+   "city": "Sanghaj",
+   "country": "Kína",
+   "desc": "Kompakt 3D LiDAR-ok fejbe és törzsbe",
+   "lat": 31.23,
+   "lng": 121.47,
+   "name": "Hesai",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Shanghai",
+     "country": "China",
+     "desc": "Compact 3D LiDARs for head and torso"
+    },
+    "es": {
+     "city": "Shanghái",
+     "country": "China",
+     "desc": "LiDAR 3D compactos para cabeza y torso"
+    },
+    "de": {
+     "city": "Shanghai",
+     "country": "China",
+     "desc": "Kompakte 3D-LiDARs für Kopf und Rumpf"
+    },
+    "fr": {
+     "city": "Shanghai",
+     "country": "Chine",
+     "desc": "LiDAR 3D compacts pour tête et torse"
+    },
+    "pt": {
+     "city": "Xangai",
+     "country": "China",
+     "desc": "LiDAR 3D compactos para cabeça e tronco"
+    },
+    "zh": {
+     "city": "上海",
+     "country": "中国",
+     "desc": "用于头部与躯干的紧凑型3D激光雷达"
+    }
+   }
+  },
+  {
+   "id": "robosense",
+   "city": "Sencsen",
+   "country": "Kína",
+   "desc": "Kompakt 3D LiDAR-ok fejbe és törzsbe",
+   "lat": 22.54,
+   "lng": 114.06,
+   "name": "RoboSense",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Shenzhen",
+     "country": "China",
+     "desc": "Compact 3D LiDARs for head and torso"
+    },
+    "es": {
+     "city": "Shenzhen",
+     "country": "China",
+     "desc": "LiDAR 3D compactos para cabeza y torso"
+    },
+    "de": {
+     "city": "Shenzhen",
+     "country": "China",
+     "desc": "Kompakte 3D-LiDARs für Kopf und Rumpf"
+    },
+    "fr": {
+     "city": "Shenzhen",
+     "country": "Chine",
+     "desc": "LiDAR 3D compacts pour tête et torse"
+    },
+    "pt": {
+     "city": "Shenzhen",
+     "country": "China",
+     "desc": "LiDAR 3D compactos para cabeça e tronco"
+    },
+    "zh": {
+     "city": "深圳",
+     "country": "中国",
+     "desc": "用于头部与躯干的紧凑型3D激光雷达"
+    }
+   }
+  },
+  {
+   "id": "livox",
+   "city": "Sencsen",
+   "country": "Kína",
+   "desc": "Kompakt 3D LiDAR-ok fejbe és törzsbe",
+   "lat": 22.54,
+   "lng": 114.06,
+   "name": "Livox",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Shenzhen",
+     "country": "China",
+     "desc": "Compact 3D LiDARs for head and torso"
+    },
+    "es": {
+     "city": "Shenzhen",
+     "country": "China",
+     "desc": "LiDAR 3D compactos para cabeza y torso"
+    },
+    "de": {
+     "city": "Shenzhen",
+     "country": "China",
+     "desc": "Kompakte 3D-LiDARs für Kopf und Rumpf"
+    },
+    "fr": {
+     "city": "Shenzhen",
+     "country": "Chine",
+     "desc": "LiDAR 3D compacts pour tête et torse"
+    },
+    "pt": {
+     "city": "Shenzhen",
+     "country": "China",
+     "desc": "LiDAR 3D compactos para cabeça e tronco"
+    },
+    "zh": {
+     "city": "深圳",
+     "country": "中国",
+     "desc": "用于头部与躯干的紧凑型3D激光雷达"
+    }
+   }
+  },
+  {
+   "id": "horizonrobotics",
+   "city": "Peking",
+   "country": "Kína",
+   "desc": "Beágyazott AI-processzorok",
+   "lat": 39.9,
+   "lng": 116.4,
+   "name": "Horizon Robotics",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Beijing",
+     "country": "China",
+     "desc": "Embedded AI processors"
+    },
+    "es": {
+     "city": "Pekín",
+     "country": "China",
+     "desc": "Procesadores de IA embebidos"
+    },
+    "de": {
+     "city": "Peking",
+     "country": "China",
+     "desc": "Eingebettete KI-Prozessoren"
+    },
+    "fr": {
+     "city": "Pékin",
+     "country": "Chine",
+     "desc": "Processeurs d’IA embarqués"
+    },
+    "pt": {
+     "city": "Pequim",
+     "country": "China",
+     "desc": "Processadores de IA embarcados"
+    },
+    "zh": {
+     "city": "北京",
+     "country": "中国",
+     "desc": "嵌入式AI处理器"
+    }
+   }
+  },
+  {
+   "id": "infineon",
+   "city": "Neubiberg",
+   "country": "Németország",
+   "desc": "Vezérlőchipek, teljesítményelektronika, szenzorok",
+   "lat": 48.08,
+   "lng": 11.66,
+   "name": "Infineon Technologies",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Neubiberg",
+     "country": "Germany",
+     "desc": "Control chips, power electronics, sensors"
+    },
+    "es": {
+     "city": "Neubiberg",
+     "country": "Alemania",
+     "desc": "Chips de control, electrónica de potencia, sensores"
+    },
+    "de": {
+     "city": "Neubiberg",
+     "country": "Deutschland",
+     "desc": "Steuerchips, Leistungselektronik, Sensoren"
+    },
+    "fr": {
+     "city": "Neubiberg",
+     "country": "Allemagne",
+     "desc": "Puces de contrôle, électronique de puissance, capteurs"
+    },
+    "pt": {
+     "city": "Neubiberg",
+     "country": "Alemanha",
+     "desc": "Chips de controle, eletrônica de potência, sensores"
+    },
+    "zh": {
+     "city": "新比贝格",
+     "country": "德国",
+     "desc": "控制芯片、功率电子与传感器"
+    }
+   }
+  },
+  {
+   "id": "inspirerobots",
+   "city": "Peking",
+   "country": "Kína",
+   "desc": "Kompakt, erőszabályozott többujjas kezek",
+   "lat": 39.9,
+   "lng": 116.4,
+   "name": "Inspire-Robots",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Beijing",
+     "country": "China",
+     "desc": "Compact, force-controlled multi-finger hands"
+    },
+    "es": {
+     "city": "Pekín",
+     "country": "China",
+     "desc": "Manos multidedo compactas con control de fuerza"
+    },
+    "de": {
+     "city": "Peking",
+     "country": "China",
+     "desc": "Kompakte, kraftgeregelte Mehrfingerhände"
+    },
+    "fr": {
+     "city": "Pékin",
+     "country": "Chine",
+     "desc": "Mains multidoigts compactes à contrôle d’effort"
+    },
+    "pt": {
+     "city": "Pequim",
+     "country": "China",
+     "desc": "Mãos multidedos compactas com controle de força"
+    },
+    "zh": {
+     "city": "北京",
+     "country": "中国",
+     "desc": "紧凑型力控多指手"
+    }
+   }
+  },
+  {
+   "id": "realsense",
+   "city": "Cupertino",
+   "country": "USA",
+   "desc": "Sztereó és RGB-D mélységkamerák",
+   "lat": 37.32,
+   "lng": -122.03,
+   "name": "Intel RealSense",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Cupertino",
+     "country": "United States",
+     "desc": "Stereo and RGB-D depth cameras"
+    },
+    "es": {
+     "city": "Cupertino",
+     "country": "Estados Unidos",
+     "desc": "Cámaras de profundidad estéreo y RGB-D"
+    },
+    "de": {
+     "city": "Cupertino",
+     "country": "Vereinigte Staaten",
+     "desc": "Stereo- und RGB-D-Tiefenkameras"
+    },
+    "fr": {
+     "city": "Cupertino",
+     "country": "États-Unis",
+     "desc": "Caméras de profondeur stéréo et RGB-D"
+    },
+    "pt": {
+     "city": "Cupertino",
+     "country": "Estados Unidos",
+     "desc": "Câmeras de profundidade estéreo e RGB-D"
+    },
+    "zh": {
+     "city": "库比蒂诺",
+     "country": "美国",
+     "desc": "双目与RGB-D深度相机"
+    }
+   }
+  },
+  {
+   "id": "kollmorgen",
+   "city": "Radford",
+   "country": "USA",
+   "desc": "Keret nélküli motorok humanoid ízületekhez",
+   "lat": 37.13,
+   "lng": -80.58,
+   "name": "Kollmorgen",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Radford",
+     "country": "United States",
+     "desc": "Frameless motors for humanoid joints"
+    },
+    "es": {
+     "city": "Radford",
+     "country": "Estados Unidos",
+     "desc": "Motores sin carcasa para articulaciones"
+    },
+    "de": {
+     "city": "Radford",
+     "country": "Vereinigte Staaten",
+     "desc": "Rahmenlose Motoren für Humanoidgelenke"
+    },
+    "fr": {
+     "city": "Radford",
+     "country": "États-Unis",
+     "desc": "Moteurs sans boîtier pour articulations"
+    },
+    "pt": {
+     "city": "Radford",
+     "country": "Estados Unidos",
+     "desc": "Motores sem carcaça para articulações"
+    },
+    "zh": {
+     "city": "拉德福德",
+     "country": "美国",
+     "desc": "人形机器人关节无框电机"
+    }
+   }
+  },
+  {
+   "id": "linkerbot",
+   "city": "Peking",
+   "country": "Kína",
+   "desc": "Sok szabadsági fokú, szenzoros robotkezek",
+   "lat": 39.9,
+   "lng": 116.4,
+   "name": "Linkerbot",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Beijing",
+     "country": "China",
+     "desc": "High-DOF robot hands with sensors"
+    },
+    "es": {
+     "city": "Pekín",
+     "country": "China",
+     "desc": "Manos robóticas con sensores y muchos GDL"
+    },
+    "de": {
+     "city": "Peking",
+     "country": "China",
+     "desc": "Sensorbestückte Roboterhände mit vielen Freiheitsgraden"
+    },
+    "fr": {
+     "city": "Pékin",
+     "country": "Chine",
+     "desc": "Mains robotiques à capteurs et nombreux DDL"
+    },
+    "pt": {
+     "city": "Pequim",
+     "country": "China",
+     "desc": "Mãos robóticas com sensores e muitos GDL"
+    },
+    "zh": {
+     "city": "北京",
+     "country": "中国",
+     "desc": "高自由度带传感器机器人手"
+    }
+   }
+  },
+  {
+   "id": "maxon",
+   "city": "Sachseln",
+   "country": "Svájc",
+   "desc": "Nagy nyomatéksűrűségű BLDC motorok és hajtóművek",
+   "lat": 46.87,
+   "lng": 8.24,
+   "name": "Maxon Group",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Sachseln",
+     "country": "Switzerland",
+     "desc": "High torque-density BLDC motors and gearheads"
+    },
+    "es": {
+     "city": "Sachseln",
+     "country": "Suiza",
+     "desc": "Motores BLDC de alta densidad de par y reductores"
+    },
+    "de": {
+     "city": "Sachseln",
+     "country": "Schweiz",
+     "desc": "BLDC-Motoren mit hoher Drehmomentdichte und Getriebe"
+    },
+    "fr": {
+     "city": "Sachseln",
+     "country": "Suisse",
+     "desc": "Moteurs BLDC à forte densité de couple et réducteurs"
+    },
+    "pt": {
+     "city": "Sachseln",
+     "country": "Suíça",
+     "desc": "Motores BLDC de alta densidade de torque e redutores"
+    },
+    "zh": {
+     "city": "扎克瑟尔恩",
+     "country": "瑞士",
+     "desc": "高扭矩密度无刷电机与减速器"
+    }
+   }
+  },
+  {
+   "id": "micron",
+   "city": "Boise",
+   "country": "USA",
+   "desc": "Alacsony fogyasztású, nagy sávszélességű memória",
+   "lat": 43.62,
+   "lng": -116.2,
+   "name": "Micron Technology",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Boise",
+     "country": "United States",
+     "desc": "Low-power, high-bandwidth memory"
+    },
+    "es": {
+     "city": "Boise",
+     "country": "Estados Unidos",
+     "desc": "Memoria de bajo consumo y gran ancho de banda"
+    },
+    "de": {
+     "city": "Boise",
+     "country": "Vereinigte Staaten",
+     "desc": "Stromsparender Speicher mit hoher Bandbreite"
+    },
+    "fr": {
+     "city": "Boise",
+     "country": "États-Unis",
+     "desc": "Mémoire basse consommation à large bande passante"
+    },
+    "pt": {
+     "city": "Boise",
+     "country": "Estados Unidos",
+     "desc": "Memória de baixo consumo e alta largura de banda"
+    },
+    "zh": {
+     "city": "博伊西",
+     "country": "美国",
+     "desc": "低功耗高带宽内存"
+    }
+   }
+  },
+  {
+   "id": "molicel",
+   "city": "Taipei",
+   "country": "Tajvan",
+   "desc": "Nagy kisütési áramú hengeres cellák",
+   "lat": 25.03,
+   "lng": 121.56,
+   "name": "Molicel",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Taipei",
+     "country": "Taiwan",
+     "desc": "High-discharge cylindrical cells"
+    },
+    "es": {
+     "city": "Taipei",
+     "country": "Taiwán",
+     "desc": "Celdas cilíndricas de alta descarga"
+    },
+    "de": {
+     "city": "Taipei",
+     "country": "Taiwan",
+     "desc": "Zylindrische Hochstromzellen"
+    },
+    "fr": {
+     "city": "Taipei",
+     "country": "Taïwan",
+     "desc": "Cellules cylindriques à forte décharge"
+    },
+    "pt": {
+     "city": "Taipei",
+     "country": "Taiwan",
+     "desc": "Células cilíndricas de alta descarga"
+    },
+    "zh": {
+     "city": "台北",
+     "country": "台湾",
+     "desc": "高倍率圆柱电芯"
+    }
+   }
+  },
+  {
+   "id": "orcahand",
+   "city": "Zürich",
+   "country": "Svájc",
+   "desc": "Nyílt hardveres, ínvezérelt robotkéz",
+   "lat": 47.38,
+   "lng": 8.54,
+   "name": "ORCA Hand (ETH Zürich)",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Zurich",
+     "country": "Switzerland",
+     "desc": "Open-hardware, tendon-driven robot hand"
+    },
+    "es": {
+     "city": "Zúrich",
+     "country": "Suiza",
+     "desc": "Mano robótica de hardware abierto accionada por tendones"
+    },
+    "de": {
+     "city": "Zürich",
+     "country": "Schweiz",
+     "desc": "Open-Hardware-Roboterhand mit Sehnenantrieb"
+    },
+    "fr": {
+     "city": "Zurich",
+     "country": "Suisse",
+     "desc": "Main robotique open hardware à tendons"
+    },
+    "pt": {
+     "city": "Zurique",
+     "country": "Suíça",
+     "desc": "Mão robótica de hardware aberto acionada por tendões"
+    },
+    "zh": {
+     "city": "苏黎世",
+     "country": "瑞士",
+     "desc": "开源硬件腱驱动机器人手"
+    }
+   }
+  },
+  {
+   "id": "onrobot",
+   "city": "Odense",
+   "country": "Dánia",
+   "desc": "Megfogók és csuklószenzorok (budapesti fejlesztőcsapattal)",
+   "lat": 55.4,
+   "lng": 10.4,
+   "name": "OnRobot",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Odense",
+     "country": "Denmark",
+     "desc": "Grippers and wrist sensors (with a development team in Budapest)"
+    },
+    "es": {
+     "city": "Odense",
+     "country": "Dinamarca",
+     "desc": "Pinzas y sensores de muñeca (con equipo de desarrollo en Budapest)"
+    },
+    "de": {
+     "city": "Odense",
+     "country": "Dänemark",
+     "desc": "Greifer und Handgelenksensoren (mit Entwicklerteam in Budapest)"
+    },
+    "fr": {
+     "city": "Odense",
+     "country": "Danemark",
+     "desc": "Pinces et capteurs de poignet (avec une équipe de développement à Budapest)"
+    },
+    "pt": {
+     "city": "Odense",
+     "country": "Dinamarca",
+     "desc": "Garras e sensores de pulso (com equipe de desenvolvimento em Budapeste)"
+    },
+    "zh": {
+     "city": "欧登塞",
+     "country": "丹麦",
+     "desc": "夹爪与腕部传感器（布达佩斯设有研发团队）"
+    }
+   }
+  },
+  {
+   "id": "orbbec",
+   "city": "Sencsen",
+   "country": "Kína",
+   "desc": "3D látórendszerek és ToF kamerák",
+   "lat": 22.54,
+   "lng": 114.06,
+   "name": "Orbbec",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Shenzhen",
+     "country": "China",
+     "desc": "3D vision systems and ToF cameras"
+    },
+    "es": {
+     "city": "Shenzhen",
+     "country": "China",
+     "desc": "Sistemas de visión 3D y cámaras ToF"
+    },
+    "de": {
+     "city": "Shenzhen",
+     "country": "China",
+     "desc": "3D-Sichtsysteme und ToF-Kameras"
+    },
+    "fr": {
+     "city": "Shenzhen",
+     "country": "Chine",
+     "desc": "Systèmes de vision 3D et caméras ToF"
+    },
+    "pt": {
+     "city": "Shenzhen",
+     "country": "China",
+     "desc": "Sistemas de visão 3D e câmeras ToF"
+    },
+    "zh": {
+     "city": "深圳",
+     "country": "中国",
+     "desc": "3D视觉系统与ToF相机"
+    }
+   }
+  },
+  {
+   "id": "ouster",
+   "city": "San Francisco",
+   "country": "USA",
+   "desc": "Digitális LiDAR szenzorok",
+   "lat": 37.77,
+   "lng": -122.42,
+   "name": "Ouster",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "San Francisco",
+     "country": "United States",
+     "desc": "Digital LiDAR sensors"
+    },
+    "es": {
+     "city": "San Francisco",
+     "country": "Estados Unidos",
+     "desc": "Sensores LiDAR digitales"
+    },
+    "de": {
+     "city": "San Francisco",
+     "country": "Vereinigte Staaten",
+     "desc": "Digitale LiDAR-Sensoren"
+    },
+    "fr": {
+     "city": "San Francisco",
+     "country": "États-Unis",
+     "desc": "Capteurs LiDAR numériques"
+    },
+    "pt": {
+     "city": "San Francisco",
+     "country": "Estados Unidos",
+     "desc": "Sensores LiDAR digitais"
+    },
+    "zh": {
+     "city": "旧金山",
+     "country": "美国",
+     "desc": "数字激光雷达"
+    }
+   }
+  },
+  {
+   "id": "physicalintelligence",
+   "city": "San Francisco",
+   "country": "USA",
+   "desc": "π0 univerzális robot-alapmodell",
+   "lat": 37.77,
+   "lng": -122.42,
+   "name": "Physical Intelligence",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "San Francisco",
+     "country": "United States",
+     "desc": "π0 general-purpose robot foundation model"
+    },
+    "es": {
+     "city": "San Francisco",
+     "country": "Estados Unidos",
+     "desc": "Modelo fundacional universal para robots π0"
+    },
+    "de": {
+     "city": "San Francisco",
+     "country": "Vereinigte Staaten",
+     "desc": "Universelles Roboter-Basismodell π0"
+    },
+    "fr": {
+     "city": "San Francisco",
+     "country": "États-Unis",
+     "desc": "Modèle de fondation universel pour robots π0"
+    },
+    "pt": {
+     "city": "San Francisco",
+     "country": "Estados Unidos",
+     "desc": "Modelo de fundação universal para robôs π0"
+    },
+    "zh": {
+     "city": "旧金山",
+     "country": "美国",
+     "desc": "π0通用机器人基础模型"
+    }
+   }
+  },
+  {
+   "id": "qualcomm",
+   "city": "San Diego",
+   "country": "USA",
+   "desc": "Robotikai Edge AI chipek",
+   "lat": 32.72,
+   "lng": -117.16,
+   "name": "Qualcomm",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "San Diego",
+     "country": "United States",
+     "desc": "Edge AI chips for robotics"
+    },
+    "es": {
+     "city": "San Diego",
+     "country": "Estados Unidos",
+     "desc": "Chips de IA en el borde para robótica"
+    },
+    "de": {
+     "city": "San Diego",
+     "country": "Vereinigte Staaten",
+     "desc": "Edge-KI-Chips für Robotik"
+    },
+    "fr": {
+     "city": "San Diego",
+     "country": "États-Unis",
+     "desc": "Puces d’IA embarquée pour la robotique"
+    },
+    "pt": {
+     "city": "San Diego",
+     "country": "Estados Unidos",
+     "desc": "Chips de IA na borda para robótica"
+    },
+    "zh": {
+     "city": "圣迭戈",
+     "country": "美国",
+     "desc": "机器人边缘AI芯片"
+    }
+   }
+  },
+  {
+   "id": "rls",
+   "city": "Komenda",
+   "country": "Szlovénia",
+   "desc": "Mágneses forgásenkóderek",
+   "lat": 46.2,
+   "lng": 14.54,
+   "name": "RLS (Renishaw)",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Komenda",
+     "country": "Slovenia",
+     "desc": "Magnetic rotary encoders"
+    },
+    "es": {
+     "city": "Komenda",
+     "country": "Eslovenia",
+     "desc": "Encoders rotativos magnéticos"
+    },
+    "de": {
+     "city": "Komenda",
+     "country": "Slowenien",
+     "desc": "Magnetische Drehgeber"
+    },
+    "fr": {
+     "city": "Komenda",
+     "country": "Slovénie",
+     "desc": "Codeurs rotatifs magnétiques"
+    },
+    "pt": {
+     "city": "Komenda",
+     "country": "Eslovênia",
+     "desc": "Encoders rotativos magnéticos"
+    },
+    "zh": {
+     "city": "科门达",
+     "country": "斯洛文尼亚",
+     "desc": "磁性旋转编码器"
+    }
+   }
+  },
+  {
+   "id": "robotline",
+   "city": "Budapest",
+   "country": "Magyarország",
+   "desc": "Szervomotorok, hajtóművek, moduláris alkatrészek forgalmazása",
+   "lat": 47.5,
+   "lng": 19.04,
+   "name": "Robotline (Robotis.hu)",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Budapest",
+     "country": "Hungary",
+     "desc": "Distribution of servo motors, gearboxes and modular parts"
+    },
+    "es": {
+     "city": "Budapest",
+     "country": "Hungría",
+     "desc": "Distribución de servomotores, reductores y piezas modulares"
+    },
+    "de": {
+     "city": "Budapest",
+     "country": "Ungarn",
+     "desc": "Vertrieb von Servomotoren, Getrieben und Modulteilen"
+    },
+    "fr": {
+     "city": "Budapest",
+     "country": "Hongrie",
+     "desc": "Distribution de servomoteurs, réducteurs et pièces modulaires"
+    },
+    "pt": {
+     "city": "Budapeste",
+     "country": "Hungria",
+     "desc": "Distribuição de servomotores, redutores e peças modulares"
+    },
+    "zh": {
+     "city": "布达佩斯",
+     "country": "匈牙利",
+     "desc": "伺服电机、减速器与模块化零件分销"
+    }
+   }
+  },
+  {
+   "id": "schunk",
+   "city": "Lauffen am Neckar",
+   "country": "Németország",
+   "desc": "Ötujjas ipari és humanoid robotkezek, megfogók",
+   "lat": 49.07,
+   "lng": 9.15,
+   "name": "SCHUNK",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Lauffen am Neckar",
+     "country": "Germany",
+     "desc": "Five-finger industrial and humanoid hands, grippers"
+    },
+    "es": {
+     "city": "Lauffen am Neckar",
+     "country": "Alemania",
+     "desc": "Manos de cinco dedos industriales y humanoides, pinzas"
+    },
+    "de": {
+     "city": "Lauffen am Neckar",
+     "country": "Deutschland",
+     "desc": "Fünffinger-Industrie- und Humanoidhände, Greifer"
+    },
+    "fr": {
+     "city": "Lauffen am Neckar",
+     "country": "Allemagne",
+     "desc": "Mains à cinq doigts industrielles et humanoïdes, pinces"
+    },
+    "pt": {
+     "city": "Lauffen am Neckar",
+     "country": "Alemanha",
+     "desc": "Mãos de cinco dedos industriais e humanoides, garras"
+    },
+    "zh": {
+     "city": "劳芬",
+     "country": "德国",
+     "desc": "五指工业与人形机器人手、夹爪"
+    }
+   }
+  },
+  {
+   "id": "tactilia",
+   "city": "München",
+   "country": "Németország",
+   "desc": "Ötujjas ipari és humanoid robotkezek, megfogók",
+   "lat": 48.14,
+   "lng": 11.58,
+   "name": "TACTILIA Robotics",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Munich",
+     "country": "Germany",
+     "desc": "Five-finger industrial and humanoid hands, grippers"
+    },
+    "es": {
+     "city": "Múnich",
+     "country": "Alemania",
+     "desc": "Manos de cinco dedos industriales y humanoides, pinzas"
+    },
+    "de": {
+     "city": "München",
+     "country": "Deutschland",
+     "desc": "Fünffinger-Industrie- und Humanoidhände, Greifer"
+    },
+    "fr": {
+     "city": "Munich",
+     "country": "Allemagne",
+     "desc": "Mains à cinq doigts industrielles et humanoïdes, pinces"
+    },
+    "pt": {
+     "city": "Munique",
+     "country": "Alemanha",
+     "desc": "Mãos de cinco dedos industriais e humanoides, garras"
+    },
+    "zh": {
+     "city": "慕尼黑",
+     "country": "德国",
+     "desc": "五指工业与人形机器人手、夹爪"
+    }
+   }
+  },
+  {
+   "id": "skf",
+   "city": "Göteborg",
+   "country": "Svédország",
+   "desc": "Precíziós ízületi csapágyak",
+   "lat": 57.71,
+   "lng": 11.97,
+   "name": "SKF",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Gothenburg",
+     "country": "Sweden",
+     "desc": "Precision joint bearings"
+    },
+    "es": {
+     "city": "Gotemburgo",
+     "country": "Suecia",
+     "desc": "Rodamientos de precisión para articulaciones"
+    },
+    "de": {
+     "city": "Göteborg",
+     "country": "Schweden",
+     "desc": "Präzisionslager für Gelenke"
+    },
+    "fr": {
+     "city": "Göteborg",
+     "country": "Suède",
+     "desc": "Roulements de précision pour articulations"
+    },
+    "pt": {
+     "city": "Gotemburgo",
+     "country": "Suécia",
+     "desc": "Rolamentos de precisão para articulações"
+    },
+    "zh": {
+     "city": "哥德堡",
+     "country": "瑞典",
+     "desc": "精密关节轴承"
+    }
+   }
+  },
+  {
+   "id": "st",
+   "city": "Genf",
+   "country": "Svájc",
+   "desc": "Mikrokontrollerek és Edge AI félvezetők",
+   "lat": 46.2,
+   "lng": 6.14,
+   "name": "STMicroelectronics",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Geneva",
+     "country": "Switzerland",
+     "desc": "Microcontrollers and edge AI semiconductors"
+    },
+    "es": {
+     "city": "Ginebra",
+     "country": "Suiza",
+     "desc": "Microcontroladores y semiconductores de IA en el borde"
+    },
+    "de": {
+     "city": "Genf",
+     "country": "Schweiz",
+     "desc": "Mikrocontroller und Edge-KI-Halbleiter"
+    },
+    "fr": {
+     "city": "Genève",
+     "country": "Suisse",
+     "desc": "Microcontrôleurs et semi-conducteurs d’IA embarquée"
+    },
+    "pt": {
+     "city": "Genebra",
+     "country": "Suíça",
+     "desc": "Microcontroladores e semicondutores de IA na borda"
+    },
+    "zh": {
+     "city": "日内瓦",
+     "country": "瑞士",
+     "desc": "微控制器与边缘AI半导体"
+    }
+   }
+  },
+  {
+   "id": "samsung",
+   "city": "Suwon",
+   "country": "Dél-Korea",
+   "desc": "Fedélzeti tárolók és AI-memóriachipek",
+   "lat": 37.26,
+   "lng": 127.03,
+   "name": "Samsung Electronics",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Suwon",
+     "country": "South Korea",
+     "desc": "Onboard storage and AI memory chips"
+    },
+    "es": {
+     "city": "Suwon",
+     "country": "Corea del Sur",
+     "desc": "Almacenamiento a bordo y chips de memoria para IA"
+    },
+    "de": {
+     "city": "Suwon",
+     "country": "Südkorea",
+     "desc": "Bordspeicher und KI-Speicherchips"
+    },
+    "fr": {
+     "city": "Suwon",
+     "country": "Corée du Sud",
+     "desc": "Stockage embarqué et puces mémoire pour l’IA"
+    },
+    "pt": {
+     "city": "Suwon",
+     "country": "Coreia do Sul",
+     "desc": "Armazenamento embarcado e chips de memória para IA"
+    },
+    "zh": {
+     "city": "水原",
+     "country": "韩国",
+     "desc": "机载存储与AI内存芯片"
+    }
+   }
+  },
+  {
+   "id": "sanhua",
+   "city": "Hangzhou",
+   "country": "Kína",
+   "desc": "Elektromechanikus lineáris és forgó aktuátorok",
+   "lat": 30.27,
+   "lng": 120.15,
+   "name": "Sanhua Intelligent Controls",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Hangzhou",
+     "country": "China",
+     "desc": "Electromechanical linear and rotary actuators"
+    },
+    "es": {
+     "city": "Hangzhou",
+     "country": "China",
+     "desc": "Actuadores lineales y rotativos electromecánicos"
+    },
+    "de": {
+     "city": "Hangzhou",
+     "country": "China",
+     "desc": "Elektromechanische Linear- und Drehaktuatoren"
+    },
+    "fr": {
+     "city": "Hangzhou",
+     "country": "Chine",
+     "desc": "Actionneurs linéaires et rotatifs électromécaniques"
+    },
+    "pt": {
+     "city": "Hangzhou",
+     "country": "China",
+     "desc": "Atuadores lineares e rotativos eletromecânicos"
+    },
+    "zh": {
+     "city": "杭州",
+     "country": "中国",
+     "desc": "机电线性与旋转执行器"
+    }
+   }
+  },
+  {
+   "id": "shadowrobot",
+   "city": "London",
+   "country": "Egyesült Királyság",
+   "desc": "20–24 szabadsági fokú kutatási és ipari robotkezek",
+   "lat": 51.51,
+   "lng": -0.13,
+   "name": "Shadow Robot Company",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "London",
+     "country": "United Kingdom",
+     "desc": "20–24 DOF research and industrial robot hands"
+    },
+    "es": {
+     "city": "Londres",
+     "country": "Reino Unido",
+     "desc": "Manos robóticas de 20–24 GDL para investigación e industria"
+    },
+    "de": {
+     "city": "London",
+     "country": "Vereinigtes Königreich",
+     "desc": "Forschungs- und Industriehände mit 20–24 Freiheitsgraden"
+    },
+    "fr": {
+     "city": "Londres",
+     "country": "Royaume-Uni",
+     "desc": "Mains de recherche et industrielles à 20–24 DDL"
+    },
+    "pt": {
+     "city": "Londres",
+     "country": "Reino Unido",
+     "desc": "Mãos de pesquisa e industriais com 20–24 GDL"
+    },
+    "zh": {
+     "city": "伦敦",
+     "country": "英国",
+     "desc": "20–24自由度科研与工业机器人手"
+    }
+   }
+  },
+  {
+   "id": "siemens",
+   "city": "München",
+   "country": "Németország",
+   "desc": "Ipari AI, digitális iker, vezérlőrendszerek",
+   "lat": 48.14,
+   "lng": 11.58,
+   "name": "Siemens",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Munich",
+     "country": "Germany",
+     "desc": "Industrial AI, digital twin, control systems"
+    },
+    "es": {
+     "city": "Múnich",
+     "country": "Alemania",
+     "desc": "IA industrial, gemelo digital, sistemas de control"
+    },
+    "de": {
+     "city": "München",
+     "country": "Deutschland",
+     "desc": "Industrie-KI, digitaler Zwilling, Steuerungen"
+    },
+    "fr": {
+     "city": "Munich",
+     "country": "Allemagne",
+     "desc": "IA industrielle, jumeau numérique, systèmes de commande"
+    },
+    "pt": {
+     "city": "Munique",
+     "country": "Alemanha",
+     "desc": "IA industrial, gêmeo digital, sistemas de controle"
+    },
+    "zh": {
+     "city": "慕尼黑",
+     "country": "德国",
+     "desc": "工业AI、数字孪生与控制系统"
+    }
+   }
+  },
+  {
+   "id": "skildai",
+   "city": "Pittsburgh",
+   "country": "USA",
+   "desc": "Hardverfüggetlen, általános robotagy (Skild Brain)",
+   "lat": 40.44,
+   "lng": -79.99,
+   "name": "Skild AI",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Pittsburgh",
+     "country": "United States",
+     "desc": "Hardware-agnostic general robot brain (Skild Brain)"
+    },
+    "es": {
+     "city": "Pittsburgh",
+     "country": "Estados Unidos",
+     "desc": "Cerebro robótico general independiente del hardware (Skild Brain)"
+    },
+    "de": {
+     "city": "Pittsburgh",
+     "country": "Vereinigte Staaten",
+     "desc": "Hardwareunabhängiges, allgemeines Robotergehirn (Skild Brain)"
+    },
+    "fr": {
+     "city": "Pittsburgh",
+     "country": "États-Unis",
+     "desc": "Cerveau robotique général indépendant du matériel (Skild Brain)"
+    },
+    "pt": {
+     "city": "Pittsburgh",
+     "country": "Estados Unidos",
+     "desc": "Cérebro robótico geral independente de hardware (Skild Brain)"
+    },
+    "zh": {
+     "city": "匹兹堡",
+     "country": "美国",
+     "desc": "与硬件无关的通用机器人大脑（Skild Brain）"
+    }
+   }
+  },
+  {
+   "id": "sonysemi",
+   "city": "Atsugi",
+   "country": "Japán",
+   "desc": "Nagy dinamikatartományú képérzékelők",
+   "lat": 35.44,
+   "lng": 139.36,
+   "name": "Sony Semiconductor",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Atsugi",
+     "country": "Japan",
+     "desc": "High dynamic range image sensors"
+    },
+    "es": {
+     "city": "Atsugi",
+     "country": "Japón",
+     "desc": "Sensores de imagen de alto rango dinámico"
+    },
+    "de": {
+     "city": "Atsugi",
+     "country": "Japan",
+     "desc": "Bildsensoren mit hohem Dynamikumfang"
+    },
+    "fr": {
+     "city": "Atsugi",
+     "country": "Japon",
+     "desc": "Capteurs d’image à grande plage dynamique"
+    },
+    "pt": {
+     "city": "Atsugi",
+     "country": "Japão",
+     "desc": "Sensores de imagem de alta faixa dinâmica"
+    },
+    "zh": {
+     "city": "厚木",
+     "country": "日本",
+     "desc": "高动态范围图像传感器"
+    }
+   }
+  },
+  {
+   "id": "syntouch",
+   "city": "Los Angeles",
+   "country": "USA",
+   "desc": "Biomimetikus tapintó ujjbegyek",
+   "lat": 34.05,
+   "lng": -118.24,
+   "name": "SynTouch",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Los Angeles",
+     "country": "United States",
+     "desc": "Biomimetic tactile fingertips"
+    },
+    "es": {
+     "city": "Los Angeles",
+     "country": "Estados Unidos",
+     "desc": "Yemas táctiles biomiméticas"
+    },
+    "de": {
+     "city": "Los Angeles",
+     "country": "Vereinigte Staaten",
+     "desc": "Biomimetische taktile Fingerkuppen"
+    },
+    "fr": {
+     "city": "Los Angeles",
+     "country": "États-Unis",
+     "desc": "Bouts de doigts tactiles biomimétiques"
+    },
+    "pt": {
+     "city": "Los Angeles",
+     "country": "Estados Unidos",
+     "desc": "Pontas de dedos táteis biomiméticas"
+    },
+    "zh": {
+     "city": "洛杉矶",
+     "country": "美国",
+     "desc": "仿生触觉指尖"
+    }
+   }
+  },
+  {
+   "id": "tmotor",
+   "city": "Nanchang",
+   "country": "Kína",
+   "desc": "Költséghatékony nyomatékmotorok, kvázi-direkt aktuátorok",
+   "lat": 28.68,
+   "lng": 115.86,
+   "name": "T-Motor",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Nanchang",
+     "country": "China",
+     "desc": "Cost-effective torque motors and quasi-direct actuators"
+    },
+    "es": {
+     "city": "Nanchang",
+     "country": "China",
+     "desc": "Motores de par y actuadores cuasi directos económicos"
+    },
+    "de": {
+     "city": "Nanchang",
+     "country": "China",
+     "desc": "Günstige Drehmomentmotoren und Quasi-Direktaktuatoren"
+    },
+    "fr": {
+     "city": "Nanchang",
+     "country": "Chine",
+     "desc": "Moteurs couple et actionneurs quasi directs économiques"
+    },
+    "pt": {
+     "city": "Nanchang",
+     "country": "China",
+     "desc": "Motores de torque e atuadores quase diretos econômicos"
+    },
+    "zh": {
+     "city": "南昌",
+     "country": "中国",
+     "desc": "高性价比力矩电机与准直驱执行器"
+    }
+   }
+  },
+  {
+   "id": "tdkinvensense",
+   "city": "San Jose",
+   "country": "USA",
+   "desc": "Hattengelyes IMU-chipek",
+   "lat": 37.34,
+   "lng": -121.89,
+   "name": "TDK InvenSense",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "San Jose",
+     "country": "United States",
+     "desc": "Six-axis IMU chips"
+    },
+    "es": {
+     "city": "San José",
+     "country": "Estados Unidos",
+     "desc": "Chips IMU de seis ejes"
+    },
+    "de": {
+     "city": "San Jose",
+     "country": "Vereinigte Staaten",
+     "desc": "Sechsachsige IMU-Chips"
+    },
+    "fr": {
+     "city": "San Jose",
+     "country": "États-Unis",
+     "desc": "Puces IMU six axes"
+    },
+    "pt": {
+     "city": "San José",
+     "country": "Estados Unidos",
+     "desc": "Chips IMU de seis eixos"
+    },
+    "zh": {
+     "city": "圣何塞",
+     "country": "美国",
+     "desc": "六轴IMU芯片"
+    }
+   }
+  },
+  {
+   "id": "tqrobodrive",
+   "city": "Seefeld",
+   "country": "Németország",
+   "desc": "Könnyű, nagy nyomatékú keret nélküli motorok",
+   "lat": 48.0,
+   "lng": 11.19,
+   "name": "TQ-RoboDrive",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Seefeld",
+     "country": "Germany",
+     "desc": "Lightweight, high-torque frameless motors"
+    },
+    "es": {
+     "city": "Seefeld",
+     "country": "Alemania",
+     "desc": "Motores sin carcasa ligeros y de alto par"
+    },
+    "de": {
+     "city": "Seefeld",
+     "country": "Deutschland",
+     "desc": "Leichte, drehmomentstarke rahmenlose Motoren"
+    },
+    "fr": {
+     "city": "Seefeld",
+     "country": "Allemagne",
+     "desc": "Moteurs sans boîtier légers à fort couple"
+    },
+    "pt": {
+     "city": "Seefeld",
+     "country": "Alemanha",
+     "desc": "Motores sem carcaça leves e de alto torque"
+    },
+    "zh": {
+     "city": "泽费尔德",
+     "country": "德国",
+     "desc": "轻量高扭矩无框电机"
+    }
+   }
+  },
+  {
+   "id": "ti",
+   "city": "Dallas",
+   "country": "USA",
+   "desc": "Valós idejű motorvezérlő IC-k és interfészek",
+   "lat": 32.78,
+   "lng": -96.8,
+   "name": "Texas Instruments",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Dallas",
+     "country": "United States",
+     "desc": "Real-time motor control ICs and interfaces"
+    },
+    "es": {
+     "city": "Dallas",
+     "country": "Estados Unidos",
+     "desc": "Circuitos integrados de control de motor en tiempo real"
+    },
+    "de": {
+     "city": "Dallas",
+     "country": "Vereinigte Staaten",
+     "desc": "Echtzeit-Motorsteuer-ICs und Schnittstellen"
+    },
+    "fr": {
+     "city": "Dallas",
+     "country": "États-Unis",
+     "desc": "Circuits de commande moteur temps réel et interfaces"
+    },
+    "pt": {
+     "city": "Dallas",
+     "country": "Estados Unidos",
+     "desc": "CIs de controle de motor em tempo real e interfaces"
+    },
+    "zh": {
+     "city": "达拉斯",
+     "country": "美国",
+     "desc": "实时电机控制芯片与接口"
+    }
+   }
+  },
+  {
+   "id": "thingap",
+   "city": "Ventura",
+   "country": "USA",
+   "desc": "Vasmentes állórészű, nagy nyomatéksűrűségű motorok",
+   "lat": 34.27,
+   "lng": -119.23,
+   "name": "ThinGap",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Ventura",
+     "country": "United States",
+     "desc": "Slotless, high torque-density motors"
+    },
+    "es": {
+     "city": "Ventura",
+     "country": "Estados Unidos",
+     "desc": "Motores sin ranuras de alta densidad de par"
+    },
+    "de": {
+     "city": "Ventura",
+     "country": "Vereinigte Staaten",
+     "desc": "Nutenlose Motoren mit hoher Drehmomentdichte"
+    },
+    "fr": {
+     "city": "Ventura",
+     "country": "États-Unis",
+     "desc": "Moteurs sans encoches à forte densité de couple"
+    },
+    "pt": {
+     "city": "Ventura",
+     "country": "Estados Unidos",
+     "desc": "Motores sem ranhuras de alta densidade de torque"
+    },
+    "zh": {
+     "city": "文图拉",
+     "country": "美国",
+     "desc": "无槽高扭矩密度电机"
+    }
+   }
+  },
+  {
+   "id": "tuopu",
+   "city": "Ningbo",
+   "country": "Kína",
+   "desc": "Integrált lineáris aktuátorok",
+   "lat": 29.87,
+   "lng": 121.55,
+   "name": "Tuopu Group",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Ningbo",
+     "country": "China",
+     "desc": "Integrated linear actuators"
+    },
+    "es": {
+     "city": "Ningbo",
+     "country": "China",
+     "desc": "Actuadores lineales integrados"
+    },
+    "de": {
+     "city": "Ningbo",
+     "country": "China",
+     "desc": "Integrierte Linearaktuatoren"
+    },
+    "fr": {
+     "city": "Ningbo",
+     "country": "Chine",
+     "desc": "Actionneurs linéaires intégrés"
+    },
+    "pt": {
+     "city": "Ningbo",
+     "country": "China",
+     "desc": "Atuadores lineares integrados"
+    },
+    "zh": {
+     "city": "宁波",
+     "country": "中国",
+     "desc": "集成式线性执行器"
+    }
+   }
+  },
+  {
+   "id": "varta",
+   "city": "Ellwangen",
+   "country": "Németország",
+   "desc": "Ipari és speciális lítiumion-megoldások",
+   "lat": 48.96,
+   "lng": 10.13,
+   "name": "VARTA",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Ellwangen",
+     "country": "Germany",
+     "desc": "Industrial and specialty lithium-ion solutions"
+    },
+    "es": {
+     "city": "Ellwangen",
+     "country": "Alemania",
+     "desc": "Soluciones de ion de litio industriales y especiales"
+    },
+    "de": {
+     "city": "Ellwangen",
+     "country": "Deutschland",
+     "desc": "Industrielle und spezielle Lithium-Ionen-Lösungen"
+    },
+    "fr": {
+     "city": "Ellwangen",
+     "country": "Allemagne",
+     "desc": "Solutions lithium-ion industrielles et spécialisées"
+    },
+    "pt": {
+     "city": "Ellwangen",
+     "country": "Alemanha",
+     "desc": "Soluções de íon-lítio industriais e especiais"
+    },
+    "zh": {
+     "city": "埃尔旺根",
+     "country": "德国",
+     "desc": "工业与特种锂离子方案"
+    }
+   }
+  },
+  {
+   "id": "powercose",
+   "city": "Salzgitter",
+   "country": "Németország",
+   "desc": "Ipari és speciális lítiumion-megoldások",
+   "lat": 52.15,
+   "lng": 10.33,
+   "name": "PowerCo SE",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Salzgitter",
+     "country": "Germany",
+     "desc": "Industrial and specialty lithium-ion solutions"
+    },
+    "es": {
+     "city": "Salzgitter",
+     "country": "Alemania",
+     "desc": "Soluciones de ion de litio industriales y especiales"
+    },
+    "de": {
+     "city": "Salzgitter",
+     "country": "Deutschland",
+     "desc": "Industrielle und spezielle Lithium-Ionen-Lösungen"
+    },
+    "fr": {
+     "city": "Salzgitter",
+     "country": "Allemagne",
+     "desc": "Solutions lithium-ion industrielles et spécialisées"
+    },
+    "pt": {
+     "city": "Salzgitter",
+     "country": "Alemanha",
+     "desc": "Soluções de íon-lítio industriais e especiais"
+    },
+    "zh": {
+     "city": "萨尔茨吉特",
+     "country": "德国",
+     "desc": "工业与特种锂离子方案"
+    }
+   }
+  },
+  {
+   "id": "worldlabs",
+   "city": "San Francisco",
+   "country": "USA",
+   "desc": "Térbeli intelligencia, fizikai világmodellek",
+   "lat": 37.77,
+   "lng": -122.42,
+   "name": "World Labs",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "San Francisco",
+     "country": "United States",
+     "desc": "Spatial intelligence and physical world models"
+    },
+    "es": {
+     "city": "San Francisco",
+     "country": "Estados Unidos",
+     "desc": "Inteligencia espacial y modelos del mundo físico"
+    },
+    "de": {
+     "city": "San Francisco",
+     "country": "Vereinigte Staaten",
+     "desc": "Räumliche Intelligenz und physikalische Weltmodelle"
+    },
+    "fr": {
+     "city": "San Francisco",
+     "country": "États-Unis",
+     "desc": "Intelligence spatiale et modèles du monde physique"
+    },
+    "pt": {
+     "city": "San Francisco",
+     "country": "Estados Unidos",
+     "desc": "Inteligência espacial e modelos do mundo físico"
+    },
+    "zh": {
+     "city": "旧金山",
+     "country": "美国",
+     "desc": "空间智能与物理世界模型"
+    }
+   }
+  },
+  {
+   "id": "xela",
+   "city": "Tokió",
+   "country": "Japán",
+   "desc": "Háromtengelyes, nagy sűrűségű tapintóbőr",
+   "lat": 35.68,
+   "lng": 139.69,
+   "name": "XELA Robotics",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Tokyo",
+     "country": "Japan",
+     "desc": "Three-axis, high-density tactile skin"
+    },
+    "es": {
+     "city": "Tokio",
+     "country": "Japón",
+     "desc": "Piel táctil de tres ejes y alta densidad"
+    },
+    "de": {
+     "city": "Tokio",
+     "country": "Japan",
+     "desc": "Dreiachsige, dichte taktile Haut"
+    },
+    "fr": {
+     "city": "Tokyo",
+     "country": "Japon",
+     "desc": "Peau tactile trois axes haute densité"
+    },
+    "pt": {
+     "city": "Tóquio",
+     "country": "Japão",
+     "desc": "Pele tátil de três eixos e alta densidade"
+    },
+    "zh": {
+     "city": "东京",
+     "country": "日本",
+     "desc": "三轴高密度触觉皮肤"
+    }
+   }
+  },
+  {
+   "id": "ai2robotics",
+   "city": "Sencsen",
+   "country": "Kína",
+   "desc": "Kínai embodied AI és humanoid robotikai cég; 2026 februárjában B körös finanszírozást kapott.",
+   "lat": 22.54,
+   "lng": 114.06,
+   "name": "AI² Robotics",
+   "roles": [
+    "gyarto"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Shenzhen",
+     "country": "China",
+     "desc": "Chinese embodied-AI and humanoid robotics company; raised a Series B in February 2026."
+    },
+    "es": {
+     "city": "Shenzhen",
+     "country": "China",
+     "desc": "Empresa china de IA corpórea y robótica humanoide; cerró una ronda Serie B en febrero de 2026."
+    },
+    "de": {
+     "city": "Shenzhen",
+     "country": "China",
+     "desc": "Chinesisches Unternehmen für Embodied AI und humanoide Robotik; im Februar 2026 Serie-B-Finanzierung."
+    },
+    "fr": {
+     "city": "Shenzhen",
+     "country": "Chine",
+     "desc": "Entreprise chinoise d'IA incarnée et de robotique humanoïde ; série B levée en février 2026."
+    },
+    "pt": {
+     "city": "Shenzhen",
+     "country": "China",
+     "desc": "Empresa chinesa de IA incorporada e robótica humanoide; rodada Série B em fevereiro de 2026."
+    },
+    "zh": {
+     "city": "深圳",
+     "country": "中国",
+     "desc": "中国具身智能与人形机器人公司；2026年2月完成B轮融资。"
+    }
+   }
+  },
+  {
+   "id": "xsquare",
+   "city": "Sencsen",
+   "country": "Kína",
+   "desc": "Kínai embodied AI robotikai cég; 2026 januárjában 140 millió USD A körös finanszírozást kapott.",
+   "lat": 22.54,
+   "lng": 114.06,
+   "name": "X Square Robot",
+   "roles": [
+    "gyarto"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Shenzhen",
+     "country": "China",
+     "desc": "Chinese embodied-AI robotics company; raised a USD 140 million Series A in January 2026."
+    },
+    "es": {
+     "city": "Shenzhen",
+     "country": "China",
+     "desc": "Empresa china de robótica con IA corpórea; levantó una Serie A de 140 millones de USD en enero de 2026."
+    },
+    "de": {
+     "city": "Shenzhen",
+     "country": "China",
+     "desc": "Chinesisches Embodied-AI-Robotikunternehmen; im Januar 2026 Serie A über 140 Mio. USD."
+    },
+    "fr": {
+     "city": "Shenzhen",
+     "country": "Chine",
+     "desc": "Entreprise chinoise de robotique à IA incarnée ; série A de 140 M USD levée en janvier 2026."
+    },
+    "pt": {
+     "city": "Shenzhen",
+     "country": "China",
+     "desc": "Empresa chinesa de robótica com IA incorporada; Série A de US$ 140 milhões em janeiro de 2026."
+    },
+    "zh": {
+     "city": "深圳",
+     "country": "中国",
+     "desc": "中国具身智能机器人公司；2026年1月完成1.4亿美元A轮融资。"
+    }
+   }
+  },
+  {
+   "id": "personaai",
+   "city": "Houston",
+   "country": "USA",
+   "desc": "Houstoni humanoid robotikai cég, amely ipari és nehézipari munkára, például hajógyártásra fejleszt humanoidokat.",
+   "lat": 29.76,
+   "lng": -95.37,
+   "name": "Persona AI",
+   "roles": [
+    "gyarto"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Houston",
+     "country": "United States",
+     "desc": "Houston humanoid robotics company building humanoids for industrial and heavy-industry work such as shipbuilding."
+    },
+    "es": {
+     "city": "Houston",
+     "country": "Estados Unidos",
+     "desc": "Empresa de robótica humanoide de Houston que desarrolla humanoides para trabajo industrial y de industria pesada, como la construcción naval."
+    },
+    "de": {
+     "city": "Houston",
+     "country": "Vereinigte Staaten",
+     "desc": "Humanoid-Robotik-Unternehmen aus Houston; entwickelt Humanoide für Industrie- und Schwerindustriearbeit, etwa im Schiffbau."
+    },
+    "fr": {
+     "city": "Houston",
+     "country": "États-Unis",
+     "desc": "Entreprise de robotique humanoïde de Houston qui développe des humanoïdes pour l'industrie et l'industrie lourde, comme la construction navale."
+    },
+    "pt": {
+     "city": "Houston",
+     "country": "Estados Unidos",
+     "desc": "Empresa de robótica humanoide de Houston que desenvolve humanoides para trabalho industrial e indústria pesada, como construção naval."
+    },
+    "zh": {
+     "city": "休斯敦",
+     "country": "美国",
+     "desc": "总部位于休斯敦的人形机器人公司，为造船等工业和重工业作业开发人形机器人。"
+    }
+   }
+  },
+  {
+   "id": "telexistence",
+   "city": "Tokió",
+   "country": "Japán",
+   "desc": "Tokiói robotikai cég; Ota negyedi adatgyűjtő központjában operátorok távirányítással tanítanak humanoid robotokat.",
+   "lat": 35.68,
+   "lng": 139.69,
+   "name": "Telexistence",
+   "roles": [
+    "gyarto"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Tokyo",
+     "country": "Japan",
+     "desc": "Tokyo robotics company; in its Ota-ward data-collection centre operators teach humanoid robots by remote control."
+    },
+    "es": {
+     "city": "Tokio",
+     "country": "Japón",
+     "desc": "Empresa de robótica de Tokio; en su centro de recogida de datos del distrito de Ota los operadores enseñan a robots humanoides por control remoto."
+    },
+    "de": {
+     "city": "Tokio",
+     "country": "Japan",
+     "desc": "Robotikunternehmen aus Tokio; im Datenerfassungszentrum im Bezirk Ota trainieren Operatoren humanoide Roboter per Fernsteuerung."
+    },
+    "fr": {
+     "city": "Tokyo",
+     "country": "Japon",
+     "desc": "Entreprise de robotique de Tokyo ; dans son centre de collecte de données d'Ota, des opérateurs forment des robots humanoïdes par téléopération."
+    },
+    "pt": {
+     "city": "Tóquio",
+     "country": "Japão",
+     "desc": "Empresa de robótica de Tóquio; no centro de coleta de dados em Ota, operadores treinam robôs humanoides por controle remoto."
+    },
+    "zh": {
+     "city": "东京",
+     "country": "日本",
+     "desc": "东京机器人公司；在大田区数据采集中心，操作员通过遥控训练人形机器人。"
+    }
+   }
+  },
+  {
+   "id": "airoa",
+   "city": "Tokió",
+   "country": "Japán",
+   "desc": "Japán robotikai kutatószervezet; humanoid és szervizrobotok működési adatainak gyűjtésével VLA-modelleket fejleszt.",
+   "lat": 35.68,
+   "lng": 139.69,
+   "name": "AI Robot Association (AIRoA)",
+   "roles": [
+    "intezmeny"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Tokyo",
+     "country": "Japan",
+     "desc": "Japanese robotics research organisation collecting operation data from humanoid and service robots to build VLA models."
+    },
+    "es": {
+     "city": "Tokio",
+     "country": "Japón",
+     "desc": "Organización japonesa de investigación en robótica que recopila datos de operación de robots humanoides y de servicio para desarrollar modelos VLA."
+    },
+    "de": {
+     "city": "Tokio",
+     "country": "Japan",
+     "desc": "Japanische Robotik-Forschungsorganisation; sammelt Betriebsdaten humanoider und Serviceroboter zur Entwicklung von VLA-Modellen."
+    },
+    "fr": {
+     "city": "Tokyo",
+     "country": "Japon",
+     "desc": "Organisation japonaise de recherche en robotique qui collecte des données d'exploitation de robots humanoïdes et de service pour développer des modèles VLA."
+    },
+    "pt": {
+     "city": "Tóquio",
+     "country": "Japão",
+     "desc": "Organização japonesa de pesquisa em robótica que coleta dados de operação de robôs humanoides e de serviço para desenvolver modelos VLA."
+    },
+    "zh": {
+     "city": "东京",
+     "country": "日本",
+     "desc": "日本机器人研究组织，收集人形和服务机器人的运行数据以开发VLA模型。"
+    }
+   }
+  },
+  {
+   "id": "cmu",
+   "city": "Pittsburgh",
+   "country": "USA",
+   "desc": "Képzés humanoid és robotikai témában: MS in Robotic Systems Development (MRSD)",
+   "lat": 40.44,
+   "lng": -79.99,
+   "name": "Carnegie Mellon University",
+   "roles": [
+    "oktatas"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Pittsburgh",
+     "country": "United States",
+     "desc": "Training in humanoid robotics and AI: MS in Robotic Systems Development (MRSD)"
+    },
+    "es": {
+     "city": "Pittsburgh",
+     "country": "Estados Unidos",
+     "desc": "Formación en robótica humanoide e IA: MS in Robotic Systems Development (MRSD)"
+    },
+    "de": {
+     "city": "Pittsburgh",
+     "country": "Vereinigte Staaten",
+     "desc": "Weiterbildung zu humanoider Robotik und KI: MS in Robotic Systems Development (MRSD)"
+    },
+    "fr": {
+     "city": "Pittsburgh",
+     "country": "États-Unis",
+     "desc": "Formation en robotique humanoïde et IA : MS in Robotic Systems Development (MRSD)"
+    },
+    "pt": {
+     "city": "Pittsburgh",
+     "country": "Estados Unidos",
+     "desc": "Formação em robótica humanoide e IA: MS in Robotic Systems Development (MRSD)"
+    },
+    "zh": {
+     "city": "匹兹堡",
+     "country": "美国",
+     "desc": "人形机器人与AI培训：MS in Robotic Systems Development (MRSD)"
+    }
+   }
+  },
+  {
+   "id": "edgeai",
+   "city": "Seattle",
+   "country": "USA",
+   "desc": "Képzés humanoid és robotikai témában: Physical AI: Embodied Intelligence at the Edge Certification",
+   "lat": 47.61,
+   "lng": -122.33,
+   "name": "EDGE AI FOUNDATION",
+   "roles": [
+    "oktatas"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Seattle",
+     "country": "United States",
+     "desc": "Training in humanoid robotics and AI: Physical AI: Embodied Intelligence at the Edge Certification"
+    },
+    "es": {
+     "city": "Seattle",
+     "country": "Estados Unidos",
+     "desc": "Formación en robótica humanoide e IA: Physical AI: Embodied Intelligence at the Edge Certification"
+    },
+    "de": {
+     "city": "Seattle",
+     "country": "Vereinigte Staaten",
+     "desc": "Weiterbildung zu humanoider Robotik und KI: Physical AI: Embodied Intelligence at the Edge Certification"
+    },
+    "fr": {
+     "city": "Seattle",
+     "country": "États-Unis",
+     "desc": "Formation en robotique humanoïde et IA : Physical AI: Embodied Intelligence at the Edge Certification"
+    },
+    "pt": {
+     "city": "Seattle",
+     "country": "Estados Unidos",
+     "desc": "Formação em robótica humanoide e IA: Physical AI: Embodied Intelligence at the Edge Certification"
+    },
+    "zh": {
+     "city": "西雅图",
+     "country": "美国",
+     "desc": "人形机器人与AI培训：Physical AI: Embodied Intelligence at the Edge Certification"
+    }
+   }
+  },
+  {
+   "id": "elteedih",
+   "city": "Budapest",
+   "country": "Magyarország",
+   "desc": "Képzés humanoid és robotikai témában: AI-képzések vállalkozásoknak (MI-projekttervezés, jog és etika)",
+   "lat": 47.5,
+   "lng": 19.04,
+   "name": "ELTE AI EDIH",
+   "roles": [
+    "oktatas"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Budapest",
+     "country": "Hungary",
+     "desc": "Training in humanoid robotics and AI: AI-képzések vállalkozásoknak (MI-projekttervezés, jog és etika)"
+    },
+    "es": {
+     "city": "Budapest",
+     "country": "Hungría",
+     "desc": "Formación en robótica humanoide e IA: AI-képzések vállalkozásoknak (MI-projekttervezés, jog és etika)"
+    },
+    "de": {
+     "city": "Budapest",
+     "country": "Ungarn",
+     "desc": "Weiterbildung zu humanoider Robotik und KI: AI-képzések vállalkozásoknak (MI-projekttervezés, jog és etika)"
+    },
+    "fr": {
+     "city": "Budapest",
+     "country": "Hongrie",
+     "desc": "Formation en robotique humanoïde et IA : AI-képzések vállalkozásoknak (MI-projekttervezés, jog és etika)"
+    },
+    "pt": {
+     "city": "Budapeste",
+     "country": "Hungria",
+     "desc": "Formação em robótica humanoide e IA: AI-képzések vállalkozásoknak (MI-projekttervezés, jog és etika)"
+    },
+    "zh": {
+     "city": "布达佩斯",
+     "country": "匈牙利",
+     "desc": "人形机器人与AI培训：AI-képzések vállalkozásoknak (MI-projekttervezés, jog és etika)"
+    }
+   }
+  },
+  {
+   "id": "epfl",
+   "city": "Lausanne",
+   "country": "Svájc",
+   "desc": "Képzés humanoid és robotikai témában: Master in Robotics",
+   "lat": 46.52,
+   "lng": 6.63,
+   "name": "EPFL",
+   "roles": [
+    "oktatas"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Lausanne",
+     "country": "Switzerland",
+     "desc": "Training in humanoid robotics and AI: Master in Robotics"
+    },
+    "es": {
+     "city": "Lausanne",
+     "country": "Suiza",
+     "desc": "Formación en robótica humanoide e IA: Master in Robotics"
+    },
+    "de": {
+     "city": "Lausanne",
+     "country": "Schweiz",
+     "desc": "Weiterbildung zu humanoider Robotik und KI: Master in Robotics"
+    },
+    "fr": {
+     "city": "Lausanne",
+     "country": "Suisse",
+     "desc": "Formation en robotique humanoïde et IA : Master in Robotics"
+    },
+    "pt": {
+     "city": "Lausana",
+     "country": "Suíça",
+     "desc": "Formação em robótica humanoide e IA: Master in Robotics"
+    },
+    "zh": {
+     "city": "洛桑",
+     "country": "瑞士",
+     "desc": "人形机器人与AI培训：Master in Robotics"
+    }
+   }
+  },
+  {
+   "id": "eth",
+   "city": "Zürich",
+   "country": "Svájc",
+   "desc": "Képzés humanoid és robotikai témában: MSc Robotics, Systems and Control",
+   "lat": 47.38,
+   "lng": 8.54,
+   "name": "ETH Zürich",
+   "roles": [
+    "oktatas"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Zurich",
+     "country": "Switzerland",
+     "desc": "Training in humanoid robotics and AI: MSc Robotics, Systems and Control"
+    },
+    "es": {
+     "city": "Zúrich",
+     "country": "Suiza",
+     "desc": "Formación en robótica humanoide e IA: MSc Robotics, Systems and Control"
+    },
+    "de": {
+     "city": "Zürich",
+     "country": "Schweiz",
+     "desc": "Weiterbildung zu humanoider Robotik und KI: MSc Robotics, Systems and Control"
+    },
+    "fr": {
+     "city": "Zurich",
+     "country": "Suisse",
+     "desc": "Formation en robotique humanoïde et IA : MSc Robotics, Systems and Control"
+    },
+    "pt": {
+     "city": "Zurique",
+     "country": "Suíça",
+     "desc": "Formação em robótica humanoide e IA: MSc Robotics, Systems and Control"
+    },
+    "zh": {
+     "city": "苏黎世",
+     "country": "瑞士",
+     "desc": "人形机器人与AI培训：MSc Robotics, Systems and Control"
+    }
+   }
+  },
+  {
+   "id": "mitxpro",
+   "city": "Cambridge, MA",
+   "country": "USA",
+   "desc": "Képzés humanoid és robotikai témában: Robotics Essentials",
+   "lat": 42.37,
+   "lng": -71.11,
+   "name": "MIT xPRO",
+   "roles": [
+    "oktatas"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Cambridge, MA",
+     "country": "United States",
+     "desc": "Training in humanoid robotics and AI: Robotics Essentials"
+    },
+    "es": {
+     "city": "Cambridge, MA",
+     "country": "Estados Unidos",
+     "desc": "Formación en robótica humanoide e IA: Robotics Essentials"
+    },
+    "de": {
+     "city": "Cambridge, MA",
+     "country": "Vereinigte Staaten",
+     "desc": "Weiterbildung zu humanoider Robotik und KI: Robotics Essentials"
+    },
+    "fr": {
+     "city": "Cambridge, MA",
+     "country": "États-Unis",
+     "desc": "Formation en robotique humanoïde et IA : Robotics Essentials"
+    },
+    "pt": {
+     "city": "Cambridge, MA",
+     "country": "Estados Unidos",
+     "desc": "Formação em robótica humanoide e IA: Robotics Essentials"
+    },
+    "zh": {
+     "city": "剑桥",
+     "country": "美国",
+     "desc": "人形机器人与AI培训：Robotics Essentials"
+    }
+   }
+  },
+  {
+   "id": "northwestern",
+   "city": "Evanston",
+   "country": "USA",
+   "desc": "Képzés humanoid és robotikai témában: Modern Robotics: Mechanics, Planning, and Control",
+   "lat": 42.05,
+   "lng": -87.69,
+   "name": "Northwestern University (Coursera)",
+   "roles": [
+    "oktatas"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Evanston",
+     "country": "United States",
+     "desc": "Training in humanoid robotics and AI: Modern Robotics: Mechanics, Planning, and Control"
+    },
+    "es": {
+     "city": "Evanston",
+     "country": "Estados Unidos",
+     "desc": "Formación en robótica humanoide e IA: Modern Robotics: Mechanics, Planning, and Control"
+    },
+    "de": {
+     "city": "Evanston",
+     "country": "Vereinigte Staaten",
+     "desc": "Weiterbildung zu humanoider Robotik und KI: Modern Robotics: Mechanics, Planning, and Control"
+    },
+    "fr": {
+     "city": "Evanston",
+     "country": "États-Unis",
+     "desc": "Formation en robotique humanoïde et IA : Modern Robotics: Mechanics, Planning, and Control"
+    },
+    "pt": {
+     "city": "Evanston",
+     "country": "Estados Unidos",
+     "desc": "Formação em robótica humanoide e IA: Modern Robotics: Mechanics, Planning, and Control"
+    },
+    "zh": {
+     "city": "埃文斯顿",
+     "country": "美国",
+     "desc": "人形机器人与AI培训：Modern Robotics: Mechanics, Planning, and Control"
+    }
+   }
+  },
+  {
+   "id": "robotio",
+   "city": "Prága",
+   "country": "Csehország",
+   "desc": "Képzés humanoid és robotikai témában: Unitree G1 developer course & company workshops",
+   "lat": 50.08,
+   "lng": 14.44,
+   "name": "ROBOTio Academy",
+   "roles": [
+    "oktatas"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Prague",
+     "country": "Czech Republic",
+     "desc": "Training in humanoid robotics and AI: Unitree G1 developer course & company workshops"
+    },
+    "es": {
+     "city": "Praga",
+     "country": "Chequia",
+     "desc": "Formación en robótica humanoide e IA: Unitree G1 developer course & company workshops"
+    },
+    "de": {
+     "city": "Prag",
+     "country": "Tschechien",
+     "desc": "Weiterbildung zu humanoider Robotik und KI: Unitree G1 developer course & company workshops"
+    },
+    "fr": {
+     "city": "Prague",
+     "country": "Tchéquie",
+     "desc": "Formation en robotique humanoïde et IA : Unitree G1 developer course & company workshops"
+    },
+    "pt": {
+     "city": "Praga",
+     "country": "Tchéquia",
+     "desc": "Formação em robótica humanoide e IA: Unitree G1 developer course & company workshops"
+    },
+    "zh": {
+     "city": "布拉格",
+     "country": "捷克",
+     "desc": "人形机器人与AI培训：Unitree G1 developer course & company workshops"
+    }
+   }
+  },
+  {
+   "id": "robouniversity",
+   "city": "New York",
+   "country": "USA",
+   "desc": "Képzés humanoid és robotikai témában: Unitree G1 developer courses",
+   "lat": 40.71,
+   "lng": -74.01,
+   "name": "RoboUniversity (RoboStore)",
+   "roles": [
+    "oktatas"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "New York",
+     "country": "United States",
+     "desc": "Training in humanoid robotics and AI: Unitree G1 developer courses"
+    },
+    "es": {
+     "city": "Nueva York",
+     "country": "Estados Unidos",
+     "desc": "Formación en robótica humanoide e IA: Unitree G1 developer courses"
+    },
+    "de": {
+     "city": "New York",
+     "country": "Vereinigte Staaten",
+     "desc": "Weiterbildung zu humanoider Robotik und KI: Unitree G1 developer courses"
+    },
+    "fr": {
+     "city": "New York",
+     "country": "États-Unis",
+     "desc": "Formation en robotique humanoïde et IA : Unitree G1 developer courses"
+    },
+    "pt": {
+     "city": "Nova York",
+     "country": "Estados Unidos",
+     "desc": "Formação em robótica humanoide e IA: Unitree G1 developer courses"
+    },
+    "zh": {
+     "city": "纽约",
+     "country": "美国",
+     "desc": "人形机器人与AI培训：Unitree G1 developer courses"
+    }
+   }
+  },
+  {
+   "id": "tum",
+   "city": "München",
+   "country": "Németország",
+   "desc": "Képzés humanoid és robotikai témában: MSc Robotics, Cognition, Intelligence",
+   "lat": 48.14,
+   "lng": 11.58,
+   "name": "TU München",
+   "roles": [
+    "oktatas"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Munich",
+     "country": "Germany",
+     "desc": "Training in humanoid robotics and AI: MSc Robotics, Cognition, Intelligence"
+    },
+    "es": {
+     "city": "Múnich",
+     "country": "Alemania",
+     "desc": "Formación en robótica humanoide e IA: MSc Robotics, Cognition, Intelligence"
+    },
+    "de": {
+     "city": "München",
+     "country": "Deutschland",
+     "desc": "Weiterbildung zu humanoider Robotik und KI: MSc Robotics, Cognition, Intelligence"
+    },
+    "fr": {
+     "city": "Munich",
+     "country": "Allemagne",
+     "desc": "Formation en robotique humanoïde et IA : MSc Robotics, Cognition, Intelligence"
+    },
+    "pt": {
+     "city": "Munique",
+     "country": "Alemanha",
+     "desc": "Formação em robótica humanoide e IA: MSc Robotics, Cognition, Intelligence"
+    },
+    "zh": {
+     "city": "慕尼黑",
+     "country": "德国",
+     "desc": "人形机器人与AI培训：MSc Robotics, Cognition, Intelligence"
+    }
+   }
+  },
+  {
+   "id": "tec",
+   "city": "Monterrey",
+   "country": "Mexikó",
+   "desc": "Képzés humanoid és robotikai témában: Ingeniería en Robótica y Sistemas Digitales (IRS)",
+   "lat": 25.69,
+   "lng": -100.32,
+   "name": "Tecnológico de Monterrey",
+   "roles": [
+    "oktatas"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Monterrey",
+     "country": "Mexico",
+     "desc": "Training in humanoid robotics and AI: Ingeniería en Robótica y Sistemas Digitales (IRS)"
+    },
+    "es": {
+     "city": "Monterrey",
+     "country": "México",
+     "desc": "Formación en robótica humanoide e IA: Ingeniería en Robótica y Sistemas Digitales (IRS)"
+    },
+    "de": {
+     "city": "Monterrey",
+     "country": "Mexiko",
+     "desc": "Weiterbildung zu humanoider Robotik und KI: Ingeniería en Robótica y Sistemas Digitales (IRS)"
+    },
+    "fr": {
+     "city": "Monterrey",
+     "country": "Mexique",
+     "desc": "Formation en robotique humanoïde et IA : Ingeniería en Robótica y Sistemas Digitales (IRS)"
+    },
+    "pt": {
+     "city": "Monterrey",
+     "country": "México",
+     "desc": "Formação em robótica humanoide e IA: Ingeniería en Robótica y Sistemas Digitales (IRS)"
+    },
+    "zh": {
+     "city": "蒙特雷",
+     "country": "墨西哥",
+     "desc": "人形机器人与AI培训：Ingeniería en Robótica y Sistemas Digitales (IRS)"
+    }
+   }
+  },
+  {
+   "id": "ucberkeley",
+   "city": "Berkeley",
+   "country": "USA",
+   "desc": "Képzés humanoid és robotikai témában: AI: Business Strategies and Applications",
+   "lat": 37.87,
+   "lng": -122.27,
+   "name": "UC Berkeley Executive Education",
+   "roles": [
+    "oktatas"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Berkeley",
+     "country": "United States",
+     "desc": "Training in humanoid robotics and AI: AI: Business Strategies and Applications"
+    },
+    "es": {
+     "city": "Berkeley",
+     "country": "Estados Unidos",
+     "desc": "Formación en robótica humanoide e IA: AI: Business Strategies and Applications"
+    },
+    "de": {
+     "city": "Berkeley",
+     "country": "Vereinigte Staaten",
+     "desc": "Weiterbildung zu humanoider Robotik und KI: AI: Business Strategies and Applications"
+    },
+    "fr": {
+     "city": "Berkeley",
+     "country": "États-Unis",
+     "desc": "Formation en robotique humanoïde et IA : AI: Business Strategies and Applications"
+    },
+    "pt": {
+     "city": "Berkeley",
+     "country": "Estados Unidos",
+     "desc": "Formação em robótica humanoide e IA: AI: Business Strategies and Applications"
+    },
+    "zh": {
+     "city": "伯克利",
+     "country": "美国",
+     "desc": "人形机器人与AI培训：AI: Business Strategies and Applications"
+    }
+   }
+  },
+  {
+   "id": "udacity",
+   "city": "Mountain View",
+   "country": "USA",
+   "desc": "Képzés humanoid és robotikai témában: Robotics Software Engineer Nanodegree",
+   "lat": 37.39,
+   "lng": -122.08,
+   "name": "Udacity",
+   "roles": [
+    "oktatas"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Mountain View",
+     "country": "United States",
+     "desc": "Training in humanoid robotics and AI: Robotics Software Engineer Nanodegree"
+    },
+    "es": {
+     "city": "Mountain View",
+     "country": "Estados Unidos",
+     "desc": "Formación en robótica humanoide e IA: Robotics Software Engineer Nanodegree"
+    },
+    "de": {
+     "city": "Mountain View",
+     "country": "Vereinigte Staaten",
+     "desc": "Weiterbildung zu humanoider Robotik und KI: Robotics Software Engineer Nanodegree"
+    },
+    "fr": {
+     "city": "Mountain View",
+     "country": "États-Unis",
+     "desc": "Formation en robotique humanoïde et IA : Robotics Software Engineer Nanodegree"
+    },
+    "pt": {
+     "city": "Mountain View",
+     "country": "Estados Unidos",
+     "desc": "Formação em robótica humanoide e IA: Robotics Software Engineer Nanodegree"
+    },
+    "zh": {
+     "city": "山景城",
+     "country": "美国",
+     "desc": "人形机器人与AI培训：Robotics Software Engineer Nanodegree"
+    }
+   }
+  },
+  {
+   "id": "universalrobots",
+   "city": "Odense",
+   "country": "Dánia",
+   "desc": "Képzés humanoid és robotikai témában: UR Academy",
+   "lat": 55.4,
+   "lng": 10.4,
+   "name": "Universal Robots",
+   "roles": [
+    "oktatas"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Odense",
+     "country": "Denmark",
+     "desc": "Training in humanoid robotics and AI: UR Academy"
+    },
+    "es": {
+     "city": "Odense",
+     "country": "Dinamarca",
+     "desc": "Formación en robótica humanoide e IA: UR Academy"
+    },
+    "de": {
+     "city": "Odense",
+     "country": "Dänemark",
+     "desc": "Weiterbildung zu humanoider Robotik und KI: UR Academy"
+    },
+    "fr": {
+     "city": "Odense",
+     "country": "Danemark",
+     "desc": "Formation en robotique humanoïde et IA : UR Academy"
+    },
+    "pt": {
+     "city": "Odense",
+     "country": "Dinamarca",
+     "desc": "Formação em robótica humanoide e IA: UR Academy"
+    },
+    "zh": {
+     "city": "欧登塞",
+     "country": "丹麦",
+     "desc": "人形机器人与AI培训：UR Academy"
+    }
+   }
+  },
+  {
+   "id": "brl",
+   "city": "Bristol",
+   "country": "Egyesült Királyság",
+   "desc": "Képzés humanoid és robotikai témában: MSc Robotics",
+   "lat": 51.45,
+   "lng": -2.59,
+   "name": "University of Bristol & UWE (Bristol Robotics Lab)",
+   "roles": [
+    "oktatas"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Bristol",
+     "country": "United Kingdom",
+     "desc": "Training in humanoid robotics and AI: MSc Robotics"
+    },
+    "es": {
+     "city": "Bristol",
+     "country": "Reino Unido",
+     "desc": "Formación en robótica humanoide e IA: MSc Robotics"
+    },
+    "de": {
+     "city": "Bristol",
+     "country": "Vereinigtes Königreich",
+     "desc": "Weiterbildung zu humanoider Robotik und KI: MSc Robotics"
+    },
+    "fr": {
+     "city": "Bristol",
+     "country": "Royaume-Uni",
+     "desc": "Formation en robotique humanoïde et IA : MSc Robotics"
+    },
+    "pt": {
+     "city": "Bristol",
+     "country": "Reino Unido",
+     "desc": "Formação em robótica humanoide e IA: MSc Robotics"
+    },
+    "zh": {
+     "city": "布里斯托尔",
+     "country": "英国",
+     "desc": "人形机器人与AI培训：MSc Robotics"
+    }
+   }
+  },
+  {
+   "id": "canterbury",
+   "city": "Christchurch",
+   "country": "Új-Zéland",
+   "desc": "Képzés humanoid és robotikai témában: Human-Robot Interaction – Professional Certificate",
+   "lat": -43.53,
+   "lng": 172.64,
+   "name": "University of Canterbury (edX)",
+   "roles": [
+    "oktatas"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Christchurch",
+     "country": "New Zealand",
+     "desc": "Training in humanoid robotics and AI: Human-Robot Interaction – Professional Certificate"
+    },
+    "es": {
+     "city": "Christchurch",
+     "country": "Nueva Zelanda",
+     "desc": "Formación en robótica humanoide e IA: Human-Robot Interaction – Professional Certificate"
+    },
+    "de": {
+     "city": "Christchurch",
+     "country": "Neuseeland",
+     "desc": "Weiterbildung zu humanoider Robotik und KI: Human-Robot Interaction – Professional Certificate"
+    },
+    "fr": {
+     "city": "Christchurch",
+     "country": "Nouvelle-Zélande",
+     "desc": "Formation en robotique humanoïde et IA : Human-Robot Interaction – Professional Certificate"
+    },
+    "pt": {
+     "city": "Christchurch",
+     "country": "Nova Zelândia",
+     "desc": "Formação em robótica humanoide e IA: Human-Robot Interaction – Professional Certificate"
+    },
+    "zh": {
+     "city": "基督城",
+     "country": "新西兰",
+     "desc": "人形机器人与AI培训：Human-Robot Interaction – Professional Certificate"
+    }
+   }
+  },
+  {
+   "id": "upenn",
+   "city": "Philadelphia",
+   "country": "USA",
+   "desc": "Képzés humanoid és robotikai témában: Robotics MicroMasters",
+   "lat": 39.95,
+   "lng": -75.17,
+   "name": "University of Pennsylvania (edX)",
+   "roles": [
+    "oktatas"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Philadelphia",
+     "country": "United States",
+     "desc": "Training in humanoid robotics and AI: Robotics MicroMasters"
+    },
+    "es": {
+     "city": "Filadelfia",
+     "country": "Estados Unidos",
+     "desc": "Formación en robótica humanoide e IA: Robotics MicroMasters"
+    },
+    "de": {
+     "city": "Philadelphia",
+     "country": "Vereinigte Staaten",
+     "desc": "Weiterbildung zu humanoider Robotik und KI: Robotics MicroMasters"
+    },
+    "fr": {
+     "city": "Philadelphia",
+     "country": "États-Unis",
+     "desc": "Formation en robotique humanoïde et IA : Robotics MicroMasters"
+    },
+    "pt": {
+     "city": "Filadélfia",
+     "country": "Estados Unidos",
+     "desc": "Formação em robótica humanoide e IA: Robotics MicroMasters"
+    },
+    "zh": {
+     "city": "费城",
+     "country": "美国",
+     "desc": "人形机器人与AI培训：Robotics MicroMasters"
+    }
+   }
   }
  ],
  "links": [
@@ -27912,7 +31512,7 @@
   },
   {
    "id": "j_persona_assembly_tech2",
-   "actor": "",
+   "actor": "personaai",
    "company": "Persona AI",
    "title": "Robotösszeszerelő technikus (II. szint)",
    "summary": "Humanoid robotok és részegységeik összeszerelése a houstoni csapatban; a pontos követelmények a cég hirdetésében olvashatók.",
@@ -27957,7 +31557,7 @@
   },
   {
    "id": "j_persona_precision_tech3",
-   "actor": "",
+   "actor": "personaai",
    "company": "Persona AI",
    "title": "Precíziós összeszerelő technikus (III. szint)",
    "summary": "Humanoid robotok finommechanikai részegységeinek precíziós szerelése; a pontos követelmények a cég hirdetésében olvashatók.",
@@ -28002,7 +31602,7 @@
   },
   {
    "id": "j_persona_field_spec",
-   "actor": "",
+   "actor": "personaai",
    "company": "Persona AI",
    "title": "Terepi robotüzemeltetési szakember (III. szint)",
    "summary": "Persona AI humanoidok terepi üzemeltetése és támogatása; a pontos követelmények a cég hirdetésében olvashatók.",
@@ -28047,7 +31647,7 @@
   },
   {
    "id": "j_persona_field_software",
-   "actor": "",
+   "actor": "personaai",
    "company": "Persona AI",
    "title": "Senior terepi robotikai szoftverszakember",
    "summary": "A humanoidflotta terepi szoftvereinek fejlesztése és hibaelhárítása akár 35% utazással; 5+ év robotikai szoftveres tapasztalat, Python, Bash és Linux kell.",
@@ -28322,7 +31922,7 @@
   },
   {
    "id": "j_telexistence_data_oper",
-   "actor": "",
+   "actor": "telexistence",
    "company": "Telexistence",
    "title": "Robotadatgyűjtő operátor (részmunkaidő)",
    "summary": "Humanoid robotokat irányít távolról előre megírt forgatókönyvek szerint, hogy megtanulják a mozdulatokat; diploma és japántudás-követelmény nincs megadva, gépek és AI iránti érdeklődés elég.",
@@ -28368,7 +31968,7 @@
   },
   {
    "id": "j_telexistence_data_sv",
-   "actor": "",
+   "actor": "telexistence",
    "company": "Telexistence",
    "title": "Robotadatgyűjtő központ felügyelő",
    "summary": "Egy kb. 100 operátoros központ műszakjait, képzését és minőségét vezeti, ahol humanoid robotokat tanítanak; vezetői vagy felügyeleti tapasztalat és Excel kell, robotos előélet nem.",
@@ -28414,7 +32014,7 @@
   },
   {
    "id": "j_airoa_teleop_umi",
-   "actor": "",
+   "actor": "airoa",
    "company": "AI Robot Association (AIRoA)",
    "title": "Robotmérnök (teleoperáció / UMI)",
    "summary": "Teleoperációs rendszereket épít humanoid és szervizrobotokhoz, és javítja az imitációs tanuláshoz gyűjtött demonstrációs adatok minőségét; ROS-tapasztalat és 2–3 év gyakorlat kell, a japán beszélt szint változó jelzésű.",
@@ -28460,7 +32060,7 @@
   },
   {
    "id": "j_telexistence_hw_head",
-   "actor": "",
+   "actor": "telexistence",
    "company": "Telexistence",
    "title": "Hardverfejlesztési vezető, humanoid csapat",
    "summary": "A humanoid robot (kétkarú mobil manipulátor) mechanikai fejlesztését vezeti a prototípustól a gyártásig; vezetői tapasztalat, gépészeti tervezés és angol kell.",
@@ -28690,7 +32290,7 @@
   {
    "id": "f_1x_b",
    "company": "1X Technologies",
-   "actor": "",
+   "actor": "onex",
    "country": "us",
    "date": "2024-01-11",
    "round": "Series B",
@@ -28748,7 +32348,7 @@
   {
    "id": "f_ai2_b",
    "company": "AI² Robotics",
-   "actor": "",
+   "actor": "ai2robotics",
    "country": "cn",
    "date": "2026-02-23",
    "round": "Series B",
@@ -28766,7 +32366,7 @@
   {
    "id": "f_galaxea_b",
    "company": "Galaxea AI",
-   "actor": "",
+   "actor": "galaxea",
    "country": "cn",
    "date": "2026-02-12",
    "round": "Series B",
@@ -28785,7 +32385,7 @@
   {
    "id": "f_galaxea_2",
    "company": "Galaxea AI",
-   "actor": "",
+   "actor": "galaxea",
    "country": "cn",
    "date": "2026-04-02",
    "round": "",
@@ -28803,7 +32403,7 @@
   {
    "id": "f_xsquare_a",
    "company": "X Square Robot",
-   "actor": "",
+   "actor": "xsquare",
    "country": "cn",
    "date": "2026-01",
    "round": "Series A",
@@ -29308,7 +32908,7 @@
    "part": "agy",
    "sub": "vla",
    "company": "Physical Intelligence",
-   "actor": "",
+   "actor": "physicalintelligence",
    "country": "us",
    "text": "π0 univerzális robot-alapmodell",
    "tr": {
@@ -29337,7 +32937,7 @@
    "part": "agy",
    "sub": "vla",
    "company": "Skild AI",
-   "actor": "",
+   "actor": "skildai",
    "country": "us",
    "text": "Hardverfüggetlen, általános robotagy (Skild Brain)",
    "tr": {
@@ -29366,7 +32966,7 @@
    "part": "agy",
    "sub": "vla",
    "company": "Google DeepMind",
-   "actor": "",
+   "actor": "deepmind",
    "country": "gb",
    "text": "Gemini Robotics alapmodellek",
    "tr": {
@@ -29395,7 +32995,7 @@
    "part": "agy",
    "sub": "vla",
    "company": "Covariant",
-   "actor": "",
+   "actor": "covariant",
    "country": "us",
    "text": "Ipari manipulációs és látás-nyelv modellek",
    "tr": {
@@ -29424,7 +33024,7 @@
    "part": "agy",
    "sub": "world",
    "company": "World Labs",
-   "actor": "",
+   "actor": "worldlabs",
    "country": "us",
    "text": "Térbeli intelligencia, fizikai világmodellek",
    "tr": {
@@ -29453,7 +33053,7 @@
    "part": "agy",
    "sub": "world",
    "company": "Hexagon AB",
-   "actor": "",
+   "actor": "hexagon",
    "country": "se",
    "text": "Digitális iker, metrológia, ipari szimuláció",
    "tr": {
@@ -29511,7 +33111,7 @@
    "part": "agy",
    "sub": "edge",
    "company": "Qualcomm",
-   "actor": "",
+   "actor": "qualcomm",
    "country": "us",
    "text": "Robotikai Edge AI chipek",
    "tr": {
@@ -29540,7 +33140,7 @@
    "part": "agy",
    "sub": "edge",
    "company": "Infineon Technologies",
-   "actor": "",
+   "actor": "infineon",
    "country": "de",
    "text": "Vezérlőchipek, teljesítményelektronika, szenzorok",
    "tr": {
@@ -29569,7 +33169,7 @@
    "part": "agy",
    "sub": "edge",
    "company": "STMicroelectronics",
-   "actor": "",
+   "actor": "st",
    "country": "ch",
    "text": "Mikrokontrollerek és Edge AI félvezetők",
    "tr": {
@@ -29598,7 +33198,7 @@
    "part": "agy",
    "sub": "edge",
    "company": "Horizon Robotics",
-   "actor": "",
+   "actor": "horizonrobotics",
    "country": "cn",
    "text": "Beágyazott AI-processzorok",
    "tr": {
@@ -29627,7 +33227,7 @@
    "part": "agy",
    "sub": "mem",
    "company": "Archetype AI",
-   "actor": "",
+   "actor": "archetypeai",
    "country": "us",
    "text": "Szenzoradatokból épülő fizikai memória",
    "tr": {
@@ -29685,7 +33285,7 @@
    "part": "agy",
    "sub": "mem",
    "company": "Micron Technology",
-   "actor": "",
+   "actor": "micron",
    "country": "us",
    "text": "Alacsony fogyasztású, nagy sávszélességű memória",
    "tr": {
@@ -29714,7 +33314,7 @@
    "part": "agy",
    "sub": "mem",
    "company": "Samsung Electronics",
-   "actor": "",
+   "actor": "samsung",
    "country": "kr",
    "text": "Fedélzeti tárolók és AI-memóriachipek",
    "tr": {
@@ -29743,7 +33343,7 @@
    "part": "agy",
    "sub": "loco",
    "company": "Flexion Robotics",
-   "actor": "",
+   "actor": "flexion",
    "country": "ch",
    "text": "Mozgásvezérlő és egyensúlyozó AI (ETH Zürich spin-off)",
    "tr": {
@@ -29772,7 +33372,7 @@
    "part": "agy",
    "sub": "loco",
    "company": "Field AI",
-   "actor": "",
+   "actor": "fieldai",
    "country": "us",
    "text": "Kockázattudatos terepi mozgástervezés",
    "tr": {
@@ -29830,7 +33430,7 @@
    "part": "agy",
    "sub": "drv",
    "company": "Texas Instruments",
-   "actor": "",
+   "actor": "ti",
    "country": "us",
    "text": "Valós idejű motorvezérlő IC-k és interfészek",
    "tr": {
@@ -29859,7 +33459,7 @@
    "part": "agy",
    "sub": "drv",
    "company": "Analog Devices",
-   "actor": "",
+   "actor": "analogdevices",
    "country": "us",
    "text": "Precíziós jelátvitel, motorvezérlés, robotbuszok",
    "tr": {
@@ -29888,7 +33488,7 @@
    "part": "agy",
    "sub": "auto",
    "company": "Siemens",
-   "actor": "",
+   "actor": "siemens",
    "country": "de",
    "text": "Ipari AI, digitális iker, vezérlőrendszerek",
    "tr": {
@@ -29917,7 +33517,7 @@
    "part": "agy",
    "sub": "auto",
    "company": "Bosch",
-   "actor": "",
+   "actor": "bosch",
    "country": "de",
    "text": "Szenzorika, vezérléstechnika, gyártás",
    "tr": {
@@ -29975,7 +33575,7 @@
    "part": "kar",
    "sub": "act",
    "company": "Maxon Group",
-   "actor": "",
+   "actor": "maxon",
    "country": "ch",
    "text": "Nagy nyomatéksűrűségű BLDC motorok és hajtóművek",
    "tr": {
@@ -30004,7 +33604,7 @@
    "part": "kar",
    "sub": "act",
    "company": "FAULHABER",
-   "actor": "",
+   "actor": "faulhaber",
    "country": "de",
    "text": "Miniatűr motorok és hajtóművek robotkezekhez",
    "tr": {
@@ -30033,7 +33633,7 @@
    "part": "kar",
    "sub": "act",
    "company": "TQ-RoboDrive",
-   "actor": "",
+   "actor": "tqrobodrive",
    "country": "de",
    "text": "Könnyű, nagy nyomatékú keret nélküli motorok",
    "tr": {
@@ -30062,7 +33662,7 @@
    "part": "kar",
    "sub": "act",
    "company": "Kollmorgen",
-   "actor": "",
+   "actor": "kollmorgen",
    "country": "us",
    "text": "Keret nélküli motorok humanoid ízületekhez",
    "tr": {
@@ -30091,7 +33691,7 @@
    "part": "kar",
    "sub": "act",
    "company": "ThinGap",
-   "actor": "",
+   "actor": "thingap",
    "country": "us",
    "text": "Vasmentes állórészű, nagy nyomatéksűrűségű motorok",
    "tr": {
@@ -30120,7 +33720,7 @@
    "part": "kar",
    "sub": "act",
    "company": "T-Motor",
-   "actor": "",
+   "actor": "tmotor",
    "country": "cn",
    "text": "Költséghatékony nyomatékmotorok, kvázi-direkt aktuátorok",
    "tr": {
@@ -30178,7 +33778,7 @@
    "part": "kar",
    "sub": "act",
    "company": "Leaderdrive",
-   "actor": "",
+   "actor": "leaderdrive",
    "country": "cn",
    "text": "Nagy sorozatban gyártott hullámhajtóművek",
    "tr": {
@@ -30207,7 +33807,7 @@
    "part": "kar",
    "sub": "lin",
    "company": "Ewellix (Schaeffler)",
-   "actor": "",
+   "actor": "ewellix",
    "country": "se",
    "text": "Bolygógörgős orsók lábízületekhez",
    "tr": {
@@ -30236,7 +33836,7 @@
    "part": "kar",
    "sub": "lin",
    "company": "Sanhua Intelligent Controls",
-   "actor": "",
+   "actor": "sanhua",
    "country": "cn",
    "text": "Elektromechanikus lineáris és forgó aktuátorok",
    "tr": {
@@ -30265,7 +33865,7 @@
    "part": "kar",
    "sub": "lin",
    "company": "Tuopu Group",
-   "actor": "",
+   "actor": "tuopu",
    "country": "cn",
    "text": "Integrált lineáris aktuátorok",
    "tr": {
@@ -30294,7 +33894,7 @@
    "part": "kar",
    "sub": "lin",
    "company": "SKF",
-   "actor": "",
+   "actor": "skf",
    "country": "se",
    "text": "Precíziós ízületi csapágyak",
    "tr": {
@@ -30323,7 +33923,7 @@
    "part": "kar",
    "sub": "enc",
    "company": "HEIDENHAIN",
-   "actor": "",
+   "actor": "heidenhain",
    "country": "de",
    "text": "Nagy pontosságú szög- és forgásjeladók",
    "tr": {
@@ -30352,7 +33952,7 @@
    "part": "kar",
    "sub": "enc",
    "company": "RLS (Renishaw)",
-   "actor": "",
+   "actor": "rls",
    "country": "si",
    "text": "Mágneses forgásenkóderek",
    "tr": {
@@ -30381,7 +33981,7 @@
    "part": "kar",
    "sub": "enc",
    "company": "Balluff",
-   "actor": "",
+   "actor": "balluff",
    "country": "de",
    "text": "Pozíció- és távolságérzékelők",
    "tr": {
@@ -30410,7 +34010,7 @@
    "part": "kar",
    "sub": "dist",
    "company": "Robotline / Robotis.hu",
-   "actor": "",
+   "actor": "robotline",
    "country": "hu",
    "text": "Szervomotorok, hajtóművek, moduláris alkatrészek forgalmazása",
    "tr": {
@@ -30439,7 +34039,7 @@
    "part": "kez",
    "sub": "hand",
    "company": "Allonic",
-   "actor": "",
+   "actor": "allonic",
    "country": "hu",
    "text": "3D szövéssel gyártott, ínvezérelt robotkéz és robottest",
    "tr": {
@@ -30468,7 +34068,7 @@
    "part": "kez",
    "sub": "hand",
    "company": "SCHUNK / TACTILIA Robotics",
-   "actor": "",
+   "actor": "schunk",
    "country": "de",
    "text": "Ötujjas ipari és humanoid robotkezek, megfogók",
    "tr": {
@@ -30497,7 +34097,7 @@
    "part": "kez",
    "sub": "hand",
    "company": "Shadow Robot Company",
-   "actor": "",
+   "actor": "shadowrobot",
    "country": "gb",
    "text": "20–24 szabadsági fokú kutatási és ipari robotkezek",
    "tr": {
@@ -30526,7 +34126,7 @@
    "part": "kez",
    "sub": "hand",
    "company": "ORCA Hand (ETH)",
-   "actor": "",
+   "actor": "orcahand",
    "country": "ch",
    "text": "Nyílt hardveres, ínvezérelt robotkéz",
    "tr": {
@@ -30555,7 +34155,7 @@
    "part": "kez",
    "sub": "hand",
    "company": "OnRobot",
-   "actor": "",
+   "actor": "onrobot",
    "country": "dk",
    "text": "Megfogók és csuklószenzorok (budapesti fejlesztőcsapattal)",
    "tr": {
@@ -30584,7 +34184,7 @@
    "part": "kez",
    "sub": "hand",
    "company": "Inspire-Robots",
-   "actor": "",
+   "actor": "inspirerobots",
    "country": "cn",
    "text": "Kompakt, erőszabályozott többujjas kezek",
    "tr": {
@@ -30613,7 +34213,7 @@
    "part": "kez",
    "sub": "hand",
    "company": "Linkerbot",
-   "actor": "",
+   "actor": "linkerbot",
    "country": "cn",
    "text": "Sok szabadsági fokú, szenzoros robotkezek",
    "tr": {
@@ -30642,7 +34242,7 @@
    "part": "kez",
    "sub": "ft",
    "company": "Bota Systems",
-   "actor": "",
+   "actor": "botasystems",
    "country": "ch",
    "text": "Többtengelyes erő-nyomaték szenzorok csuklóba, bokába",
    "tr": {
@@ -30671,7 +34271,7 @@
    "part": "kez",
    "sub": "ft",
    "company": "ATI Industrial Automation",
-   "actor": "",
+   "actor": "ati",
    "country": "us",
    "text": "Ipari és robotikai erő-nyomaték érzékelők",
    "tr": {
@@ -30700,7 +34300,7 @@
    "part": "kez",
    "sub": "tac",
    "company": "SynTouch",
-   "actor": "",
+   "actor": "syntouch",
    "country": "us",
    "text": "Biomimetikus tapintó ujjbegyek",
    "tr": {
@@ -30729,7 +34329,7 @@
    "part": "kez",
    "sub": "tac",
    "company": "GelSight",
-   "actor": "",
+   "actor": "gelsight",
    "country": "us",
    "text": "Optikai, nagy felbontású tapintásérzékelők",
    "tr": {
@@ -30758,7 +34358,7 @@
    "part": "kez",
    "sub": "tac",
    "company": "XELA Robotics",
-   "actor": "",
+   "actor": "xela",
    "country": "jp",
    "text": "Háromtengelyes, nagy sűrűségű tapintóbőr",
    "tr": {
@@ -30787,7 +34387,7 @@
    "part": "fej",
    "sub": "vis",
    "company": "Intel RealSense",
-   "actor": "",
+   "actor": "realsense",
    "country": "us",
    "text": "Sztereó és RGB-D mélységkamerák",
    "tr": {
@@ -30816,7 +34416,7 @@
    "part": "fej",
    "sub": "vis",
    "company": "Orbbec",
-   "actor": "",
+   "actor": "orbbec",
    "country": "cn",
    "text": "3D látórendszerek és ToF kamerák",
    "tr": {
@@ -30845,7 +34445,7 @@
    "part": "fej",
    "sub": "vis",
    "company": "Sony Semiconductor",
-   "actor": "",
+   "actor": "sonysemi",
    "country": "jp",
    "text": "Nagy dinamikatartományú képérzékelők",
    "tr": {
@@ -30874,7 +34474,7 @@
    "part": "fej",
    "sub": "lidar",
    "company": "Ouster",
-   "actor": "",
+   "actor": "ouster",
    "country": "us",
    "text": "Digitális LiDAR szenzorok",
    "tr": {
@@ -30903,7 +34503,7 @@
    "part": "fej",
    "sub": "lidar",
    "company": "Hesai / RoboSense / Livox",
-   "actor": "",
+   "actor": "hesai",
    "country": "cn",
    "text": "Kompakt 3D LiDAR-ok fejbe és törzsbe",
    "tr": {
@@ -30932,7 +34532,7 @@
    "part": "lab",
    "sub": "imu",
    "company": "Bosch Sensortec",
-   "actor": "",
+   "actor": "boschsensortec",
    "country": "de",
    "text": "Precíziós MEMS gyorsulásmérők és giroszkópok",
    "tr": {
@@ -30961,7 +34561,7 @@
    "part": "lab",
    "sub": "imu",
    "company": "TDK InvenSense",
-   "actor": "",
+   "actor": "tdkinvensense",
    "country": "jp",
    "text": "Hattengelyes IMU-chipek",
    "tr": {
@@ -30990,7 +34590,7 @@
    "part": "torzs",
    "sub": "bat",
    "company": "CATL / Samsung SDI / Panasonic",
-   "actor": "",
+   "actor": "catl",
    "country": "cn",
    "text": "Nagy energiasűrűségű lítiumion- és szilárdtest-cellák",
    "tr": {
@@ -31019,7 +34619,7 @@
    "part": "torzs",
    "sub": "bat",
    "company": "Molicel",
-   "actor": "",
+   "actor": "molicel",
    "country": "tw",
    "text": "Nagy kisütési áramú hengeres cellák",
    "tr": {
@@ -31048,7 +34648,7 @@
    "part": "torzs",
    "sub": "bat",
    "company": "VARTA / PowerCo (VW)",
-   "actor": "",
+   "actor": "varta",
    "country": "de",
    "text": "Ipari és speciális lítiumion-megoldások",
    "tr": {

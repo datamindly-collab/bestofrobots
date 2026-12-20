@@ -6138,11 +6138,11 @@
   },
   {
    "id": "aidimme",
-   "city": "Valencia",
+   "city": "Paterna",
    "country": "Spanyolország",
    "desc": "Fém-, bútor- és faipari technológiai intézet; hangvezérelt és demonstrációból programozható robotkarokon (Naturbot, Robotrack) dolgozik, célja a robotika elérhetővé tétele kkv-knak.",
-   "lat": 39.47,
-   "lng": -0.38,
+   "lat": 39.5,
+   "lng": -0.44,
    "name": "AIDIMME",
    "roles": [
     "intezmeny"
@@ -6150,32 +6150,32 @@
    "size": 1,
    "tr": {
     "en": {
-     "city": "Valencia",
+     "city": "Paterna",
      "country": "Spain",
      "desc": "Technology institute for metal, furniture and wood; works on voice-controlled and demonstration-programmed robot arms (Naturbot, Robotrack) to make robotics accessible to SMEs."
     },
     "es": {
-     "city": "Valencia",
+     "city": "Paterna",
      "country": "España",
      "desc": "Instituto tecnológico del metal, mueble y madera; trabaja en brazos robóticos controlados por voz y programados por demostración (Naturbot, Robotrack) para acercar la robótica a las pymes."
     },
     "de": {
-     "city": "Valencia",
+     "city": "Paterna",
      "country": "Spanien",
      "desc": "Technologieinstitut für Metall, Möbel und Holz; arbeitet an sprachgesteuerten und per Demonstration programmierten Roboterarmen (Naturbot, Robotrack), um KMU den Zugang zur Robotik zu erleichtern."
     },
     "fr": {
-     "city": "Valence",
+     "city": "Paterna",
      "country": "Espagne",
      "desc": "Institut technologique du métal, du meuble et du bois ; travaille sur des bras robotisés commandés par la voix et programmés par démonstration (Naturbot, Robotrack) pour rendre la robotique accessible aux PME."
     },
     "pt": {
-     "city": "Valência",
+     "city": "Paterna",
      "country": "Espanha",
      "desc": "Instituto tecnológico do metal, móveis e madeira; trabalha em braços robóticos controlados por voz e programados por demonstração (Naturbot, Robotrack) para tornar a robótica acessível às PMEs."
     },
     "zh": {
-     "city": "瓦伦西亚",
+     "city": "帕特尔纳",
      "country": "西班牙",
      "desc": "金属、家具和木材技术研究所；研发语音控制和示教编程机械臂（Naturbot、Robotrack），让中小企业用得起机器人。"
     }
@@ -7580,7 +7580,7 @@
    "id": "onrobot",
    "city": "Odense",
    "country": "Dánia",
-   "desc": "Megfogók és csuklószenzorok (budapesti fejlesztőcsapattal)",
+   "desc": "Megfogók és csuklószenzorok (budapesti fejlesztőcsapattal) Budapesti fejlesztőcsapata külön szereplőként is szerepel.",
    "lat": 55.4,
    "lng": 10.4,
    "name": "OnRobot",
@@ -7592,32 +7592,32 @@
     "en": {
      "city": "Odense",
      "country": "Denmark",
-     "desc": "Grippers and wrist sensors (with a development team in Budapest)"
+     "desc": "Grippers and wrist sensors (with a development team in Budapest) Its Budapest development team is listed separately."
     },
     "es": {
      "city": "Odense",
      "country": "Dinamarca",
-     "desc": "Pinzas y sensores de muñeca (con equipo de desarrollo en Budapest)"
+     "desc": "Pinzas y sensores de muñeca (con equipo de desarrollo en Budapest) Su equipo de desarrollo en Budapest figura por separado."
     },
     "de": {
      "city": "Odense",
      "country": "Dänemark",
-     "desc": "Greifer und Handgelenksensoren (mit Entwicklerteam in Budapest)"
+     "desc": "Greifer und Handgelenksensoren (mit Entwicklerteam in Budapest) Das Entwicklungsteam in Budapest ist separat aufgeführt."
     },
     "fr": {
      "city": "Odense",
      "country": "Danemark",
-     "desc": "Pinces et capteurs de poignet (avec une équipe de développement à Budapest)"
+     "desc": "Pinces et capteurs de poignet (avec une équipe de développement à Budapest) Son équipe de développement à Budapest figure séparément."
     },
     "pt": {
      "city": "Odense",
      "country": "Dinamarca",
-     "desc": "Garras e sensores de pulso (com equipe de desenvolvimento em Budapeste)"
+     "desc": "Garras e sensores de pulso (com equipe de desenvolvimento em Budapeste) A equipe de desenvolvimento em Budapeste aparece separadamente."
     },
     "zh": {
      "city": "欧登塞",
      "country": "丹麦",
-     "desc": "夹爪与腕部传感器（布达佩斯设有研发团队）"
+     "desc": "夹爪与腕部传感器（布达佩斯设有研发团队）其布达佩斯研发团队单独列出。"
     }
    }
   },
@@ -9823,6 +9823,51 @@
      "city": "费城",
      "country": "美国",
      "desc": "人形机器人与AI培训：Robotics MicroMasters"
+    }
+   }
+  },
+  {
+   "id": "onrobot_budapest",
+   "city": "Budapest",
+   "country": "Magyarország",
+   "desc": "A dán OnRobot budapesti fejlesztőcsapata (OnRobot Hungary): megfogók és eszközök mechanikai tervezése, programozása és integrációja.",
+   "lat": 47.5,
+   "lng": 19.04,
+   "name": "OnRobot Budapest (fejlesztőközpont)",
+   "roles": [
+    "beszallito"
+   ],
+   "size": 1,
+   "tr": {
+    "en": {
+     "city": "Budapest",
+     "country": "Hungary",
+     "desc": "OnRobot's Budapest development team (OnRobot Hungary): mechanical design, programming and integration of grippers and end-of-arm tools."
+    },
+    "es": {
+     "city": "Budapest",
+     "country": "Hungría",
+     "desc": "El equipo de desarrollo de OnRobot en Budapest (OnRobot Hungary): diseño mecánico, programación e integración de pinzas y herramientas de final de brazo."
+    },
+    "de": {
+     "city": "Budapest",
+     "country": "Ungarn",
+     "desc": "Das Budapester Entwicklungsteam von OnRobot (OnRobot Hungary): mechanische Konstruktion, Programmierung und Integration von Greifern und Werkzeugen."
+    },
+    "fr": {
+     "city": "Budapest",
+     "country": "Hongrie",
+     "desc": "L'équipe de développement d'OnRobot à Budapest (OnRobot Hungary) : conception mécanique, programmation et intégration de préhenseurs et d'outils de bout de bras."
+    },
+    "pt": {
+     "city": "Budapeste",
+     "country": "Hungria",
+     "desc": "A equipe de desenvolvimento da OnRobot em Budapeste (OnRobot Hungary): projeto mecânico, programação e integração de garras e ferramentas de fim de braço."
+    },
+    "zh": {
+     "city": "布达佩斯",
+     "country": "匈牙利",
+     "desc": "OnRobot布达佩斯研发团队（OnRobot Hungary）：夹爪和末端工具的机械设计、编程与集成。"
     }
    }
   }

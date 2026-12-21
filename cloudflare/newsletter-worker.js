@@ -59,13 +59,65 @@ async function jobsWeekly(env,opt){opt=opt||{};const jobs=await careers(),now=Da
  return{ok:true,fresh:fresh.length,emails:batch.length,sent}}
 function jPrefs(b){const c=String(b.c||'').toLowerCase();return{c:/^[a-z]{2}$/.test(c)?c:'',w:(Array.isArray(b.w)?b.w:[]).filter(x=>WORK.includes(x)),k:(Array.isArray(b.k)?b.k:[]).filter(x=>KIND.includes(x))}}
 
-export default{async scheduled(ev,env,ctx){ctx.waitUntil(ev.cron===JOBCRON?jobsWeekly(env):ytRefresh(env))},async fetch(req,env){
+// ---------- Weekly newsletter: built automatically from the site data, Mondays (Tuesday retry) ----------
+const NLCRON='47 16 * * 1,2'; // Mon+Tue 16:47 UTC = 10:47 Mexico City, after the weekly data update
+const NW={
+hu:{s:'BestOFRobots heti: ',h:'A hét a humanoid robotpiacon',i:'A legfontosabb hírek az elmúlt hétből, röviden.',n:'Hírek',src:'Forrás',ev:'Közelgő események',cs:'Csemege',vd:'Videók',jb:'{n} humanoid robotikai állás a Karrier rovatban, ebből {m} új a héten.',jl:'Állások megnézése',map:'Nyisd meg az élő térképet',roi:'Megtérülés-kalkulátor',un:'Leiratkozás',ft:'A BestOFRobots a BestOFYou projektje.',why:'Azért kapod ezt a levelet, mert feliratkoztál a BestOFRobots heti hírlevelére.'},
+en:{s:'BestOFRobots weekly: ',h:'The week in the humanoid robot market',i:'The most important news from the past week, in brief.',n:'News',src:'Source',ev:'Upcoming events',cs:'Curiosity',vd:'Videos',jb:'{n} humanoid robotics jobs in the Careers section, {m} of them new this week.',jl:'See the jobs',map:'Open the live map',roi:'ROI calculator',un:'Unsubscribe',ft:'BestOFRobots is a BestOFYou project.',why:"You're receiving this because you subscribed to the BestOFRobots weekly newsletter."},
+es:{s:'BestOFRobots semanal: ',h:'La semana en el mercado de robots humanoides',i:'Las noticias más importantes de la semana pasada, en breve.',n:'Noticias',src:'Fuente',ev:'Próximos eventos',cs:'Curiosidad',vd:'Videos',jb:'{n} vacantes de robótica humanoide en la sección Carrera, {m} nuevas esta semana.',jl:'Ver las vacantes',map:'Abrir el mapa en vivo',roi:'Calculadora de ROI',un:'Darse de baja',ft:'BestOFRobots es un proyecto de BestOFYou.',why:'Recibes este correo porque te suscribiste al boletín semanal de BestOFRobots.'},
+de:{s:'BestOFRobots Woche: ',h:'Die Woche im Markt für humanoide Roboter',i:'Die wichtigsten Nachrichten der letzten Woche, kurz gefasst.',n:'Nachrichten',src:'Quelle',ev:'Kommende Termine',cs:'Fundstück',vd:'Videos',jb:'{n} Jobs in der humanoiden Robotik im Bereich Karriere, davon {m} neu diese Woche.',jl:'Jobs ansehen',map:'Live-Karte öffnen',roi:'ROI-Rechner',un:'Abmelden',ft:'BestOFRobots ist ein BestOFYou-Projekt.',why:'Du bekommst diese Mail, weil du den wöchentlichen BestOFRobots-Newsletter abonniert hast.'},
+fr:{s:'BestOFRobots hebdo : ',h:'La semaine sur le marché des robots humanoïdes',i:"Les actualités les plus importantes de la semaine passée, en bref.",n:'Actualités',src:'Source',ev:'Événements à venir',cs:'Curiosité',vd:'Vidéos',jb:'{n} offres en robotique humanoïde dans la rubrique Carrière, dont {m} nouvelles cette semaine.',jl:'Voir les offres',map:'Ouvrir la carte en direct',roi:'Calculateur de ROI',un:'Se désabonner',ft:'BestOFRobots est un projet BestOFYou.',why:'Tu reçois cet e-mail parce que tu es abonné à la newsletter hebdomadaire BestOFRobots.'},
+pt:{s:'BestOFRobots semanal: ',h:'A semana no mercado de robôs humanoides',i:'As notícias mais importantes da semana passada, em resumo.',n:'Notícias',src:'Fonte',ev:'Próximos eventos',cs:'Curiosidade',vd:'Vídeos',jb:'{n} vagas de robótica humanoide na seção Carreira, {m} novas nesta semana.',jl:'Ver as vagas',map:'Abrir o mapa ao vivo',roi:'Calculadora de ROI',un:'Cancelar assinatura',ft:'BestOFRobots é um projeto do BestOFYou.',why:'Você recebe este e-mail porque assinou o boletim semanal do BestOFRobots.'},
+zh:{s:'BestOFRobots周报：',h:'本周人形机器人市场',i:'过去一周最重要的新闻摘要。',n:'新闻',src:'来源',ev:'近期活动',cs:'趣闻',vd:'视频',jb:'职业栏目共有{n}个人形机器人职位，其中本周新增{m}个。',jl:'查看职位',map:'打开实时地图',roi:'投资回报计算器',un:'退订',ft:'BestOFRobots是BestOFYou的项目。',why:'你收到此邮件是因为你订阅了BestOFRobots每周通讯。'}};
+const isoWeek=t=>{const d=new Date(t);d.setUTCHours(0,0,0,0);d.setUTCDate(d.getUTCDate()+3-(d.getUTCDay()+6)%7);const w1=new Date(Date.UTC(d.getUTCFullYear(),0,4));return d.getUTCFullYear()+'-W'+String(1+Math.round(((d-w1)/864e5-3+(w1.getUTCDay()+6)%7)/7)).padStart(2,'0')};
+const trf=(o,l,f)=>(o&&o.tr&&o.tr[l]&&o.tr[l][f])||(o&&o[f])||'';
+const fdate=(s,l)=>{try{return new Intl.DateTimeFormat(l==='zh'?'zh-CN':l==='pt'?'pt-BR':l==='es'?'es-MX':l,{month:'short',day:'numeric'}).format(new Date(s+'T12:00:00Z'))}catch(e){return s}};
+function nlIssue(env,d,l,now,known,last){const m=NW[l]||NW.en,SITE=env.SITE||'https://bestofrobots.io',home=`${SITE}/${l}/`,day=t=>new Date(t).toISOString().slice(0,10);
+ const from=day(now-7*864e5),to=day(now),soon=day(now+45*864e5);
+ const news=(d.events||[]).filter(e=>e.date&&e.date>=from&&e.date<=to&&/^https:\/\//.test(e.url||'')).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,8);
+ const cal=(d.calendar||[]).filter(e=>e.start&&e.start>=to&&e.start<=soon).sort((a,b)=>a.start.localeCompare(b.start)).slice(0,4);
+ const cs=(d.csemege||[]).filter(e=>e.date&&e.date>=day(now-14*864e5)).sort((a,b)=>b.date.localeCompare(a.date))[0];
+ const vids=(d.videos||[]).filter(v=>v.date&&v.date>=from&&/^https:\/\//.test(v.url||'')).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3);
+ const jobs=(d.careers||[]).length,newJobs=(d.careers||[]).filter(j=>known&&known[j.id]>last).length;
+ const H=(t)=>`<h2 style="font:600 13px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#d8bd7a;margin:26px 0 8px">${esc(t)}</h2>`;
+ const item=(t,s,u,meta,lbl)=>`<div style="padding:12px 0;border-top:1px solid #2a2a2a"><p style="margin:0 0 4px;font:600 17px Georgia,serif;color:#f3efe6">${esc(t)}</p>${meta?`<p style="margin:0 0 6px;font:12px Arial,sans-serif;color:#a7a196">${esc(meta)}</p>`:''}${s?`<p style="margin:0 0 6px;font:14px/1.55 Arial,sans-serif;color:#cfc8b8">${esc(s)}</p>`:''}${u?`<a href="${esc(u)}" style="font:600 13px Arial,sans-serif;color:#d8bd7a">${esc(lbl)} →</a>`:''}</div>`;
+ let body=H(m.n)+news.map(e=>item(trf(e,l,'title'),trf(e,l,'summary'),e.url,fdate(e.date,l),m.src)).join('');
+ if(vids.length)body+=H(m.vd)+vids.map(v=>item(trf(v,l,'title'),trf(v,l,'summary'),v.url,v.maker||'','▶')).join('');
+ if(cs)body+=H(m.cs)+item(trf(cs,l,'title'),trf(cs,l,'summary'),cs.url,'',m.src);
+ if(cal.length)body+=H(m.ev)+cal.map(e=>item(e.name,trf(e,l,'desc'),e.url,`${fdate(e.start,l)}${e.end&&e.end!==e.start?' – '+fdate(e.end,l):''} · ${e.city||''}`,e.name)).join('');
+ body+=H(m.jl)+`<p style="font:14px/1.55 Arial,sans-serif;color:#cfc8b8;margin:0 0 8px">${esc(m.jb.replace('{n}',jobs).replace('{m}',newJobs))}</p><a href="${home}#karrier" style="font:600 13px Arial,sans-serif;color:#d8bd7a">${esc(m.jl)} →</a>`;
+ const subject=m.s+(news[0]?trf(news[0],l,'title'):m.h);
+ const html=`<div style="background:#000;padding:24px"><div style="max-width:600px;margin:0 auto;background:#0f0f0f;border:1px solid #d8bd7a;border-radius:14px;padding:28px;color:#f3efe6"><p style="margin:0 0 6px;color:#d8bd7a;font:600 13px Arial,sans-serif;letter-spacing:.08em">BestOFRobots · ${esc(fdate(from,l))} – ${esc(fdate(to,l))}</p><h1 style="font:700 28px Georgia,serif;margin:0 0 8px">${esc(m.h)}</h1><p style="font:15px/1.6 Arial,sans-serif;color:#cfc8b8;margin:0">${esc(m.i)}</p>${body}<p style="margin:28px 0 0"><a href="${home}" style="display:inline-block;background:#d8bd7a;color:#000;text-decoration:none;font:600 15px Arial,sans-serif;padding:12px 20px;border-radius:999px;margin:0 8px 8px 0">${esc(m.map)}</a><a href="${SITE}/roi.html" style="display:inline-block;border:1px solid #d8bd7a;color:#d8bd7a;text-decoration:none;font:600 15px Arial,sans-serif;padding:11px 20px;border-radius:999px">${esc(m.roi)}</a></p><p style="font:12px/1.5 Arial,sans-serif;color:#a7a196;margin:20px 0 0">${esc(m.why)}<br><a href="{{unsub}}" style="color:#a7a196">${esc(m.un)}</a> · ${esc(m.ft)}</p></div></div>`;
+ const text=`${m.h} (${from} – ${to})\n\n`+news.map(e=>`• ${trf(e,l,'title')}\n  ${trf(e,l,'summary')}\n  ${e.url}`).join('\n\n')+(cal.length?`\n\n${m.ev}\n`+cal.map(e=>`• ${e.start} ${e.name}, ${e.city||''} ${e.url}`).join('\n'):'')+`\n\n${m.jb.replace('{n}',jobs).replace('{m}',newJobs)}\n${home}#karrier\n\n${m.un}: {{unsub}}`;
+ return{subject,html,text,news:news.length}}
+async function nlWeekly(env,opt){opt=opt||{};const now=Date.now(),wk=isoWeek(now);
+ if(!opt.test&&!opt.force&&await env.NL.get('nlw:'+wk))return{ok:true,skipped:'already sent',wk};
+ const r=await fetch(DATA_URL,{cf:{cacheTtl:300}});if(!r.ok)throw new Error('data '+r.status);const d=await r.json();
+ let known=null;try{known=JSON.parse(await env.NL.get('jobs:known'))}catch(e){}const last=now-7*864e5;
+ const tue=new Date(now).getUTCDay()===2,probe=nlIssue(env,d,'en',now,known,last);
+ if(!opt.test&&!opt.force&&probe.news<(tue?1:3)){await env.NL.put('nlw:log:'+wk+(tue?'-tue':'-mon'),JSON.stringify({skipped:'thin',news:probe.news}),{expirationTtl:31536000});return{ok:true,skipped:'thin',news:probe.news}}
+ const cache={},iss=l=>cache[l]||(cache[l]=nlIssue(env,d,LANGS.includes(l)?l:'en',now,known,last));
+ const SITE=env.SITE||'https://bestofrobots.io',from=env.FROM||'BestOFRobots <hello@bestofrobots.io>';
+ const mk=async(email,l)=>{const is=iss(l),ut=await sign(env,{e:email,k:'u',t:Date.now()}),uu=`${SITE}/?unsub=${ut}`;return{from,to:[email],subject:is.subject,html:is.html.split('{{unsub}}').join(uu),text:is.text.split('{{unsub}}').join(uu),headers:{'List-Unsubscribe':`<${uu}>`}}};
+ const batch=[];
+ if(opt.test)batch.push(await mk(String(opt.test).toLowerCase(),opt.lang||'hu'));
+ else{let cursor;do{const r=await env.NL.list({prefix:'sub:',cursor,limit:1000});for(const k of r.keys){const em=k.name.slice(4);if(await env.NL.get('uns:'+em))continue;batch.push(await mk(em,(k.metadata&&k.metadata.l)||'hu'))}cursor=r.list_complete?null:r.cursor}while(cursor)}
+ if(opt.dry)return{ok:true,dry:true,count:batch.length,news:probe.news,subject:probe.subject};
+ let sent=0;for(let i=0;i<batch.length;i+=100){const r=await fetch('https://api.resend.com/emails/batch',{method:'POST',headers:{Authorization:'Bearer '+env.RESEND_API_KEY,'Content-Type':'application/json'},body:JSON.stringify(batch.slice(i,i+100))});if(r.ok)sent+=Math.min(100,batch.length-i)}
+ if(!opt.test){await env.NL.put('nlw:'+wk,String(now),{expirationTtl:31536000});await env.NL.put('nlw:log:'+wk,JSON.stringify({sent,count:batch.length,news:probe.news}),{expirationTtl:31536000})}
+ return{ok:true,sent,count:batch.length,news:probe.news}}
+
+export default{async scheduled(ev,env,ctx){ctx.waitUntil(ev.cron===JOBCRON?jobsWeekly(env):ev.cron===NLCRON?nlWeekly(env):ytRefresh(env))},async fetch(req,env){
  if(req.method==='OPTIONS')return new Response(null,{status:204,headers:cors(req)});
   if(req.method==='GET'&&new URL(req.url).pathname==='/yt'){let o=env.NL?await env.NL.get('yt'):null;if(!o)o=await ytRefresh(env);return new Response(o,{headers:Object.assign(cors(req),{'Cache-Control':'public, max-age=600'})})}
   if(req.method==='POST'&&new URL(req.url).pathname==='/admin/jobs'){
 const au=req.headers.get('Authorization')||'';if(!env.NL_SECRET||au!=='Bearer '+env.NL_SECRET)return new Response('forbidden',{status:403});
 let b={};try{b=JSON.parse(await req.text()||'{}')}catch(e){}
 return new Response(JSON.stringify(await jobsWeekly(env,{dry:!!b.dry,only:b.only})),{headers:{'Content-Type':'application/json'}})}
+  if(req.method==='POST'&&new URL(req.url).pathname==='/admin/weekly'){
+const au=req.headers.get('Authorization')||'';if(!env.NL_SECRET||au!=='Bearer '+env.NL_SECRET)return new Response('forbidden',{status:403});
+let b={};try{b=JSON.parse(await req.text()||'{}')}catch(e){}
+return new Response(JSON.stringify(await nlWeekly(env,{dry:!!b.dry,test:b.test,lang:b.lang,force:!!b.force})),{headers:{'Content-Type':'application/json'}})}
   if(req.method==='POST'&&new URL(req.url).pathname==='/admin/send'){
 const au=req.headers.get('Authorization')||'';if(!env.NL_SECRET||au!=='Bearer '+env.NL_SECRET)return new Response('forbidden',{status:403});
 let b;try{b=JSON.parse(await req.text())}catch(e){return new Response('bad',{status:400})}

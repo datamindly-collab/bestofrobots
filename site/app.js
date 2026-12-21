@@ -427,9 +427,18 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-jav]');if(
 document.addEventListener('submit',async e=>{if(e.target.id!=='jalert')return;e.preventDefault();const msg=$('jaMsg');
   const email=$('jaEmail').value.trim();if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){msg.textContent=t('jaBad');return}
   if(!$('jaConsent').checked){msg.textContent=t('jaNoCons');return}
-  if(typeof window.borSubscribe!=='function'){msg.textContent=t('jaOnlyLive');return}
   const pick=id=>[...document.querySelectorAll('#'+id+' [aria-pressed=true]')].map(b=>b.dataset.v);
-  try{await window.borSubscribe({email,country:$('jaCountry').value,workplace:pick('jaWork'),kinds:pick('jaKind'),lang:LANG,consent:true,consentText:t('jaConsent')});msg.textContent=t('jaOk');e.target.reset();renderJA()}catch(x){msg.textContent=t('jaErr')}});
+  const btn=e.target.querySelector('[type=submit]');if(btn)btn.disabled=true;msg.textContent='…';
+  try{const r=await fetch((window.BOR_NL||'https://nl.bestofrobots.io')+'/jobs/subscribe',{method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify({email,lang:LANG,c:$('jaCountry').value,w:pick('jaWork'),k:pick('jaKind'),consentText:t('jaConsent'),hp:''})}).then(r=>r.json());if(!r||!r.ok)throw 0;msg.textContent=t('jaSent');e.target.reset();renderJA()}catch(x){msg.textContent=t('jaErr')}finally{if(btn)btn.disabled=false}});
+/* links from the job-alert emails: ?jc=<token> confirms, ?junsub=<token> unsubscribes */
+{const q=new URLSearchParams(location.search),jc=q.get('jc'),ju=q.get('junsub');
+ if(jc||ju){history.replaceState(null,'',location.pathname+location.hash);const NLU=window.BOR_NL||'https://nl.bestofrobots.io';
+  const post=(p,b)=>fetch(NLU+p,{method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify(b)}).then(r=>r.json());
+  const toast=h=>{let b=$('nlToast');if(!b){b=document.createElement('div');b.id='nlToast';b.className='nlt';b.setAttribute('role','status');document.body.appendChild(b)}b.innerHTML=h+`<button type="button" class="nlx" aria-label="${esc(t('nlClose'))}">✕</button>`;b.hidden=false;b.querySelector('.nlx').onclick=()=>{b.hidden=true}};
+  (async()=>{try{if(jc){const r=await post('/jobs/confirm',{token:jc});if(!r.ok)throw 0;
+      if(!r.again){try{if(typeof window.borSubscribe==='function')await window.borSubscribe({email:r.email,country:r.c||'',workplace:r.w||[],kinds:r.k||[],lang:r.lang||LANG,consent:true,consentText:t('jaConsent')})}catch(x){}}
+      toast(`<b>${esc(t('jaConfH'))}</b> ${esc(t('jaConfP'))}`);const k=$('karrier');if(k){try{COLL.delete('karrier');applyColl()}catch(x){}k.scrollIntoView({block:'start'})}}
+    else{const r=await post('/jobs/unsub',{token:ju});if(!r.ok)throw 0;toast(esc(t('jaUn')))}}catch(x){toast(esc(t('nlBadTok')))}})()}}
 
 function calUp(){const d=new Date().toISOString().slice(0,10);return [...(S.calendar||[])].filter(e=>(e.end||e.start)>=d).sort((x,y)=>x.start.localeCompare(y.start))}
 function calDate(e){const f=s=>new Date(s+'T12:00:00Z').toLocaleDateString(LANG==='zh'?'zh-CN':LANG==='es'?'es-MX':LANG==='pt'?'pt-BR':LANG,{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});return e.end&&e.end!==e.start?f(e.start)+' – '+f(e.end):f(e.start)}

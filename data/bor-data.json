@@ -29223,7 +29223,7 @@
    "kind": "technikus",
    "pay": "30–55 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4722786006",
-   "seen": "2026-12-11",
+   "seen": "2026-12-21",
    "tr": {
     "en": {
      "title": "Mobile Service Technician",
@@ -29269,7 +29269,7 @@
    "kind": "technikus",
    "pay": "40–65 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4553552006",
-   "seen": "2026-12-11",
+   "seen": "2026-12-21",
    "tr": {
     "en": {
      "title": "Manufacturing Equipment Technician",
@@ -29361,7 +29361,7 @@
    "kind": "operator",
    "pay": "32 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4369739006",
-   "seen": "2026-12-17",
+   "seen": "2026-12-21",
    "tr": {
     "en": {
      "title": "Humanoid Robot Pilot",
@@ -29407,7 +29407,7 @@
    "kind": "operator",
    "pay": "26–30 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4698238006",
-   "seen": "2026-12-17",
+   "seen": "2026-12-21",
    "tr": {
     "en": {
      "title": "Robot Operator, customer site",
@@ -29453,7 +29453,7 @@
    "kind": "operator",
    "pay": "26–30 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4674402006",
-   "seen": "2026-12-17",
+   "seen": "2026-12-21",
    "tr": {
     "en": {
      "title": "Robot Operator, customer site",
@@ -29499,7 +29499,7 @@
    "kind": "operator",
    "pay": "30 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4665205006",
-   "seen": "2026-12-11",
+   "seen": "2026-12-21",
    "tr": {
     "en": {
      "title": "Robot Operator, Commercial Launch Team",
@@ -30567,7 +30567,7 @@
    "kind": "technikus",
    "pay": "35–55 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4735602006",
-   "seen": "2026-12-11",
+   "seen": "2026-12-21",
    "tr": {
     "en": {
      "title": "Service Technician, Commercial Operations (Lathrop)",
@@ -30613,7 +30613,7 @@
    "kind": "operator",
    "pay": "32–34 USD/h",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4729425006",
-   "seen": "2026-12-17",
+   "seen": "2026-12-21",
    "tr": {
     "en": {
      "title": "Data Collection Quality Support, Pilot Support Team",
@@ -32146,6 +32146,231 @@
      "title": "硬件工程负责人（人形机器人团队）",
      "summary": "负责人形机器人（双臂移动操作机）从原型到量产的机械开发；需要领导力、机械设计和英语。",
      "place": "日本东京"
+    }
+   }
+  },
+  {
+   "id": "j_1x_pa_service",
+   "actor": "onex",
+   "company": "1X Technologies",
+   "title": "Robotszerviz-technikus (éjszakai műszak)",
+   "summary": "Háztartási humanoid robotok javítása és karbantartása, ügyfelekhez kiszállással; elektromos, elektronikai és mechanikai tapasztalat kell, éjszakai (23–7) műszakkal.",
+   "place": "Palo Alto, CA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "url": "https://ats.rippling.com/1x/jobs/4644caa5-89a2-471c-baf1-66906fbd7a97",
+   "seen": "2026-12-21",
+   "tr": {
+    "en": {
+     "title": "Robot Service Technician (night shift)",
+     "summary": "Repairing and maintaining household humanoid robots, including visits to customer homes; needs electrical, electronic and mechanical experience and night shifts (11pm–7am).",
+     "place": "Palo Alto, CA, USA"
+    },
+    "es": {
+     "title": "Técnico de servicio de robots (turno nocturno)",
+     "summary": "Reparar y mantener robots humanoides domésticos, con visitas a casas de clientes; se requiere experiencia eléctrica, electrónica y mecánica y turno nocturno (23:00–7:00).",
+     "place": "Palo Alto, CA, EE. UU."
+    },
+    "de": {
+     "title": "Roboter-Servicetechniker (Nachtschicht)",
+     "summary": "Reparatur und Wartung von Haushaltshumanoiden, inklusive Einsätzen bei Kunden zu Hause; Erfahrung in Elektrik, Elektronik und Mechanik sowie Nachtschicht (23–7 Uhr) nötig.",
+     "place": "Palo Alto, CA, USA"
+    },
+    "fr": {
+     "title": "Technicien de maintenance robot (équipe de nuit)",
+     "summary": "Réparer et entretenir des humanoïdes domestiques, avec déplacements chez les clients ; expérience en électricité, électronique et mécanique et travail de nuit (23 h–7 h) requis.",
+     "place": "Palo Alto, CA, États-Unis"
+    },
+    "pt": {
+     "title": "Técnico de serviço de robôs (turno da noite)",
+     "summary": "Reparar e manter humanoides domésticos, com visitas às casas dos clientes; exige experiência elétrica, eletrônica e mecânica e turno da noite (23h–7h).",
+     "place": "Palo Alto, CA, EUA"
+    },
+    "zh": {
+     "title": "机器人维修技术员(夜班)",
+     "summary": "维修和保养家用人形机器人,需上门服务客户;需具备电气、电子和机械经验,并能上夜班(23:00–7:00)。",
+     "place": "美国加利福尼亚州帕洛阿尔托"
+    }
+   }
+  },
+  {
+   "id": "j_1x_pa_reman",
+   "actor": "onex",
+   "company": "1X Technologies",
+   "title": "Felújítási technikus (humanoid robotok)",
+   "summary": "Humanoid robot-egységek diagnosztikája, javítása és felújítása, forrasztással és rajzolvasással; prototípusépítést is támogat.",
+   "place": "Palo Alto, CA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "url": "https://ats.rippling.com/1x/jobs/612e360f-00cb-4a5b-8e69-664482a644f0",
+   "seen": "2026-12-21",
+   "tr": {
+    "en": {
+     "title": "Remanufacturing Technician (humanoid robots)",
+     "summary": "Diagnosing, repairing and remanufacturing humanoid robot assemblies using soldering and schematic reading; also supports prototype builds.",
+     "place": "Palo Alto, CA, USA"
+    },
+    "es": {
+     "title": "Técnico de remanufactura (robots humanoides)",
+     "summary": "Diagnosticar, reparar y remanufacturar ensambles de robots humanoides, con soldadura y lectura de planos; también apoya la construcción de prototipos.",
+     "place": "Palo Alto, CA, EE. UU."
+    },
+    "de": {
+     "title": "Remanufacturing-Techniker (Humanoide)",
+     "summary": "Diagnose, Reparatur und Wiederaufarbeitung von Humanoid-Baugruppen mit Löten und Lesen von Schaltplänen; unterstützt auch den Prototypenbau.",
+     "place": "Palo Alto, CA, USA"
+    },
+    "fr": {
+     "title": "Technicien de remanufacture (robots humanoïdes)",
+     "summary": "Diagnostiquer, réparer et remanufacturer des ensembles de robots humanoïdes, avec soudure et lecture de schémas ; soutient aussi la construction de prototypes.",
+     "place": "Palo Alto, CA, États-Unis"
+    },
+    "pt": {
+     "title": "Técnico de remanufatura (robôs humanoides)",
+     "summary": "Diagnosticar, reparar e remanufaturar conjuntos de robôs humanoides, com solda e leitura de esquemas; também apoia a construção de protótipos.",
+     "place": "Palo Alto, CA, EUA"
+    },
+    "zh": {
+     "title": "再制造技术员(人形机器人)",
+     "summary": "诊断、维修并再制造人形机器人组件,需会焊接和看图纸;也支持原型机制作。",
+     "place": "美国加利福尼亚州帕洛阿尔托"
+    }
+   }
+  },
+  {
+   "id": "j_neura_munich_robogym_service",
+   "actor": "neura",
+   "company": "Neura Robotics",
+   "title": "Szerviz- és karbantartó technikus – RoboGym (Human)",
+   "summary": "A 4NE-1 humanoid prototípus-moduljainak, ízületeinek és aktuátorainak összeszerelése, üzembe helyezése és tesztelése; egyetemi diploma nem kell, szakmai végzettség (pl. mechatronikai technikus) elég.",
+   "place": "München, Németország",
+   "country": "de",
+   "workplace": "onsite",
+   "kind": "technikus",
+   "url": "https://jobs.neura-robotics.com/offer/robotics-service-maintenance-techni/6425a557-57e9-47db-b1ee-8bd89d4fc4f4",
+   "seen": "2026-12-21",
+   "tr": {
+    "en": {
+     "title": "Robotics Service/Maintenance Technician – RoboGym (Human)",
+     "summary": "Assembling, commissioning and testing prototype modules, joints and actuators of the 4NE-1 humanoid; no university degree needed, vocational training (e.g. mechatronics technician) is enough.",
+     "place": "Munich, Germany"
+    },
+    "es": {
+     "title": "Técnico de servicio y mantenimiento de robótica – RoboGym (Human)",
+     "summary": "Ensamblar, poner en marcha y probar módulos, articulaciones y actuadores prototipo del humanoide 4NE-1; no se exige título universitario, basta formación técnica (p. ej. técnico en mecatrónica).",
+     "place": "Múnich, Alemania"
+    },
+    "de": {
+     "title": "Robotics Service-/Wartungstechniker – RoboGym (Human)",
+     "summary": "Montage, Inbetriebnahme und Test von Prototypmodulen, Gelenken und Aktuatoren des Humanoiden 4NE-1; kein Studium nötig, eine Berufsausbildung (z. B. Mechatroniker) reicht.",
+     "place": "München, Deutschland"
+    },
+    "fr": {
+     "title": "Technicien de service/maintenance robotique – RoboGym (Human)",
+     "summary": "Assemblage, mise en service et test de modules, d’articulations et d’actionneurs prototypes de l’humanoïde 4NE-1 ; pas de diplôme universitaire requis, une formation professionnelle (ex. technicien en mécatronique) suffit.",
+     "place": "Munich, Allemagne"
+    },
+    "pt": {
+     "title": "Técnico de serviço/manutenção de robótica – RoboGym (Human)",
+     "summary": "Montar, comissionar e testar módulos, juntas e atuadores protótipo do humanoide 4NE-1; não exige diploma universitário, basta formação técnica (ex.: técnico em mecatrônica).",
+     "place": "Munique, Alemanha"
+    },
+    "zh": {
+     "title": "机器人维修保养技术员 – RoboGym(Human)",
+     "summary": "组装、调试并测试人形机器人 4NE-1 的原型模块、关节和执行器;无需大学学历,职业培训(如机电一体化技师)即可。",
+     "place": "德国慕尼黑"
+    }
+   }
+  },
+  {
+   "id": "j_figure_service_mgr_sc",
+   "actor": "figure",
+   "company": "Figure AI",
+   "title": "Szervizvezető – robottechnikusok",
+   "summary": "A Figure humanoidjait javító és karbantartó technikuscsapat vezetése és a szervizműveletek felépítése; 5+ év szerviz- vagy gyártási tapasztalat, ebből 2+ év csapatvezetés.",
+   "place": "Santa Clara, CA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "uzlet",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4727093006",
+   "seen": "2026-12-21",
+   "tr": {
+    "en": {
+     "title": "Service Manager, Robot Technicians",
+     "summary": "Leading the technician team that repairs and maintains Figure's humanoids and building out service operations; 5+ years in service or manufacturing, 2+ of them leading people.",
+     "place": "Santa Clara, CA, USA"
+    },
+    "es": {
+     "title": "Gerente de servicio, técnicos de robots",
+     "summary": "Dirigir al equipo de técnicos que repara y mantiene los humanoides de Figure y construir las operaciones de servicio; 5+ años en servicio o manufactura, 2+ liderando personas.",
+     "place": "Santa Clara, CA, EE. UU."
+    },
+    "de": {
+     "title": "Service Manager, Robotertechniker",
+     "summary": "Leitung des Technikerteams, das Figures Humanoide repariert und wartet, und Aufbau der Serviceorganisation; 5+ Jahre Service- oder Fertigungserfahrung, davon 2+ in Führung.",
+     "place": "Santa Clara, CA, USA"
+    },
+    "fr": {
+     "title": "Responsable de service, techniciens robot",
+     "summary": "Diriger l’équipe de techniciens qui répare et entretient les humanoïdes de Figure et structurer les opérations de service ; 5+ ans en service ou fabrication, dont 2+ en management.",
+     "place": "Santa Clara, CA, États-Unis"
+    },
+    "pt": {
+     "title": "Gerente de serviço, técnicos de robôs",
+     "summary": "Liderar a equipe de técnicos que repara e mantém os humanoides da Figure e estruturar as operações de serviço; 5+ anos em serviço ou manufatura, 2+ liderando pessoas.",
+     "place": "Santa Clara, CA, EUA"
+    },
+    "zh": {
+     "title": "服务经理(机器人技术员)",
+     "summary": "带领维修保养 Figure 人形机器人的技术员团队并搭建服务运营体系;需 5 年以上服务或制造经验,其中 2 年以上带团队经验。",
+     "place": "美国加利福尼亚州圣克拉拉"
+    }
+   }
+  },
+  {
+   "id": "j_figure_deploy_assoc",
+   "actor": "figure",
+   "company": "Figure AI",
+   "title": "Kereskedelmi telepítési munkatárs",
+   "summary": "Figure humanoidok ügyfélhelyszíni bevezetésének tervezése és napi üzemeltetése a helyszín előkészítésétől; 3–10 év műveleti, gyártási vagy terepi tapasztalat, 70%-ig utazással.",
+   "place": "San Jose, CA, USA",
+   "country": "us",
+   "workplace": "onsite",
+   "kind": "operator",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4735863006",
+   "seen": "2026-12-21",
+   "tr": {
+    "en": {
+     "title": "Commercial Deployment Associate",
+     "summary": "Planning and running deployments of Figure humanoids at customer sites, from site readiness to daily operations; 3–10 years in operations, manufacturing or field work, up to 70% travel.",
+     "place": "San Jose, CA, USA"
+    },
+    "es": {
+     "title": "Asociado de despliegue comercial",
+     "summary": "Planificar y operar el despliegue de humanoides de Figure en sitios de clientes, desde la preparación del sitio hasta la operación diaria; 3–10 años en operaciones, manufactura o campo, hasta 70% de viajes.",
+     "place": "San José, CA, EE. UU."
+    },
+    "de": {
+     "title": "Commercial Deployment Associate",
+     "summary": "Planung und Durchführung des Einsatzes von Figure-Humanoiden an Kundenstandorten, von der Standortvorbereitung bis zum Tagesbetrieb; 3–10 Jahre Erfahrung in Betrieb, Fertigung oder Außendienst, bis zu 70 % Reisetätigkeit.",
+     "place": "San José, CA, USA"
+    },
+    "fr": {
+     "title": "Chargé de déploiement commercial",
+     "summary": "Planifier et piloter le déploiement des humanoïdes Figure chez les clients, de la préparation du site à l’exploitation quotidienne ; 3 à 10 ans en opérations, fabrication ou terrain, jusqu’à 70 % de déplacements.",
+     "place": "San José, CA, États-Unis"
+    },
+    "pt": {
+     "title": "Associado de implantação comercial",
+     "summary": "Planejar e conduzir a implantação de humanoides da Figure nos clientes, do preparo do local à operação diária; 3–10 anos em operações, manufatura ou campo, até 70% de viagens.",
+     "place": "San José, CA, EUA"
+    },
+    "zh": {
+     "title": "商业部署专员",
+     "summary": "规划并执行 Figure 人形机器人在客户现场的部署,从场地准备到日常运营;需 3–10 年运营、制造或现场经验,出差比例最高 70%。",
+     "place": "美国加利福尼亚州圣何塞"
     }
    }
   }

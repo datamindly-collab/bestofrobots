@@ -588,8 +588,11 @@ document.addEventListener('mouseout',e=>{if(e.clientY<=0&&!e.relatedTarget&&matc
 const q=new URLSearchParams(location.search),ct=q.get('nl'),ut=q.get('unsub');
 if(ct||ut){history.replaceState(null,'',location.pathname+location.hash);nlSet({done:Date.now()});
   (async()=>{try{if(ct){const r=await nlPost('/confirm',{token:ct});if(!r.ok)throw 0;
-      try{if(typeof window.borSubscribe==='function')await window.borSubscribe({email:r.email,country:'',workplace:[],kinds:['newsletter'],lang:r.lang||LANG,consent:true,consentText:t('nlConsent')})}catch(x){}
-      nlToast(`<b>${esc(t('nlOkH'))}</b> ${esc(t('nlOkP'))} <a href="${esc(r.report||'/reports')}">${esc(t('nlRep'))} →</a>`)}
+      const fresh=!nlGet().conf;nlSet({conf:Date.now()});
+      try{if(fresh&&typeof window.borSubscribe==='function')await window.borSubscribe({email:r.email,country:'',workplace:[],kinds:['newsletter'],lang:r.lang||LANG,consent:true,consentText:t('nlConsent')})}catch(x){}
+      /* straight to the report instead of a toast on the home page */
+      let rep=r.report||'/reports';try{const u=new URL(rep,location.origin);if(u.origin===location.origin){location.replace(u.pathname+u.search+u.hash);return}}catch(x){}
+      nlToast(`<b>${esc(t('nlOkH'))}</b> ${esc(t('nlOkP'))} <a href="${esc(rep)}">${esc(t('nlRep'))} →</a>`)}
     else{const r=await nlPost('/unsub',{token:ut});if(!r.ok)throw 0;nlToast(esc(t('nlUn')))}}
   catch(x){nlToast(esc(t('nlBadTok')))}})()}}
 
